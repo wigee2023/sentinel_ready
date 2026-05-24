@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sentinel Ready - Neural Scan Trends</title>
+<script type='text/javascript' nonce='QQrV89t/Fdb0XsLwyznF2Q==' src='https://contribution.usercontent.google.com/qGcM7F0CjtfD7AIUy807g1fl2gcD0SxivhnhUHfjNWEGRQTnsbB_nclME3cytPZELp-ugT6dhO6oRrxKZSTDTP9FUg5YR3clr2K0HJ8dMnqEdR2GDBqcL2C80F9TM-R5io6MT5JmCcpaM51WaehvTWoSn5Bvk_1hDYvy9Ikn-Ls_OGwwkUiBhw3xM4C_prjF-4tjlnQMzygHmeOK4B3IxywbiWlVhoXodN22a6c1DyN9DL63XfUbv4V_FvT9I1o5ltAGP3TbHQoA8ka1dMk8LrwxhlNNJ8MPA3ARnL3S7MFbdfPXmsXItxRHXj1usGVEjgQTo9V5U_6AfXi_w1a81OyA8JqB3uQXQkkrosVyR8OYSNWeGg0va3rmbjVUDCeTMh8wGil7zSPFHeF2RwdSO_LO06O2Rv3f-jeydU9H4n_3Lq-ZZfc24MdPPfk-Dog0pkqDj0EVB7VLShXfp0wJW4WqqwEbHcmkjol6mBuJB8hgJvE2znzW3msmIhTgNDiXI9v3b2Eq-Ovhl7ZR1PIKVSJUIpKwsaV43Aot5QwHYbs5S_fJmyNBeB1Uq3aObgQrf8YYZEEwro4nTiIjbLozmCIKR8bsGwH4MSpvwMTq7ZbPuNJ5rIEqYUDmLy5kQ3KKtX0UPim9_g8uAcW0va5XGQ-1QWjU-6yRplGzhEp30fUj2GVLD2pkkBSuCDTy_dvuPOpffJ8QKsKXqEVWvXDsU6EYiPSzfCR2EcmuT9y7rInICHOjqe043rR_OUH-DJSiljvhV-ezi8rEXnyRb0dLkAMdFyGmrb6-jyYy_ZjA'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..900&amp;family=JetBrains+Mono:wght@100..800&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#18221c",
+                        "secondary-container": "#444c2c",
+                        "on-primary": "#432c00",
+                        "inverse-surface": "#dae5dc",
+                        "surface-container-low": "#141e18",
+                        "on-tertiary-fixed-variant": "#005323",
+                        "surface-bright": "#313c35",
+                        "tertiary-fixed-dim": "#21e371",
+                        "tertiary-fixed": "#65ff91",
+                        "primary": "#f4bd5f",
+                        "outline": "#9c8f7d",
+                        "primary-fixed": "#ffdeac",
+                        "surface-container-highest": "#2d3731",
+                        "primary-fixed-dim": "#f4bd5f",
+                        "outline-variant": "#4f4537",
+                        "tertiary": "#21e371",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#c2cba1",
+                        "on-surface-variant": "#d3c4b1",
+                        "inverse-primary": "#7e5700",
+                        "on-tertiary-container": "#003112",
+                        "on-background": "#dae5dc",
+                        "on-surface": "#dae5dc",
+                        "on-secondary-fixed": "#171e04",
+                        "surface-dim": "#0b1510",
+                        "secondary": "#c2cba1",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed-variant": "#424a2a",
+                        "primary-container": "#b9882f",
+                        "surface": "#0b1510",
+                        "surface-variant": "#2d3731",
+                        "on-secondary-container": "#b4bd93",
+                        "on-tertiary": "#003916",
+                        "surface-container-lowest": "#07100b",
+                        "on-secondary": "#2c3315",
+                        "surface-container-high": "#222c26",
+                        "error-container": "#93000a",
+                        "surface-tint": "#f4bd5f",
+                        "on-tertiary-fixed": "#00210a",
+                        "background": "#0b1510",
+                        "on-primary-fixed-variant": "#604100",
+                        "on-primary-fixed": "#281900",
+                        "on-primary-container": "#3a2600",
+                        "tertiary-container": "#00a74e",
+                        "secondary-fixed": "#dee7bb",
+                        "inverse-on-surface": "#28332d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "lg": "16px",
+                        "xl": "24px",
+                        "margin-mobile": "10px",
+                        "sm": "8px",
+                        "margin-desktop": "18px",
+                        "gutter": "12px",
+                        "md": "12px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Space Grotesk"],
+                        "data-mono": ["JetBrains Mono"],
+                        "body-bold": ["Inter"],
+                        "display-lg-mobile": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-base": ["Inter"],
+                        "label-caps": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                        "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #050e09;
+            color: #dae5dc;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scan-line {
+            background: linear-gradient(to bottom, transparent, #f4bd5f, transparent);
+            height: 100%;
+            width: 2px;
+            position: absolute;
+            left: 0;
+            animation: scan 4s linear infinite;
+        }
+        @keyframes scan {
+            0% { transform: translateX(0); opacity: 0; }
+            5% { opacity: 1; }
+            95% { opacity: 1; }
+            100% { transform: translateX(820px); opacity: 0; }
+        }
+        .grid-bg {
+            background-image: 
+                linear-gradient(to right, #3F4727 1px, transparent 1px),
+                linear-gradient(to bottom, #3F4727 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-base">
+<!-- Top App Bar -->
+<header class="bg-surface text-primary font-headline-md text-headline-md uppercase fixed top-0 w-full z-50 border-b border-outline-variant flat no shadows">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 max-w-[820px] mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined cursor-pointer active:opacity-80">menu</span>
+<span class="font-black text-primary tracking-tighter">SENTINEL READY</span>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined cursor-pointer active:opacity-80">sensors</span>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-20 pb-24 max-w-[820px] mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Tactical Insights Banner -->
+<section class="mb-lg">
+<div class="bg-surface-container border border-primary p-md relative overflow-hidden">
+<div class="flex justify-between items-start mb-xs">
+<span class="font-label-caps text-label-caps text-primary">[ TACTICAL INSIGHTS ]</span>
+<span class="text-primary material-symbols-outlined text-[16px]">info</span>
+</div>
+<p class="font-body-bold text-on-surface">
+                    Neural drive has stabilized at <span class="text-primary font-data-mono">82%</span> over the last 48h. Beta activity remains elevated; prioritize <span class="text-primary underline">parasympathetic drills</span>.
+                </p>
+<div class="absolute right-0 bottom-0 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-6xl">psychology</span>
+</div>
+</div>
+</section>
+<!-- 7-Day Neural Recovery Trend -->
+<section class="mb-lg">
+<div class="bg-surface-container border border-outline-variant p-md">
+<div class="flex justify-between items-center mb-md">
+<span class="font-label-caps text-label-caps">[ 7-DAY NEURAL RECOVERY TREND ]</span>
+<div class="flex gap-sm">
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 bg-outline"></div>
+<span class="font-label-caps text-[10px] text-on-surface-variant">BASELINE</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 bg-primary"></div>
+<span class="font-label-caps text-[10px] text-primary">CURRENT</span>
+</div>
+</div>
+</div>
+<div class="h-48 w-full bg-surface-container-lowest border border-outline-variant relative grid-bg overflow-hidden">
+<div class="scan-line"></div>
+<!-- Chart Simulation -->
+<svg class="w-full h-full p-xs" preserveaspectratio="none" viewbox="0 0 100 100">
+<!-- Baseline Dash -->
+<path d="M0,40 L15,45 L30,38 L45,42 L60,35 L75,40 L90,37 L100,40" fill="none" stroke="#9c8f7d" stroke-dasharray="2,2" stroke-width="1"></path>
+<!-- Current Trend -->
+<path d="M0,60 L15,55 L30,48 L45,30 L60,35 L75,25 L90,32 L100,28" fill="none" stroke="#f4bd5f" stroke-width="2"></path>
+<!-- Fill under current -->
+<path d="M0,60 L15,55 L30,48 L45,30 L60,35 L75,25 L90,32 L100,28 L100,100 L0,100 Z" fill="url(#grad1)" opacity="0.1"></path>
+<defs>
+<lineargradient id="grad1" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#f4bd5f;stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:#f4bd5f;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<!-- Y-Axis Labels -->
+<div class="absolute left-1 top-1 font-data-mono text-[9px] text-on-surface-variant">100%</div>
+<div class="absolute left-1 bottom-1 font-data-mono text-[9px] text-on-surface-variant">0%</div>
+</div>
+<div class="flex justify-between mt-sm font-data-mono text-[10px] text-on-surface-variant">
+<span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+</div>
+</div>
+</section>
+<!-- Frequency Distribution Bento Grid -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-sm mb-lg">
+<div class="bg-surface-container border border-outline-variant p-sm flex flex-col items-center">
+<span class="font-label-caps text-[10px] mb-xs">ALPHA</span>
+<div class="h-16 w-full bg-black relative flex items-end justify-center px-xs pb-xs border border-outline-variant">
+<div class="w-full bg-primary" style="height: 45%;"></div>
+<span class="absolute inset-0 flex items-center justify-center font-data-mono text-primary">12Hz</span>
+</div>
+<span class="font-label-caps text-[9px] mt-xs text-tertiary">STABLE</span>
+</div>
+<div class="bg-surface-container border border-primary p-sm flex flex-col items-center">
+<span class="font-label-caps text-[10px] mb-xs">BETA</span>
+<div class="h-16 w-full bg-black relative flex items-end justify-center px-xs pb-xs border border-primary">
+<div class="w-full bg-primary" style="height: 88%;"></div>
+<span class="absolute inset-0 flex items-center justify-center font-data-mono text-primary">24Hz</span>
+</div>
+<span class="font-label-caps text-[9px] mt-xs text-error">ELEVATED</span>
+</div>
+<div class="bg-surface-container border border-outline-variant p-sm flex flex-col items-center">
+<span class="font-label-caps text-[10px] mb-xs">THETA</span>
+<div class="h-16 w-full bg-black relative flex items-end justify-center px-xs pb-xs border border-outline-variant">
+<div class="w-full bg-primary" style="height: 22%;"></div>
+<span class="absolute inset-0 flex items-center justify-center font-data-mono text-primary">6Hz</span>
+</div>
+<span class="font-label-caps text-[9px] mt-xs text-on-surface-variant">NORMAL</span>
+</div>
+<div class="bg-surface-container border border-outline-variant p-sm flex flex-col items-center">
+<span class="font-label-caps text-[10px] mb-xs">DELTA</span>
+<div class="h-16 w-full bg-black relative flex items-end justify-center px-xs pb-xs border border-outline-variant">
+<div class="w-full bg-primary" style="height: 10%;"></div>
+<span class="absolute inset-0 flex items-center justify-center font-data-mono text-primary">2Hz</span>
+</div>
+<span class="font-label-caps text-[9px] mt-xs text-on-surface-variant">DORMANT</span>
+</div>
+</section>
+<!-- Operational Readiness History -->
+<section class="mb-lg">
+<div class="bg-surface-container border border-outline-variant">
+<div class="p-md border-b border-outline-variant bg-surface-container-high">
+<span class="font-label-caps text-label-caps">[ OPERATIONAL READINESS HISTORY ]</span>
+</div>
+<div class="divide-y divide-outline-variant">
+<!-- Row 1 -->
+<div class="p-md flex items-center justify-between hover:bg-surface-container-highest transition-colors">
+<div class="flex flex-col">
+<span class="font-data-mono text-on-surface">2023-10-24 08:00</span>
+<span class="font-label-caps text-[9px] text-on-surface-variant">SECTOR 04 SCAN</span>
+</div>
+<div class="text-center">
+<span class="font-data-mono text-primary block">82%</span>
+<span class="font-label-caps text-[9px]">DRIVE</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 bg-primary"></div>
+<span class="font-label-caps text-primary">READY</span>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="p-md flex items-center justify-between hover:bg-surface-container-highest transition-colors">
+<div class="flex flex-col">
+<span class="font-data-mono text-on-surface">2023-10-23 21:30</span>
+<span class="font-label-caps text-[9px] text-on-surface-variant">POST-MISSION SCAN</span>
+</div>
+<div class="text-center">
+<span class="font-data-mono text-on-surface-variant block">54%</span>
+<span class="font-label-caps text-[9px]">DRIVE</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 bg-error"></div>
+<span class="font-label-caps text-error">RECOVERY REQ</span>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="p-md flex items-center justify-between hover:bg-surface-container-highest transition-colors">
+<div class="flex flex-col">
+<span class="font-data-mono text-on-surface">2023-10-22 07:45</span>
+<span class="font-label-caps text-[9px] text-on-surface-variant">SECTOR 04 SCAN</span>
+</div>
+<div class="text-center">
+<span class="font-data-mono text-primary block">89%</span>
+<span class="font-label-caps text-[9px]">DRIVE</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 bg-primary"></div>
+<span class="font-label-caps text-primary">READY</span>
+</div>
+</div>
+<!-- Row 4 -->
+<div class="p-md flex items-center justify-between hover:bg-surface-container-highest transition-colors">
+<div class="flex flex-col">
+<span class="font-data-mono text-on-surface">2023-10-21 06:12</span>
+<span class="font-label-caps text-[9px] text-on-surface-variant">SECTOR 04 SCAN</span>
+</div>
+<div class="text-center">
+<span class="font-data-mono text-error block">31%</span>
+<span class="font-label-caps text-[9px]">DRIVE</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 bg-error animate-pulse"></div>
+<span class="font-label-caps text-error">CRITICAL</span>
+</div>
+</div>
+<!-- Row 5 -->
+<div class="p-md flex items-center justify-between hover:bg-surface-container-highest transition-colors">
+<div class="flex flex-col">
+<span class="font-data-mono text-on-surface">2023-10-20 08:30</span>
+<span class="font-label-caps text-[9px] text-on-surface-variant">SECTOR 04 SCAN</span>
+</div>
+<div class="text-center">
+<span class="font-data-mono text-primary block">94%</span>
+<span class="font-label-caps text-[9px]">DRIVE</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 bg-primary"></div>
+<span class="font-label-caps text-primary">READY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Context Image -->
+<section class="mb-xl">
+<div class="relative h-40 overflow-hidden border border-outline-variant">
+<img alt="Neural Network Visualization" class="w-full h-full object-cover opacity-40 mix-blend-screen" data-alt="A macro-photographic visualization of glowing neural pathways and data nodes in a dark tactical environment. The image is dominated by deep blacks and sharp tactical gold circuit lines with floating data points. The aesthetic is futuristic and analytical, resembling a sophisticated operational dashboard interface for brain activity monitoring." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiZl0E4g7bT1rv7eQ78UsG8NM6MPlEe79aFKgfUFonMB_R7G9RcDNw-KriY-Ukd1Q57vOUc3U9_6zoUMO-WiJyRXdOJccsrtlJONP7SnWXZnkaQmXvJc38gFeCPbcvE6l4pPKXh6Frjhm9XZFuGDdVVodkDge4Kbi1s_gs_iDcyzh7yIAZORMRbGBOyIKj3r7V29BEYxHJf_kOgkTcgHpeHx4jPxrRyhZqquaaAbK0VvatRDCcN_86INT9ZBA7aK4Y8_05OyhYNFsr"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<span class="font-label-caps text-primary text-[10px] tracking-widest bg-black/80 px-sm py-1">CORE NEURAL HUB: CONNECTED</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="bg-surface-container text-on-surface-variant font-label-caps text-label-caps fixed bottom-0 w-full z-50 border-t border-primary flat no shadows">
+<div class="flex justify-around items-center h-16 px-margin-mobile max-w-[820px] mx-auto">
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-all active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span>DASHBOARD</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-all active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span>PLAN</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-1 hover:bg-surface-container-high transition-all active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined">description</span>
+<span>REPORTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-all active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span>PROFILE</span>
+</a>
+</div>
+</nav>
+<script>
+        // Micro-interaction: Update timestamp or toggle visibility
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('Sentinel Ready: Neural Trends Interface Active');
+            
+            // Simulating real-time data flicker for immersion
+            const indicators = document.querySelectorAll('.animate-pulse');
+            setInterval(() => {
+                indicators.forEach(el => {
+                    el.style.opacity = Math.random() > 0.5 ? '1' : '0.7';
+                });
+            }, 1000);
+        });
+    </script>
+</body></html>

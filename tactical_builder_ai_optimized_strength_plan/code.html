@@ -1,0 +1,426 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SENTINEL READY - TACTICAL BUILDER</title>
+<script type='text/javascript' nonce='XsKD6GSAtFTCuAIdgIIFDQ==' src='https://contribution.usercontent.google.com/NZB8rNibtBJj_OhV_JYIN_kXn_OGJe-fWvJh65idqsHPffvcXof_WiY31hNMMzrNfIQoBK7-1wNkM6Y70rqjrId8LnxwtZDE9J8aouMRNSo8TCJmQmYVX03BYFoGYt9gxOr9ITzBhrmLFXWaNfYk97GBVD6epvE6WjsnugtSq9BrWnX1imarINi5XH4LwiNtXkFkpYr_yD8SjqRCqOeDKBGdeRnbNsKvOmbySyi6ye9RO7oGVAhygZCM__kDeaKTup3cGH48jfJ87jk48bpFN_AvSzGB5awOBV9mrWjdL5V3HT57Y3pJ__1PGVGZMIgS8e1eHKAPcX_wQBPrjQw0JvLhLiouCMAKDvPdLgqk-dkqJG0XY6sqaOUgi0g5jVAbAVTUiz0uVRHfG3lk5R8v3RCbQDd8kvXQfU9ykihBtIPN3O5kr8Q3iR7w673P-BQhg3Z6s6DKHlWaG1ix_rw83m9FUvOsMdA2ncvTAUbJYbKLdv4juRM885SEW32EtEGJzWUx1wgvHsskoVOuAPJwHIsRU-Fupt0X4JQRHbhP3KoAOiokt8oheJDkUwiJMzE8WQMJpG5aN6cwXM27kZE9zNEEodE0I20D0thl-yfT14kOeJUzaEfU8Y_jSbcGTvlMhNYoK6icqom3ykuXAIEV-YqToqhCUnmzuJ3TJjp8vhai1KwfEmHGtFij-2lJmkQneuDulNDsjPyP2QjCkr0Yz1m6WwVhDjtc_tw5hI0Un3RSsTI5E9JRq9u5zkiNVqNIVvke-lOBW0D3HnWip7QfYz2iQKD88t3G8yb88TFa'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;800&amp;family=Space+Grotesk:wght@800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#171e04",
+                    "surface-container-highest": "#2d3731",
+                    "primary": "#f4bd5f",
+                    "secondary-container": "#444c2c",
+                    "on-primary-fixed": "#281900",
+                    "on-secondary": "#2c3315",
+                    "surface-tint": "#f4bd5f",
+                    "surface-container": "#18221c",
+                    "error": "#ffb4ab",
+                    "on-primary-fixed-variant": "#604100",
+                    "outline": "#9c8f7d",
+                    "on-tertiary-container": "#003112",
+                    "inverse-surface": "#dae5dc",
+                    "tertiary-fixed": "#65ff91",
+                    "on-tertiary": "#003916",
+                    "on-surface-variant": "#d3c4b1",
+                    "surface-container-lowest": "#07100b",
+                    "on-surface": "#dae5dc",
+                    "on-secondary-fixed-variant": "#424a2a",
+                    "inverse-primary": "#7e5700",
+                    "on-secondary-container": "#b4bd93",
+                    "on-error": "#690005",
+                    "tertiary": "#21e371",
+                    "primary-fixed-dim": "#f4bd5f",
+                    "on-error-container": "#ffdad6",
+                    "surface-dim": "#0b1510",
+                    "inverse-on-surface": "#28332d",
+                    "error-container": "#93000a",
+                    "secondary-fixed-dim": "#c2cba1",
+                    "on-primary": "#432c00",
+                    "tertiary-fixed-dim": "#21e371",
+                    "on-tertiary-fixed": "#00210a",
+                    "primary-fixed": "#ffdeac",
+                    "primary-container": "#b9882f",
+                    "on-primary-container": "#3a2600",
+                    "secondary-fixed": "#dee7bb",
+                    "background": "#0b1510",
+                    "on-background": "#dae5dc",
+                    "outline-variant": "#4f4537",
+                    "surface-container-high": "#222c26",
+                    "surface-bright": "#313c35",
+                    "surface": "#0b1510",
+                    "secondary": "#c2cba1",
+                    "on-tertiary-fixed-variant": "#005323",
+                    "tertiary-container": "#00a74e",
+                    "surface-variant": "#2d3731",
+                    "surface-container-low": "#141e18"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "md": "12px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "base": "4px",
+                    "xl": "24px",
+                    "gutter": "12px",
+                    "lg": "16px",
+                    "margin-desktop": "18px",
+                    "margin-mobile": "10px"
+            },
+            "fontFamily": {
+                    "data-mono": ["JetBrains Mono"],
+                    "display-lg": ["Space Grotesk"],
+                    "body-base": ["Inter"],
+                    "display-lg-mobile": ["Space Grotesk"],
+                    "body-bold": ["Inter"],
+                    "label-caps": ["JetBrains Mono"],
+                    "headline-md": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}],
+                    "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #050e09;
+            color: #dae5dc;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .wireframe-border {
+            border: 1px solid #3F4727;
+        }
+        .active-glow {
+            box-shadow: 0 0 10px rgba(244, 189, 95, 0.2);
+        }
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #07100b; }
+        ::-webkit-scrollbar-thumb { background: #3F4727; }
+        input[type="range"] {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 4px;
+            background: #18221c;
+            border: 1px solid #3F4727;
+            outline: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 12px;
+            height: 12px;
+            background: #f4bd5f;
+            cursor: pointer;
+            border-radius: 0;
+        }
+    </style>
+</head>
+<body class="font-body-base text-body-base min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface border-b border-outline-variant sticky top-0 z-50">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-14 w-full max-w-[820px] mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="security">security</span>
+<h1 class="font-headline-md text-headline-md text-primary tracking-tighter uppercase" style="opacity: 1;">SENTINEL READY</h1>
+</div>
+<div class="flex items-center gap-lg">
+<span class="font-label-caps text-label-caps text-on-surface-variant hidden md:block">STATUS: 6-HUB SYNC ACTIVE</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="settings">settings</span>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[820px] mx-auto px-margin-mobile md:px-margin-desktop py-xl space-y-xl mb-24">
+<!-- Section Header -->
+<div class="flex items-end justify-between border-b-2 border-primary pb-base">
+<div>
+<span class="font-label-caps text-label-caps text-primary">[ OPERATIONAL: BUILDER ]</span>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg uppercase leading-none" style="opacity: 1;">Tactical Architect <span class="text-tertiary text-sm align-middle ml-2">[ OPTIMIZED ]</span></h2>
+</div>
+<div class="text-right">
+<span class="font-data-mono text-data-mono text-on-surface-variant">CYCLE_V4.2</span>
+</div>
+</div>
+<!-- Operational Tempo (Calendar Strip) -->
+<section class="bg-surface-container p-md wireframe-border">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-label-caps text-label-caps">[ OPERATIONAL TEMPO ]</h3>
+<div class="flex gap-base">
+<button class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-[10px]">PREV</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-[10px]">NEXT</button>
+</div>
+</div><div class="mt-base p-base bg-tertiary/5 border border-tertiary/20 flex flex-col gap-1"><div class="flex items-center gap-sm text-[9px] font-label-caps text-tertiary"><span class="material-symbols-outlined text-[12px]">priority_high</span>AAR-DRIVEN DIRECTIVE: INCROSS-BLOCK OPTIMIZATION</div><div class="grid grid-cols-2 gap-sm"><div class="text-[10px] font-data-mono text-on-surface"><span class="text-on-surface-variant">DIRECTIVE_1:</span> INCLINE INTERVALS [REQUIRED]</div><div class="text-[10px] font-data-mono text-on-surface"><span class="text-on-surface-variant">DIRECTIVE_2:</span> HYDRATION TARGETS [+500ML]</div></div></div>
+<div class="grid grid-cols-7 gap-base mb-md">
+<div class="text-center font-label-caps text-on-surface-variant text-[10px]">MO</div>
+<div class="text-center font-label-caps text-on-surface-variant text-[10px]">TU</div>
+<div class="text-center font-label-caps text-on-surface-variant text-[10px]">WE</div>
+<div class="text-center font-label-caps text-on-surface-variant text-[10px]">TH</div>
+<div class="text-center font-label-caps text-on-surface-variant text-[10px]">FR</div>
+<div class="text-center font-label-caps text-on-surface-variant text-[10px]">SA</div>
+<div class="text-center font-label-caps text-on-surface-variant text-[10px]">SU</div>
+<div class="h-16 wireframe-border bg-black/40 p-1 relative opacity-40">
+<span class="font-data-mono text-[10px]">26</span>
+</div>
+<div class="h-16 wireframe-border bg-black/40 p-1 relative opacity-40">
+<span class="font-data-mono text-[10px]">27</span>
+</div>
+<div class="h-16 wireframe-border bg-black/40 p-1 relative opacity-40">
+<span class="font-data-mono text-[10px]">28</span>
+</div>
+<div class="h-16 wireframe-border bg-surface-container-highest p-1 relative border-primary active-glow">
+<span class="font-data-mono text-[10px] text-primary">01</span>
+<div class="absolute inset-x-1 bottom-1 h-1 bg-primary"></div>
+<div class="absolute top-1 right-1"><div class="w-1.5 h-1.5 rounded-full bg-primary"></div></div>
+</div>
+<div class="h-16 wireframe-border bg-surface-container-low p-1 relative">
+<span class="font-data-mono text-[10px]">02</span>
+</div>
+<div class="h-16 wireframe-border bg-surface-container-low p-1 relative">
+<span class="font-data-mono text-[10px]">03</span>
+</div>
+<div class="h-16 wireframe-border bg-surface-container-low p-1 relative">
+<span class="font-data-mono text-[10px]">04</span>
+</div>
+</div>
+<div class="flex items-center justify-between font-data-mono text-xs text-on-surface-variant pt-base border-t border-outline-variant/30">
+<span class="">PHASE: HYPERTROPHY BLOCK 1</span>
+<span class="">EFFORT: 85%</span>
+</div><div class="mt-base p-base bg-tertiary/5 border border-tertiary/20 flex flex-col gap-1"><div class="flex items-center gap-sm text-[9px] font-label-caps text-tertiary"><span class="material-symbols-outlined text-[12px]">priority_high</span>AAR-DRIVEN DIRECTIVE: INCROSS-BLOCK OPTIMIZATION</div><div class="grid grid-cols-2 gap-sm"><div class="text-[10px] font-data-mono text-on-surface"><span class="text-on-surface-variant">DIRECTIVE_1:</span> INCLINE INTERVALS [REQUIRED]</div><div class="text-[10px] font-data-mono text-on-surface"><span class="text-on-surface-variant">DIRECTIVE_2:</span> HYDRATION TARGETS [+500ML]</div></div></div>
+</section>
+<!-- System Protocols & Mission Parameters -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Protocols Toggle -->
+<div class="bg-surface-container p-md wireframe-border flex flex-col">
+<h3 class="font-label-caps text-label-caps mb-md">[ SYSTEM PROTOCOLS ]</h3>
+<div class="space-y-sm flex-1">
+<label class="flex items-center justify-between p-sm wireframe-border cursor-pointer hover:bg-surface-container-high transition-all group">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="bolt">bolt</span>
+<span class="font-body-bold text-body-bold uppercase">Metafit</span>
+</div>
+<input class="text-primary focus:ring-primary bg-black border-outline-variant" name="protocol" type="radio">
+</label>
+<label class="flex items-center justify-between p-sm wireframe-border cursor-pointer hover:bg-surface-container-high transition-all group border-primary active-glow">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined group-hover:text-primary text-primary" data-icon="fitness_center">fitness_center</span>
+<span class="font-body-bold text-body-bold uppercase">Hypertrophy</span>
+</div>
+<input checked="" class="text-primary focus:ring-primary bg-black border-outline-variant" name="protocol" type="radio">
+</label>
+<label class="flex items-center justify-between p-sm wireframe-border cursor-pointer hover:bg-surface-container-high transition-all group">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="all_inclusive">all_inclusive</span>
+<span class="font-body-bold text-body-bold uppercase">CrossFit</span>
+</div>
+<input class="text-primary focus:ring-primary bg-black border-outline-variant" name="protocol" type="radio">
+</label>
+<label class="flex items-center justify-between p-sm wireframe-border cursor-pointer hover:bg-surface-container-high transition-all group">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="weight">weight</span>
+<span class="font-body-bold text-body-bold uppercase">Resistance Training</span>
+</div>
+<input class="text-primary focus:ring-primary bg-black border-outline-variant" name="protocol" type="radio">
+</label>
+<label class="flex items-center justify-between p-sm wireframe-border cursor-pointer hover:bg-surface-container-high transition-all group">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="rebase">rebase</span>
+<span class="font-body-bold text-body-bold uppercase">Circuit Training</span>
+</div>
+<input class="text-primary focus:ring-primary bg-black border-outline-variant" name="protocol" type="radio">
+</label>
+</div>
+<button class="mt-xl w-full text-primary font-label-caps py-2 hover:bg-primary/5 transition-colors text-[10px] tracking-widest border border-primary/20">
+                    INITIATE SEQUENCE
+                </button>
+</div>
+<!-- Mission Parameters -->
+<div class="bg-surface-container p-md wireframe-border">
+<h3 class="font-label-caps text-label-caps mb-md">[ MISSION: PARAMETERS ]</h3>
+<div class="space-y-md mb-lg">
+<div>
+<div class="flex justify-between text-[10px] font-label-caps text-on-surface-variant mb-1">
+<span class="">FATIGUE TOLERANCE</span>
+<span class="text-primary">MODERATE</span>
+</div>
+<input class="cursor-pointer" max="100" min="0" type="range" value="50">
+</div>
+<div>
+<div class="flex justify-between text-[10px] font-label-caps text-on-surface-variant mb-1">
+<span class="">NEURAL LOAD</span>
+<span class="text-tertiary">HIGH</span>
+</div>
+<div class="h-1 bg-surface-container-highest wireframe-border relative">
+<div class="h-full bg-tertiary w-[90%]"></div>
+</div>
+</div>
+</div>
+<div class="pt-md border-t border-outline-variant/30 space-y-base">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 bg-tertiary"></div>
+<span class="font-label-caps text-[10px] text-on-surface">ENVIRONMENT: OUTDOOR / FIELD</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 bg-primary"></div>
+<span class="font-label-caps text-[10px] text-on-surface">GEAR: RUCK / MINIMALIST</span>
+</div>
+</div>
+</div>
+</div>
+<!-- AI Assistant Advisory -->
+<section class="bg-surface-container p-md wireframe-border border-l-4 border-l-tertiary/50">
+<div class="flex justify-between items-start mb-md">
+<div>
+<h3 class="font-label-caps text-label-caps text-tertiary flex items-center gap-sm">
+<span class="material-symbols-outlined text-base animate-pulse">psychology</span>
+                        [ SENTINEL AI: ADVISORY ]
+                    </h3>
+<p class="text-[10px] font-data-mono text-on-surface-variant uppercase mt-1">Analyzing fatigue (MODERATE) &amp; neural load (HIGH)...</p>
+</div>
+<div class="bg-tertiary/10 px-sm py-xs border border-tertiary/30"><span class="text-[10px] font-label-caps text-tertiary flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">check_circle</span>AUTO-OPTIMIZATION: APPLIED</span></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-sm mb-md">
+<div class="bg-black/40 p-sm wireframe-border">
+<span class="block text-[9px] font-label-caps text-on-surface-variant mb-1 uppercase">Recommended Protocol</span>
+<span class="font-body-bold text-primary">HYPERTROPHY</span>
+<p class="text-[10px] text-on-surface-variant mt-1 italic">Optimized for current recovery state.</p>
+</div>
+<div class="bg-black/40 p-sm wireframe-border">
+<span class="block text-[9px] font-label-caps text-on-surface-variant mb-1 uppercase">Adjustment Alpha</span>
+<span class="font-body-bold text-on-surface uppercase">-15% Volume</span>
+<p class="text-[10px] text-on-surface-variant mt-1 italic">Neutralizing high neural fatigue.</p>
+</div>
+<div class="bg-black/40 p-sm wireframe-border">
+<span class="block text-[9px] font-label-caps text-on-surface-variant mb-1 uppercase">Tactical Focus</span>
+<span class="font-body-bold text-on-surface uppercase">Structural Integrity</span>
+<p class="text-[10px] text-on-surface-variant mt-1 italic">Priority: Joint stabilization.</p>
+</div>
+</div>
+<button class="w-full bg-tertiary/10 border border-tertiary/30 text-tertiary py-2 font-label-caps text-[10px] hover:bg-tertiary/20 transition-all uppercase tracking-widest bg-tertiary/20"><span class="material-symbols-outlined text-sm mr-2">done_all</span>RECOMMENDATIONS APPLIED</button>
+</section>
+<!-- Strength Architect (Exercise List) -->
+<section class="bg-surface-container p-md wireframe-border">
+<h3 class="font-label-caps text-label-caps mb-lg border-b border-outline-variant pb-base inline-block uppercase">Strength Architect</h3>
+<div class="space-y-gutter">
+<!-- Movement A -->
+<div class="space-y-sm">
+<span class="font-label-caps text-[10px] text-on-surface-variant block uppercase">Movement_A</span>
+<div class="flex flex-col md:flex-row gap-md items-start md:items-center">
+<div class="w-full md:w-32">
+<div class="font-body-bold text-lg uppercase tracking-tight">Back Squat</div><span class="text-[9px] font-label-caps text-tertiary block">( -15% OPTIMIZED )</span>
+</div>
+<div class="flex-1 grid grid-cols-4 gap-sm w-full">
+<div class="bg-black p-sm wireframe-border text-center">
+<span class="block text-[9px] font-label-caps text-on-surface-variant">SETS</span>
+<span class="font-data-mono text-primary text-xl">04</span>
+</div>
+<div class="bg-black p-sm wireframe-border text-center">
+<span class="block text-[9px] font-label-caps text-on-surface-variant">REPS</span>
+<span class="font-data-mono text-primary text-xl">05</span>
+</div>
+<div class="bg-black p-sm wireframe-border text-center">
+<span class="block text-[9px] font-label-caps text-on-surface-variant">LOAD%</span>
+<span class="font-data-mono text-primary text-xl">80</span>
+</div>
+<button class="bg-black/50 p-sm wireframe-border flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-base" data-icon="edit">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Movement B -->
+<div class="space-y-sm border-t border-outline-variant/30 pt-gutter">
+<span class="font-label-caps text-[10px] text-on-surface-variant block uppercase">Movement_B</span>
+<div class="flex flex-col md:flex-row gap-md items-start md:items-center">
+<div class="w-full md:w-32">
+<div class="font-body-bold text-lg uppercase tracking-tight">Overhead Press</div><span class="text-[9px] font-label-caps text-tertiary block">( -15% OPTIMIZED )</span>
+</div>
+<div class="flex-1 grid grid-cols-4 gap-sm w-full">
+<div class="bg-black p-sm wireframe-border text-center">
+<span class="block text-[9px] font-label-caps text-on-surface-variant">SETS</span>
+<span class="font-data-mono text-primary text-xl">03</span>
+</div>
+<div class="bg-black p-sm wireframe-border text-center">
+<span class="block text-[9px] font-label-caps text-on-surface-variant">REPS</span>
+<span class="font-data-mono text-primary text-xl">08</span>
+</div>
+<div class="bg-black p-sm wireframe-border text-center">
+<span class="block text-[9px] font-label-caps text-on-surface-variant">LOAD%</span>
+<span class="font-data-mono text-primary text-xl">70</span>
+</div>
+<button class="bg-black/50 p-sm wireframe-border flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-base" data-icon="edit">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<button class="mt-xl w-full border border-outline-variant text-on-surface-variant h-10 font-label-caps text-[10px] uppercase hover:border-primary hover:text-primary transition-all flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-base" data-icon="add">add</span>
+                ADD EXERCISE
+            </button>
+</section>
+<!-- Facility Scan -->
+<div class="relative w-full h-48 wireframe-border overflow-hidden group">
+<img alt="Training Facility" class="w-full h-full object-cover grayscale brightness-[0.3] opacity-60 transition-transform duration-700 group-hover:scale-105" data-alt="A high-contrast cinematic photograph of a rugged tactical training facility at night. Rows of heavy iron weights and power racks are illuminated by sharp, low-key lighting in shades of tactical gold and deep forest green. The atmosphere is intense, focused, and disciplined, suggesting a space for peak human performance. Metal textures and industrial equipment fill the frame in a modern, brutalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASWXdBipBuTKuzi3URQIjZzxfmqffSdzL9lzLMOgvm0wEGXni2aRZ6eIJNFu1zok8VQWDxv6OUEDIwGOxeIXiXWUlrkXhu9EtN-oHMoPxnppfMSaglCD5TldNGeazCIo9cKM-aGUssdqnsWSZCVTwFZBmDMlR--0fg6ucwc116pCdQ3Rp8oB_YcJDePPMQnEIPL7BFy7RA5qcilMUhJODClzFBMbPq9gYHZ7ZD-oqIraqt2QQHikbJV2bPTEvZ8ms5yzVoOpMqphb2">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-md left-md border border-primary/50 bg-black/80 px-sm py-xs">
+<span class="font-label-caps text-[10px] text-primary">LIVE SCAN: HQ_FACILITY_01</span>
+</div>
+<!-- Scanline Effect -->
+<div class="absolute inset-0 pointer-events-none bg-[linear-gradient(transparent_50%,rgba(63,71,39,0.1)_50%)] bg-[length:100%_4px] opacity-20"></div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container-lowest border-t border-primary fixed bottom-0 w-full z-50">
+<div class="flex justify-around items-center h-16 w-full max-w-[820px] mx-auto px-base"><a class="flex flex-col items-center justify-center text-on-surface-variant w-1/6 h-full hover:bg-surface-container-high transition-all" href="#"><span class="material-symbols-outlined" data-icon="dashboard">dashboard</span><span class="font-label-caps text-[9px]">DASHBOARD</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant w-1/6 h-full hover:bg-surface-container-high transition-all" href="#"><span class="material-symbols-outlined" data-icon="target">target</span><span class="font-label-caps text-[9px]">MISSIONS</span></a><a class="flex flex-col items-center justify-center text-primary w-1/6 h-full bg-primary/5 border-t-2 border-primary transition-all" href="#"><span class="material-symbols-outlined" data-icon="fitness_center" style="font-variation-settings: &#39;FILL&#39; 1;">fitness_center</span><span class="font-label-caps text-[9px]">TRAINING</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant w-1/6 h-full hover:bg-surface-container-high transition-all" href="#"><span class="material-symbols-outlined" data-icon="bedtime">bedtime</span><span class="font-label-caps text-[9px]">RECOVERY</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant w-1/6 h-full hover:bg-surface-container-high transition-all" href="#"><span class="material-symbols-outlined" data-icon="hub">hub</span><span class="font-label-caps text-[9px]">INTEL</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant w-1/6 h-full hover:bg-surface-container-high transition-all" href="#"><span class="material-symbols-outlined" data-icon="assignment">assignment</span><span class="font-label-caps text-[9px]">AAR</span></a></div>
+</nav>
+<script>
+        // Radio toggle UI update
+        document.querySelectorAll('input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                document.querySelectorAll('label').forEach(label => {
+                    label.classList.remove('border-primary', 'active-glow');
+                    // Reset icon color
+                    const icon = label.querySelector('.material-symbols-outlined');
+                    if (icon) icon.classList.replace('text-primary', 'text-on-surface-variant');
+                });
+                if(e.target.checked) {
+                    const label = e.target.closest('label');
+                    label.classList.add('border-primary', 'active-glow');
+                    const icon = label.querySelector('.material-symbols-outlined');
+                    if (icon) icon.classList.replace('text-on-surface-variant', 'text-primary');
+                }
+            });
+        });
+
+        // Simple flicker effect for headers
+        const scanlines = document.querySelectorAll('h1, h2');
+        setInterval(() => {
+            if(Math.random() > 0.99) {
+                const target = scanlines[Math.floor(Math.random() * scanlines.length)];
+                target.style.opacity = '0.5';
+                setTimeout(() => target.style.opacity = '1', 40);
+            }
+        }, 200);
+    </script>
+
+
+</body></html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sentinel Ready - Neural Scan</title>
+<script type='text/javascript' nonce='bLV+nxgiCLiUhESBuMH4pw==' src='https://contribution.usercontent.google.com/38x3BVut58BRKmceO3JdXKDTktHvuAZ8nrvz7P3WL6hKYRsdIhfibtJpRneV8VRf71rz573QQmjJMVOsoBS-BkSAUf_n4brTYvPgUFmyPUsXEvEeJE-qL9z3VsPcSrB0WHbOYlKMXB46xrGR9K80QqnbmrfP4GXpJmEHto9yDLfJT3jdA_PNEfoM3v9GPubONIWV4ASCSmFzyUpMApCQA6B-CPS1YcC-aw74pLEKpnSf2D4cO5FwH5Kij-FqyPHAg_Zzq1U6AQse8MGueVdwRCRFG0E0-bKJKcpVgVRialyDsACnBDl9yBF5vR8xqqvsEELF3A_f9B-4V8leFkozUy3z02L5UOugPxRMY-Tg99tsngxvDZ_JpgajW_mcd8Jl8lrB_p5rsGdHTjsUb-JQ5jKJWAaj6UVTcbI2DRZmPJfHeoxbJma84ZzRYmR5qxVWECd2pY0zgEkXrJkwWUI92png6yQxeSGws93fdWzdgXSewi12dvbvcreKrtTiuA43GX-G_sGhIzc3JD8HIz5y4p_2J0pOzZuEfxLaHOCUQP8krZgv69XBN5dqYcav9nAFptUPEfXSKpT4P-YYeXPTHcIxwFe0L6elu2_Zsz0zka02ok9DGaZSRJfbss-wIVJc-yXRWzuukBU-KRzc4fcsxy3F6h5rkHMqywM31SilDoBxFM7bqxid1CIcoh54yfnARoMeUcfPQd_It8ijCx0JDQnqtgSBZEbP8OldGvYJJXfDwGJ0MP9VeBXVPD3dKarnpp-HDG-DBquWLRmARlc8opQEKmWQ5pFOpdlL4cY9'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;800&amp;family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary": "#003916",
+                      "secondary-fixed-dim": "#c2cba1",
+                      "surface-container": "#18221c",
+                      "error-container": "#93000a",
+                      "error": "#ffb4ab",
+                      "surface-container-lowest": "#07100b",
+                      "surface-bright": "#313c35",
+                      "on-primary-fixed": "#281900",
+                      "inverse-on-surface": "#28332d",
+                      "inverse-surface": "#dae5dc",
+                      "on-secondary": "#2c3315",
+                      "outline": "#9c8f7d",
+                      "tertiary-fixed": "#65ff91",
+                      "on-primary": "#432c00",
+                      "surface-container-low": "#141e18",
+                      "surface": "#0b1510",
+                      "inverse-primary": "#7e5700",
+                      "on-tertiary-fixed-variant": "#005323",
+                      "on-primary-fixed-variant": "#604100",
+                      "on-background": "#dae5dc",
+                      "on-error": "#690005",
+                      "on-tertiary-fixed": "#00210a",
+                      "surface-container-high": "#222c26",
+                      "on-tertiary-container": "#003112",
+                      "surface-variant": "#2d3731",
+                      "on-secondary-fixed": "#171e04",
+                      "on-secondary-fixed-variant": "#424a2a",
+                      "on-error-container": "#ffdad6",
+                      "secondary": "#c2cba1",
+                      "primary": "#f4bd5f",
+                      "tertiary-container": "#00a74e",
+                      "on-primary-container": "#3a2600",
+                      "surface-tint": "#f4bd5f",
+                      "primary-container": "#b9882f",
+                      "tertiary-fixed-dim": "#21e371",
+                      "secondary-fixed": "#dee7bb",
+                      "surface-dim": "#0b1510",
+                      "outline-variant": "#4f4537",
+                      "on-surface": "#dae5dc",
+                      "on-secondary-container": "#b4bd93",
+                      "background": "#0b1510",
+                      "tertiary": "#21e371",
+                      "primary-fixed-dim": "#f4bd5f",
+                      "primary-fixed": "#ffdeac",
+                      "surface-container-highest": "#2d3731",
+                      "on-surface-variant": "#d3c4b1",
+                      "secondary-container": "#444c2c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "xl": "24px",
+                      "sm": "8px",
+                      "xs": "4px",
+                      "base": "4px",
+                      "margin-mobile": "10px",
+                      "lg": "16px",
+                      "gutter": "12px",
+                      "md": "12px",
+                      "margin-desktop": "18px"
+              },
+              "fontFamily": {
+                      "label-caps": ["JetBrains Mono"],
+                      "display-lg": ["Space Grotesk"],
+                      "headline-md": ["Space Grotesk"],
+                      "body-bold": ["Inter"],
+                      "body-base": ["Inter"],
+                      "data-mono": ["JetBrains Mono"],
+                      "display-lg-mobile": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}],
+                      "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                      "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                      "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                      "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #050e09; /* Level 0 Background */
+            color: #dae5dc;
+        }
+        .tactical-border { border: 1px solid #3F4727; }
+        .active-border { border: 1px solid #B5852C; }
+        .indicator-dot { width: 8px; height: 8px; border-radius: 0; }
+        .gauge-ring {
+            stroke-dasharray: 283;
+            stroke-dashoffset: 62; /* 78% of 283 */
+            transition: stroke-dashoffset 1s ease-in-out;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 max-w-[820px] mx-auto">
+<button class="text-primary active:opacity-80 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md uppercase text-primary tracking-tighter">[ NEURAL SCAN: COMPLETE ]</h1>
+<button class="text-primary active:opacity-80 transition-colors">
+<span class="material-symbols-outlined">sensors</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-20 pb-20 px-margin-mobile max-w-[820px] mx-auto w-full flex flex-col gap-lg">
+<!-- Hero Section: Gauge -->
+<section class="bg-[#111d15] p-md tactical-border flex flex-col items-center justify-center relative overflow-hidden">
+<div class="absolute top-0 left-0 p-xs bg-primary-container text-on-primary-container font-label-caps text-label-caps">
+                [ SCAN: REALTIME ]
+            </div>
+<div class="relative w-48 h-48 mt-lg">
+<svg class="w-full h-full transform -rotate-90">
+<circle cx="96" cy="96" fill="transparent" r="45" stroke="#3F4727" stroke-width="8"></circle>
+<circle class="gauge-ring" cx="96" cy="96" fill="transparent" r="45" stroke="#f4bd5f" stroke-width="10" style="stroke-dashoffset: 0;"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center rotate-90">
+<span class="font-display-lg text-display-lg text-primary">100%</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant">DRIVE_CAP</span>
+</div>
+</div>
+<div class="mt-lg w-full flex justify-between items-end">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant">NEURAL DRIVE INDEX</span>
+<span class="font-headline-md text-headline-md text-primary">OPTIMAL (94%)</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-center gap-xs"><div class="indicator-dot bg-tertiary"></div><span class="font-label-caps text-label-caps text-tertiary">LATENCY: STABLE</span></div>
+<span class="font-data-mono text-data-mono text-on-surface-variant">SIG: LOW_VARIANCE</span>
+</div>
+</div>
+</section>
+<!-- Frequency Analysis Chart -->
+<section class="bg-[#111d15] p-md tactical-border">
+<div class="flex justify-between items-center mb-md border-b border-outline-variant pb-xs">
+<span class="font-label-caps text-label-caps text-primary">FREQUENCY ANALYSIS</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">UNIT: HZ/μV</span>
+</div>
+<div class="h-40 flex items-end justify-between gap-sm border-l border-b border-outline-variant p-sm"><div class="flex flex-col items-center w-full gap-xs"><div class="w-full bg-primary h-28"></div><span class="font-label-caps text-[9px] text-primary">ALPHA</span></div><div class="flex flex-col items-center w-full gap-xs"><div class="w-full bg-primary h-24"></div><span class="font-label-caps text-[9px] text-primary">BETA</span></div><div class="flex flex-col items-center w-full gap-xs"><div class="w-full bg-primary-container opacity-40 h-12"></div><span class="font-label-caps text-[9px]">THETA</span></div><div class="flex flex-col items-center w-full gap-xs"><div class="w-full bg-primary-container opacity-20 h-8"></div><span class="font-label-caps text-[9px]">DELTA</span></div></div>
+<div class="mt-md p-xs bg-[#000000] border border-outline-variant">
+<p class="font-data-mono text-data-mono text-on-surface-variant leading-tight"><span class="text-tertiary font-bold">&gt; DIAGNOSTIC:</span> Alpha/Beta ratio normalized. Central Nervous System shows high recovery potential. Readiness for deployment: 100%.</p>
+</div>
+</section>
+<!-- Readiness Trends (Sparkline) -->
+<section class="bg-[#111d15] p-md tactical-border">
+<div class="flex justify-between items-center mb-md border-b border-outline-variant pb-xs">
+<span class="font-label-caps text-label-caps text-primary">7-DAY RECOVERY TREND</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">BASELINE: 85%</span>
+</div>
+<div class="relative h-20 w-full overflow-hidden">
+<!-- Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between opacity-10">
+<div class="w-full h-px bg-on-surface"></div>
+<div class="w-full h-px bg-on-surface"></div>
+<div class="w-full h-px bg-on-surface"></div>
+</div>
+<!-- Sparkline SVG -->
+<svg class="absolute inset-0 w-full h-full" preserveaspectratio="none" viewbox="0 0 100 40">
+<path d="M0 32 L20 30 L40 22 L60 18 L80 12 L100 8" fill="none" stroke="#f4bd5f" stroke-width="2"></path>
+<line stroke="#3F4727" stroke-dasharray="2,2" x1="0" x2="100" y1="15" y2="15"></line>
+</svg>
+</div>
+<div class="flex justify-between mt-sm">
+<span class="font-data-mono text-[9px] text-on-surface-variant">T-7D</span>
+<span class="font-data-mono text-[9px] text-primary">CURRENT</span>
+</div>
+</section>
+<!-- Tactical Recommendations -->
+<section class="flex flex-col gap-sm">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant px-xs">[ MISSION READINESS PROTOCOLS ]</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-sm">
+<!-- Recommendation 1 -->
+<div class="bg-[#111d15] p-md tactical-border flex items-center gap-md hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="w-10 h-10 flex items-center justify-center bg-primary-container text-on-primary-container active-border">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-bold text-body-bold text-primary group-hover:underline">Deployment Authorization</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">Status: Sentinel Ready</span>
+</div>
+</div>
+<!-- Recommendation 2 -->
+<div class="bg-[#111d15] p-md tactical-border flex items-center gap-md hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="w-10 h-10 flex items-center justify-center bg-primary-container text-on-primary-container active-border">
+<span class="material-symbols-outlined">nightlight</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-bold text-body-bold text-primary group-hover:underline">Neural Buffer Clear</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">Resilience: 98th Percentile</span>
+</div>
+</div>
+<!-- Recommendation 3 -->
+<div class="bg-[#111d15] p-md tactical-border flex items-center gap-md hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="w-10 h-10 flex items-center justify-center bg-primary-container text-on-primary-container active-border">
+<span class="material-symbols-outlined">medication</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-bold text-body-bold text-primary group-hover:underline">Magnesium Supplementation</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">Dosage: 400mg Bisglycinate</span>
+</div>
+</div>
+<!-- Recommendation 4 -->
+<div class="bg-[#111d15] p-md tactical-border flex items-center gap-md hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="w-10 h-10 flex items-center justify-center bg-primary-container text-on-primary-container active-border">
+<span class="material-symbols-outlined">thermostat</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-bold text-body-bold text-primary group-hover:underline">Thermal Regulation</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">Contrast Shower: 3min / 1min</span>
+</div>
+</div>
+</div>
+</section>
+<!-- System Info Footer -->
+<footer class="mt-lg mb-md flex flex-col items-center gap-xs opacity-50">
+<span class="font-data-mono text-[10px] uppercase">SNTL_NEURAL_SENSE_v.5.1.0</span>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[12px]">lock</span>
+<span class="font-data-mono text-[10px] uppercase">ENCRYPTION: ACTIVE</span>
+</div>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface-container border-t border-primary">
+<div class="flex justify-around items-center h-16 px-margin-mobile max-w-[820px] mx-auto">
+<!-- Dashboard Tab -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-all active:scale-95 duration-100">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-caps text-label-caps">DASHBOARD</span>
+</button>
+<!-- Plan/Recovery Tab (ACTIVE) -->
+<button class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-1 hover:bg-surface-container-high transition-all active:scale-95 duration-100">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-label-caps text-label-caps">PLAN</span>
+</button>
+<!-- Reports Tab -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-all active:scale-95 duration-100">
+<span class="material-symbols-outlined">description</span>
+<span class="font-label-caps text-label-caps">REPORTS</span>
+</button>
+<!-- Profile Tab -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-all active:scale-95 duration-100">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-label-caps text-label-caps">PROFILE</span>
+</button>
+</div>
+</nav>
+<script>
+        // Simple interactivity for the gauge
+        document.addEventListener('DOMContentLoaded', () => {
+            const gauge = document.querySelector('.gauge-ring');
+            if (gauge) {
+                // Trigger animation after load
+                setTimeout(() => {
+                    gauge.style.strokeDashoffset = '62';
+                }, 300);
+            }
+        });
+    </script>
+</body></html>

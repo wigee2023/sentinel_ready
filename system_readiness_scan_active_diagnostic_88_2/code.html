@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SENTINEL | SYSTEM READINESS SCAN</title>
+<script type='text/javascript' nonce='HpLI8VJxIVqaj/8v/b+aXg==' src='https://contribution.usercontent.google.com/60VIYjp99vjHtZq8eLTvwVKfKcVAm_pa_SJrNa0jdyIXEwzC-u984CXkpZ5JuVuz1bmGHhwSowXZApEMW1mkU73AE8F6N1_NImRVRsEOS3sSOtzD-wASTdOVXEf9exn83XoS7HWAAtaWmGkZ3vTjH-Y-VSd6zFTSbz25MOlOWjJS7pobyPketfvlyLZr_Y1krPmh6Nosi06gwLpvOXTnLuSmt7UxJQODmt99MrUcLQef1zHbEnDiyIQrkHOc9Z8zrUEymGpwXYEpxqrWsXLml-XhYwbLnHzWavrZ94uKcjZIX6yNspXNRvb4aowftvlECRjr35Fr7wk0_rVCetYsEvLTzXDWop9eGBVbhBCkOOp2lLUM37xLdksLOT036yopqfcHQPwFhbSh31-umFtU4f4EPZ_EqvEcRnVrF4lnXUEfp4C7Bxpn0HNAmFZ9zRDD6gpQK73D4ijkl-XFA3k7BJ7DV9sSLF521cMLhXcMpmgvZepy0K_nIw6a5Fu8TzLsZgxDjYcD5Lf3r9O875_6YIJQ7HslLldJxsBiKV59DBEKxb00_j8zZJC9ZF8RwKQoUOdl7Ui7H-tOrJ037Q9xwQqDnB0PjTXy5898if29D2UHFLl8hvYZDUDgEoa4Vwn6GKHGrkKuad0Q_Cv2qNgcU6ROWzf_yyF-NJaBFS_YLm06-MI-2bEYfo4OgL-nRGs7pLA6Dr1yEGH0dogonNmp5lk-Voidb3beFrqRKMTNlvOKUyoxd5CN0CanQG9iV5dkAg3k3DzGp2-kSZgfe_LjDE60LmpjSxeRyh2M7DiX'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;800&amp;family=Space+Grotesk:wght@400;700;800;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes radar-pulse {
+            0% { transform: scale(0.95); opacity: 0.5; }
+            50% { transform: scale(1.05); opacity: 0.8; }
+            100% { transform: scale(0.95); opacity: 0.5; }
+        }
+        .radar-glow {
+            animation: radar-pulse 3s infinite ease-in-out;
+        }
+        .scan-line {
+            height: 2px;
+            background: #f4bd5f;
+            box-shadow: 0 0 15px #f4bd5f;
+            position: absolute;
+            width: 100%;
+            top: 0;
+            animation: scan-move 4s linear infinite;
+        }
+        @keyframes scan-move {
+            0% { top: 0%; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+        .log-gradient {
+            background: linear-gradient(to bottom, transparent, #0b1510 90%);
+        }
+        .flicker {
+            animation: flicker 0.2s infinite;
+        }
+        @keyframes flicker {
+            0% { opacity: 1; }
+            50% { opacity: 0.8; }
+            100% { opacity: 1; }
+        }
+    </style>
+<!-- Tailwind Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#604100",
+                        "on-secondary": "#2c3315",
+                        "secondary": "#c2cba1",
+                        "tertiary-fixed": "#65ff91",
+                        "error-container": "#93000a",
+                        "inverse-primary": "#7e5700",
+                        "background": "#0b1510",
+                        "tertiary": "#21e371",
+                        "outline": "#9c8f7d",
+                        "on-surface": "#dae5dc",
+                        "primary": "#f4bd5f",
+                        "on-primary-fixed": "#281900",
+                        "on-tertiary-fixed-variant": "#005323",
+                        "secondary-container": "#444c2c",
+                        "surface-variant": "#2d3731",
+                        "surface-dim": "#0b1510",
+                        "error": "#ffb4ab",
+                        "surface-container-lowest": "#07100b",
+                        "primary-fixed-dim": "#f4bd5f",
+                        "surface": "#0b1510",
+                        "inverse-surface": "#dae5dc",
+                        "surface-bright": "#313c35",
+                        "on-tertiary-container": "#003112",
+                        "on-secondary-fixed-variant": "#424a2a",
+                        "on-secondary-fixed": "#171e04",
+                        "on-tertiary": "#003916",
+                        "on-surface-variant": "#d3c4b1",
+                        "surface-tint": "#f4bd5f",
+                        "surface-container-high": "#222c26",
+                        "tertiary-container": "#00a74e",
+                        "surface-container": "#18221c",
+                        "primary-fixed": "#ffdeac",
+                        "on-primary": "#432c00",
+                        "tertiary-fixed-dim": "#21e371",
+                        "on-secondary-container": "#b4bd93",
+                        "on-background": "#dae5dc",
+                        "surface-container-low": "#141e18",
+                        "primary-container": "#b9882f",
+                        "surface-container-highest": "#2d3731",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#c2cba1",
+                        "outline-variant": "#4f4537",
+                        "on-tertiary-fixed": "#00210a",
+                        "inverse-on-surface": "#28332d",
+                        "secondary-fixed": "#dee7bb",
+                        "on-primary-container": "#3a2600",
+                        "on-error": "#690005"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "lg": "16px",
+                        "margin-desktop": "18px",
+                        "xs": "4px",
+                        "xl": "24px",
+                        "sm": "8px",
+                        "md": "12px",
+                        "gutter": "12px",
+                        "base": "4px",
+                        "margin-mobile": "10px"
+                    },
+                    "fontFamily": {
+                        "data-mono": ["JetBrains Mono"],
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-md": ["Space Grotesk"],
+                        "display-lg-mobile": ["Space Grotesk"],
+                        "body-bold": ["Inter"],
+                        "body-base": ["Inter"],
+                        "display-lg": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}],
+                        "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                        "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-base selection:bg-primary selection:text-on-primary">
+<!-- Top App Bar -->
+<header class="bg-surface border-b border-primary fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 max-w-[820px] left-1/2 -translate-x-1/2"><div class="flex items-center gap-sm"><span class="material-symbols-outlined text-primary">menu</span><h1 class="font-headline-md text-headline-md uppercase text-primary tracking-tighter">[ SENTINEL READY ]</h1></div><div class="flex items-center gap-md"><div class="w-10 h-10 bg-secondary-container rounded-full overflow-hidden border border-primary"><img alt="Operator" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlzdumUAKvcrZ8dzycBhHh2gVKsd6tII_L7BGoEtNiCL0T_k9OsshPjT3dzqhAny40pFK64vG2_2nouiG4dxsPr3d8I6YLI4SXjrwkfTHUlg_tjWv6aaESmt_DI_Yj_9r4tUnCjN7RACloA7KehMwIADDfuYVur8116XNX-NGhH-PRAXQ4ZeS-cmcrNbUil0bjXC0L9IroIPtJL9TvgxpTZwt6NVyUwwYR02ExuvyMOBuy4SCQEWs-pr2Xp2NCmA2twtWtVgxFcYDj"/></div></div></header>
+<!-- Main Content Canvas -->
+<main class="pt-16 pb-24 px-margin-mobile max-w-[820px] mx-auto min-h-screen flex flex-col gap-lg">
+<!-- Header Status -->
+<section class="flex items-center justify-between border border-secondary-container bg-surface-container-low p-md">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase">[ STATUS ]</span>
+<div class="flex items-center gap-sm mt-1">
+<span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_#f4bd5f] flicker"></span>
+<span class="font-headline-md text-headline-md text-primary">SCAN IN PROGRESS</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-secondary uppercase">UPLINK</span>
+<p class="font-data-mono text-data-mono text-on-surface">ACTIVE_SECURE</p>
+</div>
+</section>
+<!-- Central Diagnostic Ring -->
+<section class="relative flex flex-col items-center justify-center aspect-square w-full max-w-[320px] mx-auto mt-lg">
+<!-- Radar Outer Ring -->
+<div class="absolute inset-0 border-[1px] border-secondary-container rounded-full opacity-30"></div>
+<div class="absolute inset-4 border-[1px] border-secondary-container rounded-full opacity-50"></div>
+<div class="absolute inset-8 border-[2px] border-primary rounded-full opacity-20 radar-glow"></div>
+<!-- Rotating Components -->
+<div class="absolute inset-0 border-t-2 border-primary rounded-full animate-[spin_4s_linear_infinite] opacity-60"></div>
+<div class="absolute inset-12 border-b-2 border-primary rounded-full animate-[spin_8s_linear_reverse_infinite] opacity-40"></div>
+<!-- Percentage Display -->
+<div class="z-10 text-center">
+<p class="font-label-caps text-label-caps text-secondary mb-1">DIAGNOSTIC SCAN</p>
+<h2 class="font-display-lg-mobile text-[64px] text-primary leading-none font-black" id="main-progress">88%</h2>
+<div class="w-24 h-1 bg-secondary-container mx-auto mt-2 relative overflow-hidden">
+<div class="absolute h-full bg-primary w-[72%]" id="main-bar" style="width: 88%"></div>
+</div>
+</div>
+<!-- Scanning Line Effect -->
+<div class="scan-line pointer-events-none"></div>
+</section>
+<!-- Data Readouts Grid -->
+<section class="grid grid-cols-1 gap-md"><div class="bg-surface-container p-md border border-secondary-container flex justify-between items-center"><div class="flex flex-col"><span class="font-label-caps text-label-caps text-secondary uppercase">NEURAL DRIVE</span><span class="font-data-mono text-data-mono text-on-surface">LATENCY_BUFFER_CHECK</span></div><div class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary flicker"></span><span class="font-data-mono text-[10px] text-primary">ANALYZING</span></div></div><div class="bg-surface-container p-md border border-secondary-container flex justify-between items-center"><div class="flex flex-col"><span class="font-label-caps text-label-caps text-secondary uppercase">METABOLIC FLUX</span><span class="font-data-mono text-data-mono text-on-surface">GLYCO_LIPID_SYNC</span></div><div class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span><span class="font-data-mono text-[10px] text-tertiary">CALIBRATED</span></div></div><div class="bg-surface-container p-md border border-secondary-container flex justify-between items-center"><div class="flex flex-col"><span class="font-label-caps text-label-caps text-secondary uppercase">VITAL STABILITY</span><span class="font-data-mono text-data-mono text-on-surface">HEART_RATE_VAR_OK</span></div><div class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span><span class="font-data-mono text-[10px] text-tertiary">OPTIMAL</span></div></div><div class="bg-surface-container p-md border border-secondary-container flex justify-between items-center"><div class="flex flex-col"><span class="font-label-caps text-label-caps text-secondary uppercase">LOAD DISTRIBUTION</span><span class="font-data-mono text-data-mono text-on-surface">C_O_M_VERTICAL_ALIGN</span></div><div class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span><span class="font-data-mono text-[10px] text-tertiary">BALANCED</span></div></div></section>
+<!-- System Log -->
+<section class="bg-black border border-secondary-container p-md flex flex-col gap-sm max-h-48 overflow-hidden relative">
+<span class="font-label-caps text-label-caps text-primary border-b border-secondary-container pb-xs">[ SYSTEM LOG ]</span>
+<div class="flex flex-col gap-xs font-data-mono text-[10px] text-secondary" id="log-container">
+<p>&gt; HEART RATE SYNC... <span class="text-tertiary">OK</span></p>
+<p>&gt; GPS LOCK... <span class="text-tertiary">ACTIVE</span></p>
+<p>&gt; LOADOUT STABILIZATION... <span class="text-tertiary">VERIFIED</span></p>
+<p>&gt; THERMAL SHIELD... <span class="text-tertiary">ENGAGED</span></p>
+<p>&gt; CRYPTO-HASH... <span class="text-primary">VALIDATING</span></p>
+<p>&gt; EXTERNAL SENSORS... <span class="text-tertiary">OK</span></p>
+<p>&gt; SATELLITE COMMS... <span class="text-tertiary">STABLE</span></p>
+<p>&gt; LOCAL MESH... <span class="text-error">OFFLINE</span></p>
+</div>
+<div class="absolute bottom-0 left-0 right-0 h-12 log-gradient pointer-events-none"></div>
+</section>
+<!-- Action Buttons -->
+<section class="flex flex-col gap-sm pb-12">
+<button class="bg-primary text-on-primary-fixed font-label-caps text-label-caps h-12 flex items-center justify-center w-full active:scale-95 transition-all">
+                COMMAND DASHBOARD
+            </button>
+<button class="border border-primary text-primary font-label-caps text-label-caps h-12 flex items-center justify-center w-full active:opacity-70 transition-all">
+                ABORT SCAN
+            </button>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-surface border-t border-primary h-20 max-w-[820px] mx-auto z-50 flex justify-around items-center"><div class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-2 pb-2 transition-all cursor-pointer"><span class="material-symbols-outlined" data-icon="dashboard">dashboard</span><span class="font-label-caps text-[10px] mt-1">DASHBOARD</span></div><div class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-2 hover:bg-secondary-container/10 transition-all cursor-pointer"><span class="material-symbols-outlined" data-icon="assignment">assignment</span><span class="font-label-caps text-[10px] mt-1">MISSIONS</span></div><div class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-2 hover:bg-secondary-container/10 transition-all cursor-pointer"><span class="material-symbols-outlined" data-icon="construction">construction</span><span class="font-label-caps text-[10px] mt-1">BUILDER</span></div><div class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-2 hover:bg-secondary-container/10 transition-all cursor-pointer"><span class="material-symbols-outlined" data-icon="visibility">visibility</span><span class="font-label-caps text-[10px] mt-1">INTEL</span></div></nav>
+<script>
+        // Simulate real-time progress update
+        let progress = 72;
+        const progressEl = document.getElementById('main-progress');
+        const progressBar = document.getElementById('main-bar');
+
+        setInterval(() => {
+            if (progress < 100) {
+                progress += Math.random() * 0.5;
+                if (progress > 100) progress = 100;
+                progressEl.innerText = Math.floor(progress) + '%';
+                progressBar.style.width = progress + '%';
+            } else {
+                progress = 72; // Reset for demo loop
+            }
+        }, 800);
+
+        // Simple scrolling log effect
+        const logContainer = document.getElementById('log-container');
+        const logMessages = [
+            "> ATMOSPHERIC PRESSURE... STABLE",
+            "> HULL INTEGRITY... 98%",
+            "> BIO-SYNC RATE... OPTIMAL",
+            "> TARGETING ARRAY... CALIBRATING",
+            "> NEURAL LINK... REINFORCED",
+            "> POWER LEVELS... NOMINAL",
+            "> COOLING SYSTEMS... ACTIVE"
+        ];
+
+        setInterval(() => {
+            const firstChild = logContainer.firstElementChild;
+            logContainer.removeChild(firstChild);
+            
+            const p = document.createElement('p');
+            const msg = logMessages[Math.floor(Math.random() * logMessages.length)];
+            p.innerHTML = msg;
+            p.classList.add('fade-in');
+            logContainer.appendChild(p);
+        }, 3000);
+    </script>
+</body></html>

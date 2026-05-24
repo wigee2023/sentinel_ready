@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sentinel Ready Tactical Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;800&family=Space+Grotesk:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="scan-overlay" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="app-frame topbar__inner">
+        <button class="icon-button" type="button" aria-label="Open security overview">
+          <span aria-hidden="true">SH</span>
+        </button>
+        <div>
+          <p class="eyebrow">[ SENTINEL READY ]</p>
+          <h1>Command Dashboard</h1>
+        </div>
+        <div class="status-chip" aria-label="System status green">
+          <span class="status-light status-light--green" aria-hidden="true"></span>
+          GREEN
+        </div>
+      </div>
+    </header>
+
+    <main class="app-frame app-shell" id="main-content">
+      <section class="hero-panel" aria-labelledby="system-status-heading">
+        <div>
+          <p class="eyebrow">[ SYSTEM: STATUS ]</p>
+          <h2 id="system-status-heading">100% Nominal</h2>
+          <p class="support-copy">All tactical readiness lanes are clear. Team, logistics, recovery, and active mission metrics are inside operating thresholds.</p>
+        </div>
+        <button class="primary-action" type="button" data-action="deploy">Initiate Deployment</button>
+      </section>
+
+      <section class="metric-grid" aria-label="Readiness metrics">
+        <article class="metric-card">
+          <p class="eyebrow">Strength</p>
+          <strong>B+</strong>
+          <span>Load tolerance stable</span>
+        </article>
+        <article class="metric-card">
+          <p class="eyebrow">Cardio</p>
+          <strong>A-</strong>
+          <span>Zone recovery clean</span>
+        </article>
+        <article class="metric-card metric-card--active">
+          <p class="eyebrow">Ruck</p>
+          <strong>S</strong>
+          <span>10 km profile ready</span>
+        </article>
+        <article class="metric-card">
+          <p class="eyebrow">Recovery</p>
+          <strong>B</strong>
+          <span>Sleep debt minor</span>
+        </article>
+      </section>
+
+      <div class="dashboard-grid">
+        <section class="panel" aria-labelledby="team-heading">
+          <div class="panel__header">
+            <h2 id="team-heading">[ Team: Alpha ]</h2>
+            <span class="data-value data-value--green">4/4</span>
+          </div>
+          <ul class="operator-list">
+            <li><span>OPR-01 [GHOST]</span><span class="status-light status-light--green" aria-label="ready"></span></li>
+            <li><span>OPR-02 [VIPER]</span><span class="status-light status-light--green" aria-label="ready"></span></li>
+            <li><span>OPR-03 [MACE]</span><span class="status-light status-light--green" aria-label="ready"></span></li>
+            <li><span>OPR-04 [AXIS]</span><span class="status-light status-light--amber" aria-label="monitor"></span></li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="logistics-heading">
+          <div class="panel__header">
+            <h2 id="logistics-heading">[ Logistics: Core ]</h2>
+            <span class="status-chip">BALANCED</span>
+          </div>
+          <div class="two-up">
+            <div class="well">
+              <p class="eyebrow">Hydration</p>
+              <strong>Optimal</strong>
+            </div>
+            <div class="well">
+              <p class="eyebrow">Load Bal</p>
+              <strong>22 kg</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel panel--wide" aria-labelledby="mission-heading">
+          <div class="panel__header">
+            <h2 id="mission-heading">[ Mission Briefing ]</h2>
+            <span class="status-chip">NEXT SESSION</span>
+          </div>
+          <div class="mission-row">
+            <div>
+              <h3>Ruck: 10 km / 20 kg Pack</h3>
+              <p>Focus: sustained Zone 3 exertion with heavy structural loading. Terrain profile is undulating with two recovery windows.</p>
+            </div>
+            <button class="secondary-action" type="button" data-action="start-session">Execute Session</button>
+          </div>
+        </section>
+
+        <section class="panel panel--wide" aria-labelledby="load-heading">
+          <div class="panel__header">
+            <h2 id="load-heading">[ Weekly Load Risk ]</h2>
+            <span class="data-value data-value--green">LOW RISK</span>
+          </div>
+          <div class="bar-chart" role="img" aria-label="Weekly training load chart showing moderate load and low risk">
+            <span style="height: 20%"></span>
+            <span style="height: 35%"></span>
+            <span style="height: 30%"></span>
+            <span style="height: 55%"></span>
+            <span class="bar-chart__active" style="height: 40%"></span>
+            <span style="height: 25%"></span>
+            <span class="bar-chart__forecast" style="height: 8%"></span>
+          </div>
+          <div class="chart-labels" aria-hidden="true">
+            <span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <div class="app-frame bottom-nav__inner">
+        <a href="#main-content" aria-current="page">Dashboard</a>
+        <a href="#mission-heading">Missions</a>
+        <a href="#load-heading">Builder</a>
+        <a href="#logistics-heading">Gear</a>
+        <a href="#team-heading">Intel</a>
+      </div>
+    </nav>
+
+    <div class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

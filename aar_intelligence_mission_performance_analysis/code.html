@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AAR Intelligence - Sentinel Ready</title>
+<script type='text/javascript' nonce='1NgJxGUrKhSzzOQlvLIAgw==' src='https://contribution.usercontent.google.com/X9mZ3nlioCgYCz5ShL7dAq7esCaUIZSKG4qhMX6KbQ2obqDgL3gpSALoQ5wVftWqlNLnBiUGPx8WSRHNwR03CCDKYSTI0VKATLIsIk1DVIlbiJVDrFhhMuYsdkh58QP3pk9_vi7kYDCam1UTULu73mz6u1lAG84MUzPCfAEsetOz3Y5OPfNoepN28jqmAlrx52Wo2IWFYwp0mNZwIXY7R0KkzXyWcIT4-r_X9c27qkzCHu2rpu-L01MMBhNyCi9gLcDNzL0XzFSOnM8L3GbZIqUReJ5BtLphUw9K9khoxV7ihp6_WNhPQ6AhwQqBZIAp0HSNbj28ecj_vxRreljYa-9j0DajKdXU5t8teTvtkAc9rrRBExqp0TYzMmvz7vSJtA8yGeBEfsy-ZYl1G9PiJ9UMZgFRjVjrbICVcylzBGJNZDNWPOvLmvTx7WL93opyokM8MnPd6AU327jEjXDwn2-0gkxKMq-_gK8MkFCAa5p3G5YTBW2bMcFRDT-qSOM9FVC-A7-at96xheNyUnkLOnC9AdCIHtmLQYAtOK6YURrbTBeeTVMWioy3cCfNcFTn3DLm9-83PWeVKFh-EyYCPkDvQ3HlNZELR4bR6SWkuiVXNBF43ZbkM-ZJXGjcXYZziyyuh3tSwt49B_rLFBciwmIbkEDVwsvPyrF70uu4RuvehzwV8l-dsDjqj9-Ps9Ow7Uj4wI4O-Uh5_Mhy4eZtjoG05NxYPekWTsLtpIdK2ZkzNoedco37qtouUJN7OPOMhBpl__7lQjylJT-26q_kglL3KkRWVajwX9zTv4dY'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;800&amp;family=Space+Grotesk:wght@800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#424a2a",
+                        "on-secondary-fixed": "#171e04",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-low": "#141e18",
+                        "secondary-fixed-dim": "#c2cba1",
+                        "tertiary": "#21e371",
+                        "on-background": "#dae5dc",
+                        "error": "#ffb4ab",
+                        "background": "#0b1510",
+                        "on-secondary": "#2c3315",
+                        "on-tertiary": "#003916",
+                        "on-primary-fixed": "#281900",
+                        "outline-variant": "#4f4537",
+                        "surface-container-high": "#222c26",
+                        "on-secondary-container": "#b4bd93",
+                        "inverse-surface": "#dae5dc",
+                        "on-primary-container": "#3a2600",
+                        "surface": "#0b1510",
+                        "surface-bright": "#313c35",
+                        "on-tertiary-container": "#003112",
+                        "outline": "#9c8f7d",
+                        "error-container": "#93000a",
+                        "tertiary-container": "#00a74e",
+                        "surface-container-highest": "#2d3731",
+                        "on-surface": "#dae5dc",
+                        "tertiary-fixed-dim": "#21e371",
+                        "surface-tint": "#f4bd5f",
+                        "surface-container": "#18221c",
+                        "on-primary": "#432c00",
+                        "inverse-primary": "#7e5700",
+                        "surface-container-lowest": "#07100b",
+                        "primary-container": "#b9882f",
+                        "on-error": "#690005",
+                        "primary-fixed": "#ffdeac",
+                        "surface-dim": "#0b1510",
+                        "secondary-container": "#444c2c",
+                        "primary": "#f4bd5f",
+                        "on-tertiary-fixed": "#00210a",
+                        "on-primary-fixed-variant": "#604100",
+                        "secondary": "#c2cba1",
+                        "tertiary-fixed": "#65ff91",
+                        "surface-variant": "#2d3731",
+                        "primary-fixed-dim": "#f4bd5f",
+                        "on-surface-variant": "#d3c4b1",
+                        "on-tertiary-fixed-variant": "#005323",
+                        "inverse-on-surface": "#28332d",
+                        "secondary-fixed": "#dee7bb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "12px",
+                        "xl": "24px",
+                        "sm": "8px",
+                        "lg": "16px",
+                        "margin-desktop": "18px",
+                        "base": "4px",
+                        "xs": "4px",
+                        "md": "12px",
+                        "margin-mobile": "10px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Space Grotesk"],
+                        "data-mono": ["JetBrains Mono"],
+                        "display-lg-mobile": ["Space Grotesk"],
+                        "body-bold": ["Inter"],
+                        "body-base": ["Inter"],
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["34px", { "lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "data-mono": ["13px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "display-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "body-bold": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-base": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800" }],
+                        "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #050e09; /* Deep Tactical Black */
+            color: #dae5dc;
+        }
+        /* Grid background pattern */
+        .tactical-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(63, 71, 39, 0.1) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(63, 71, 39, 0.1) 1px, transparent 1px);
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #000000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3F4727; /* Army Green */
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #B5852C; /* Tactical Gold */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#050e09] min-h-screen text-on-surface tactical-grid pb-24 font-body-base">
+<!-- TopAppBar (Hidden on Mobile, Flex on MD) -->
+<header class="hidden md:flex justify-between items-center h-16 px-margin-desktop w-full max-w-[820px] mx-auto w-full top-0 sticky z-50 bg-background dark:bg-background border-b border-on-secondary-fixed-variant dark:border-on-secondary-fixed-variant">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-primary transition-colors duration-200" data-icon="security">security</span>
+<span class="font-display-lg text-display-lg font-black text-primary tracking-widest cursor-pointer hover:text-primary transition-colors duration-200">SENTINEL READY</span>
+</div>
+<nav class="flex gap-lg">
+<!-- Nav Links from JSON -->
+<a class="font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-primary transition-colors duration-200 flex flex-col items-center justify-center" href="#">DASHBOARD</a>
+<a class="font-label-caps text-label-caps uppercase text-primary border-t-2 border-primary pt-2 pb-1 flex flex-col items-center justify-center" href="#">MISSIONS</a>
+<a class="font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-primary transition-colors duration-200 flex flex-col items-center justify-center" href="#">BUILDER</a>
+<a class="font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-primary transition-colors duration-200 flex flex-col items-center justify-center" href="#">GEAR</a>
+<a class="font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-primary transition-colors duration-200 flex flex-col items-center justify-center" href="#">INTEL</a>
+</nav>
+<div>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-primary transition-colors duration-200" data-icon="signal_cellular_4_bar">signal_cellular_4_bar</span>
+</div>
+</header>
+<!-- Mobile Top Header (Fallback for structural anchor) -->
+<div class="md:hidden flex justify-between items-center h-16 px-margin-mobile bg-background border-b border-on-secondary-fixed-variant sticky top-0 z-40">
+<span class="material-symbols-outlined text-primary" data-icon="security">security</span>
+<span class="font-display-lg-mobile text-display-lg-mobile font-black text-primary tracking-widest uppercase">SENTINEL READY</span>
+<span class="material-symbols-outlined text-primary" data-icon="signal_cellular_4_bar">signal_cellular_4_bar</span>
+</div>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-[820px] mx-auto px-margin-mobile md:px-margin-desktop py-lg space-y-xl">
+<!-- Mission Header Section -->
+<header class="space-y-sm">
+<div class="flex items-center gap-xs text-primary mb-xs">
+<div class="w-2 h-2 rounded-none bg-primary"></div>
+<span class="font-label-caps text-label-caps uppercase">[ AAR INTELLIGENCE ]</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface uppercase border-l-4 border-primary pl-md">
+                MISSION AAR: NIGHT SENTRY
+            </h1>
+<div class="flex flex-wrap gap-md font-data-mono text-data-mono text-on-surface-variant pt-xs">
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]" data-icon="calendar_today">calendar_today</span> 2023.10.24</span>
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]" data-icon="timer">timer</span> 02:14:45 DURATION</span>
+</div>
+</header>
+<!-- Performance Delta Summary -->
+<section class="bg-[#111d15] border border-[#3F4727] p-md">
+<div class="flex justify-between items-start mb-md">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant uppercase">[ DELTA SUMMARY ]</h2>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 bg-[#21e371]"></div>
+<span class="font-data-mono text-data-mono text-[#21e371]">OPTIMAL RANGE</span>
+</div>
+</div>
+<div class="flex items-end gap-sm border-b border-[#3F4727] pb-sm mb-sm">
+<span class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary">94%</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant mb-xs">PERFORMANCE INDEX</span>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                Mission executed within acceptable tolerances. Minor deviations noted in pacing efficiency and heart rate stabilization during critical inclines.
+            </p>
+</section>
+<!-- Planned vs Actual Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-sm">
+<!-- Metric Card 1 -->
+<div class="bg-[#111d15] border border-[#3F4727] p-md flex flex-col justify-between min-h-[140px]">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-sm">[ DISTANCE / PACE ]</h3>
+<div class="space-y-sm font-data-mono text-data-mono">
+<div class="flex justify-between border-b border-[#3F4727] pb-xs">
+<span class="text-on-surface-variant">PLAN</span>
+<span class="text-on-surface">12.0km @ 9:00/km</span>
+</div>
+<div class="flex justify-between text-error">
+<span>ACTUAL</span>
+<span>12.1km @ 9:15/km</span>
+</div>
+</div>
+</div>
+<!-- Metric Card 2 -->
+<div class="bg-[#111d15] border border-[#3F4727] p-md flex flex-col justify-between min-h-[140px]">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-sm">[ BIOMETRICS ]</h3>
+<div class="space-y-sm font-data-mono text-data-mono">
+<div class="flex justify-between border-b border-[#3F4727] pb-xs">
+<span class="text-on-surface-variant">PLAN</span>
+<span class="text-on-surface">Z3 (142 BPM)</span>
+</div>
+<div class="flex justify-between text-primary">
+<span>ACTUAL</span>
+<span>Z3/4 (148 BPM)</span>
+</div>
+</div>
+</div>
+<!-- Metric Card 3 -->
+<div class="bg-[#111d15] border border-[#3F4727] p-md flex flex-col justify-between min-h-[140px]">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-sm">[ LOAD ASSIGNMENT ]</h3>
+<div class="space-y-sm font-data-mono text-data-mono">
+<div class="flex justify-between border-b border-[#3F4727] pb-xs">
+<span class="text-on-surface-variant">PLAN</span>
+<span class="text-on-surface">45.0 lb</span>
+</div>
+<div class="flex justify-between text-tertiary">
+<span>ACTUAL</span>
+<span>45.2 lb</span>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Insights -->
+<section class="space-y-sm">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant uppercase">[ AI INTELLIGENCE REPORT ]</h2>
+<div class="bg-[#000000] border border-[#3F4727] p-sm space-y-base">
+<div class="flex items-start gap-sm bg-[#111d15] p-sm border-l-2 border-primary">
+<span class="material-symbols-outlined text-primary mt-xs text-[18px]" data-icon="warning">warning</span>
+<p class="font-body-base text-body-base text-on-surface">
+<strong class="font-body-bold text-body-bold">PACE VARIANCE:</strong> Pace dropped by 4% in Sector 7G due to terrain elevation.
+                    </p>
+</div>
+<div class="flex items-start gap-sm bg-[#111d15] p-sm border-l-2 border-error">
+<span class="material-symbols-outlined text-error mt-xs text-[18px]" data-icon="monitor_heart">monitor_heart</span>
+<p class="font-body-base text-body-base text-on-surface">
+<strong class="font-body-bold text-body-bold">BIOMETRIC ALERT:</strong> Heart rate exceeded threshold during final 2km; recalibrating Zone 4 for next cycle.
+                    </p>
+</div>
+<div class="flex items-start gap-sm bg-[#111d15] p-sm border-l-2 border-[#B5852C]">
+<span class="material-symbols-outlined text-[#B5852C] mt-xs text-[18px]" data-icon="water_drop">water_drop</span>
+<p class="font-body-base text-body-base text-on-surface">
+<strong class="font-body-bold text-body-bold">RESOURCE DEFICIT:</strong> Hydration deficit of -600ml impacted recovery speed.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Action Items / Next Cycle -->
+<section class="bg-[#111d15] border border-primary p-md relative overflow-hidden">
+<!-- Decorative corner accent -->
+<div class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-primary"></div>
+<h2 class="font-label-caps text-label-caps text-primary uppercase mb-md">[ DIRECTIVES: NEXT CYCLE ]</h2>
+<ul class="space-y-sm">
+<li class="flex items-center gap-md font-body-bold text-body-bold text-on-surface bg-[#000000] p-xs border border-[#3F4727]">
+<div class="w-6 h-6 flex items-center justify-center bg-primary text-background font-data-mono text-data-mono">01</div>
+<span>Add 2x incline intervals to Builder routine.</span>
+</li>
+<li class="flex items-center gap-md font-body-bold text-body-bold text-on-surface bg-[#000000] p-xs border border-[#3F4727]">
+<div class="w-6 h-6 flex items-center justify-center bg-primary text-background font-data-mono text-data-mono">02</div>
+<span>Increase mandatory hydration intake by 15%.</span>
+</li>
+</ul>
+<button class="mt-md w-full h-12 bg-primary text-[#000000] font-data-mono text-data-mono uppercase flex items-center justify-center hover:bg-opacity-90 active:scale-[0.98] transition-all">
+                ACKNOWLEDGE DIRECTIVES
+            </button>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center h-16 bg-surface-container-low dark:bg-surface-container-low border-t border-primary dark:border-primary max-w-[820px] mx-auto left-0 right-0">
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 flex-1" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="dashboard">dashboard</span>
+<span class="font-label-caps text-label-caps uppercase">DASHBOARD</span>
+</a>
+<a class="flex flex-col items-center justify-center border-t-2 border-primary text-primary pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 flex-1" href="#">
+<span class="material-symbols-outlined mb-1 text-primary" data-icon="target">target</span>
+<span class="font-label-caps text-label-caps uppercase text-primary">MISSIONS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 flex-1" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="construction">construction</span>
+<span class="font-label-caps text-label-caps uppercase">BUILDER</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 flex-1" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="inventory_2">inventory_2</span>
+<span class="font-label-caps text-label-caps uppercase">GEAR</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 flex-1" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="hub">hub</span>
+<span class="font-label-caps text-label-caps uppercase">INTEL</span>
+</a>
+</nav>
+</body></html>

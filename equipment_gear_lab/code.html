@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GEAR LAB: INVENTORY - SENTINEL READY</title>
+<script type='text/javascript' nonce='KmsHHGpycwPPHHsLOwLdeA==' src='https://contribution.usercontent.google.com/Vt80wWYb09BukQtFox4OxUyzjC1ZVgFWFVDgxvQU5FUwnAoZmf7wXI7Qh7Z5Z4ZxfE8ncE0zMmIqbxPuaI1bFLkk2kfPJctm7iuXOzZoDEJ6RzR0sfAEKAVq3LPCthX9rbS5FJ5J4ZQyqpzIaH_Vx0Edys0b8W-026GXXAs452XYYwv58JL90xzbXY1STnuaA-mCO9Knu-IyhR1KgeRqsPY3QfrFoHuU0O6JoIshndL6xQ-8WcdB0RtpcEE2RjdCqfNv1jrKsM427pQpwo8ACsYVQrssKpAVPMWbEzbtiLTA1MOYXFsOh8zor0fkD1D3JSX7gqNebN0joW-egT1TLY3l3EbEMmHNvlDc7lbriYeGe7IdxVV4mHK8xODWYMidSTYe2kEYc8iyymnGNbDuu5ACRKYPTwo8InUQf7FHxbPwcPdhvFZ4sT9_LLuxBHVAyXTPaxFumnG6hcfAv-h67tA9LoMbBa0BrYNWsI07kdw0sEGfbPytIRbKGDiyKlSGM0sfYSSXVRNaX4yrkrXNurIFz59J1bXx0dQbCbbhCwp3zhskYvv2dg_1Jn10p9VX9Qet2MK3KXg-0-9fUAYFX-Ev8od0nhbFh9e0PkCcs8Q2rqdBfmBayXE1ZQqRKuXB7sWlkiC-mKJ3d8bsg7ihVysZMn5VOS7hVQ5nShr75iEvRYLJDmVYIEa9ypsGgq_SIPv7tk7Ynu0LswVqYe_PyvMkbz1cac2HuABmCPWHIbn7l1wvNY6wMnJUrUAgvCn2WVWWw5vmowBzpLu4HVxExUx2IYtFKDDS9ZGDo8sd'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;800&amp;family=Space+Grotesk:wght@800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#f4bd5f",
+                    "surface-tint": "#f4bd5f",
+                    "secondary-fixed-dim": "#c2cba1",
+                    "surface-variant": "#2d3731",
+                    "tertiary-fixed": "#65ff91",
+                    "background": "#0b1510",
+                    "surface-container-high": "#222c26",
+                    "on-error": "#690005",
+                    "on-tertiary-container": "#003112",
+                    "error-container": "#93000a",
+                    "on-surface": "#dae5dc",
+                    "surface-container-highest": "#2d3731",
+                    "on-error-container": "#ffdad6",
+                    "surface": "#0b1510",
+                    "primary-container": "#b9882f",
+                    "on-tertiary-fixed-variant": "#005323",
+                    "on-primary-fixed-variant": "#604100",
+                    "inverse-surface": "#dae5dc",
+                    "outline": "#9c8f7d",
+                    "on-background": "#dae5dc",
+                    "secondary-container": "#444c2c",
+                    "on-secondary-fixed-variant": "#424a2a",
+                    "tertiary-container": "#00a74e",
+                    "surface-dim": "#0b1510",
+                    "on-tertiary-fixed": "#00210a",
+                    "surface-bright": "#313c35",
+                    "on-secondary": "#2c3315",
+                    "tertiary": "#21e371",
+                    "on-primary-container": "#3a2600",
+                    "inverse-primary": "#7e5700",
+                    "surface-container-low": "#141e18",
+                    "secondary": "#c2cba1",
+                    "primary-fixed-dim": "#f4bd5f",
+                    "surface-container": "#18221c",
+                    "on-primary": "#432c00",
+                    "secondary-fixed": "#dee7bb",
+                    "surface-container-lowest": "#07100b",
+                    "tertiary-fixed-dim": "#21e371",
+                    "on-tertiary": "#003916",
+                    "on-surface-variant": "#d3c4b1",
+                    "outline-variant": "#4f4537",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#ffdeac",
+                    "inverse-on-surface": "#28332d",
+                    "on-primary-fixed": "#281900",
+                    "on-secondary-fixed": "#171e04",
+                    "on-secondary-container": "#b4bd93"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "10px",
+                    "md": "12px",
+                    "xl": "24px",
+                    "xs": "4px",
+                    "lg": "16px",
+                    "sm": "8px",
+                    "margin-desktop": "18px",
+                    "base": "4px",
+                    "gutter": "12px"
+            },
+            "fontFamily": {
+                    "body-base": ["Inter"],
+                    "display-lg-mobile": ["Space Grotesk"],
+                    "display-lg": ["Space Grotesk"],
+                    "headline-md": ["Space Grotesk"],
+                    "data-mono": ["JetBrains Mono"],
+                    "body-bold": ["Inter"],
+                    "label-caps": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                    "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scanline {
+            background: linear-gradient(to bottom, rgba(244, 189, 95, 0) 0%, rgba(244, 189, 95, 0.05) 50%, rgba(244, 189, 95, 0) 100%);
+            height: 20px;
+            width: 100%;
+            position: absolute;
+            animation: scan 4s linear infinite;
+        }
+        @keyframes scan {
+            from { top: -20px; }
+            to { top: 100%; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-base min-h-screen pb-24">
+<!-- Top AppBar -->
+<header class="w-full top-0 sticky z-[60] bg-background border-b border-primary">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-md max-w-[820px] mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">menu</span>
+<h1 class="font-headline-md text-headline-md-mobile text-primary tracking-tighter uppercase">GEAR LAB: INVENTORY</h1>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">sensors</span>
+</div>
+</div>
+</header>
+<main class="max-w-[820px] mx-auto px-margin-mobile md:px-margin-desktop py-lg space-y-lg">
+<!-- Active Loadout Section -->
+<section class="relative overflow-hidden border border-primary bg-surface-container p-md">
+<div class="scanline"></div>
+<div class="flex justify-between items-start mb-md">
+<div>
+<span class="font-label-caps text-label-caps text-primary">[ ACTIVE LOADOUT ]</span>
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md text-on-surface mt-xs">Primary Ruck: 45lb Payload</h2>
+</div>
+<div class="bg-primary text-on-primary px-sm py-xs">
+<span class="font-data-mono text-data-mono">READY</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Weight Analysis -->
+<div class="space-y-sm">
+<span class="font-label-caps text-label-caps text-on-surface-variant">WEIGHT DISTRIBUTION ANALYSIS</span>
+<div class="h-32 bg-black border border-secondary-container relative flex items-end px-md pb-xs gap-xs">
+<!-- Simulated Bar Chart -->
+<div class="flex-1 bg-primary h-[85%] relative group">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity font-data-mono text-[10px] text-primary">30lb</div>
+</div>
+<div class="flex-1 bg-primary/60 h-[30%]"></div>
+<div class="flex-1 bg-primary/40 h-[15%]"></div>
+<div class="flex-1 bg-secondary h-[45%]"></div>
+<div class="flex-1 bg-secondary/50 h-[20%]"></div>
+</div>
+<div class="flex justify-between font-data-mono text-[10px] text-on-surface-variant uppercase">
+<span>Plates</span>
+<span>Water</span>
+<span>Med</span>
+<span>Nav</span>
+<span>Misc</span>
+</div>
+</div>
+<!-- Metrics Column -->
+<div class="grid grid-cols-2 gap-sm">
+<div class="bg-surface-container-high p-sm border-l-2 border-primary">
+<p class="font-label-caps text-[9px] text-on-surface-variant">TOTAL MASS</p>
+<p class="font-data-mono text-headline-md-mobile text-primary">45.0<span class="text-xs ml-1">LB</span></p>
+</div>
+<div class="bg-surface-container-high p-sm border-l-2 border-secondary">
+<p class="font-label-caps text-[9px] text-on-surface-variant">CENTER OF GRAVITY</p>
+<p class="font-data-mono text-headline-md-mobile text-secondary">OPTIMAL</p>
+</div>
+<div class="bg-surface-container-high p-sm border-l-2 border-tertiary">
+<p class="font-label-caps text-[9px] text-on-surface-variant">HYDRATION CAP</p>
+<p class="font-data-mono text-headline-md-mobile text-tertiary">3.0<span class="text-xs ml-1">L</span></p>
+</div>
+<div class="bg-surface-container-high p-sm border-l-2 border-primary">
+<p class="font-label-caps text-[9px] text-on-surface-variant">STABILITY RATING</p>
+<p class="font-data-mono text-headline-md-mobile text-primary">94%</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Maintenance Alerts -->
+<section class="space-y-sm">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-error text-sm">warning</span>
+<h3 class="font-label-caps text-label-caps text-error">CRITICAL MAINTENANCE ALERTS</h3>
+</div>
+<div class="bg-error-container/10 border border-error p-md flex items-center justify-between">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: &#39;FILL&#39; 1;">footprint</span>
+<div>
+<p class="font-body-bold text-on-background">Tactical Footwear: Lowa Zephyr</p>
+<p class="font-data-mono text-xs text-error">REPLACE BOOTS IN 20KM - TREAD WEAR LIMIT REACHED</p>
+</div>
+</div>
+<button class="bg-error text-on-error font-label-caps px-md py-xs text-[10px] hover:opacity-90 transition-opacity">ORDER REPLACEMENT</button>
+</div>
+</section>
+<!-- Equipment Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Item 1: Footwear -->
+<div class="bg-surface-container border border-secondary-container p-md hover:border-primary transition-colors group">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-caps text-[10px] text-on-surface-variant">[ GEAR: FOOTWEAR ]</span>
+<span class="material-symbols-outlined text-primary opacity-50 group-hover:opacity-100">info</span>
+</div>
+<div class="flex gap-md mb-md">
+<div class="w-16 h-16 bg-black flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-secondary text-3xl">footprint</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-bold text-on-surface">Lowa Zephyr GTX</h4>
+<p class="font-data-mono text-xs text-on-surface-variant">Status: <span class="text-error">WORN</span></p>
+</div>
+</div>
+<div class="space-y-xs">
+<div class="flex justify-between font-data-mono text-[10px]">
+<span class="text-on-surface-variant">TOTAL MILEAGE</span>
+<span class="text-on-surface">480 / 500 KM</span>
+</div>
+<div class="w-full bg-black h-1.5 overflow-hidden">
+<div class="bg-error h-full" style="width: 96%"></div>
+</div>
+</div>
+</div>
+<!-- Item 2: Vest -->
+<div class="bg-surface-container border border-secondary-container p-md hover:border-primary transition-colors group">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-caps text-[10px] text-on-surface-variant">[ GEAR: PROTECTION ]</span>
+<span class="material-symbols-outlined text-primary opacity-50 group-hover:opacity-100">verified</span>
+</div>
+<div class="flex gap-md mb-md">
+<div class="w-16 h-16 bg-black flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-secondary text-3xl">apparel</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-bold text-on-surface">Load-Bearing Vest MK. IV</h4>
+<p class="font-data-mono text-xs text-on-surface-variant">Status: <span class="text-tertiary">NOMINAL</span></p>
+</div>
+</div>
+<div class="space-y-xs">
+<div class="flex justify-between font-data-mono text-[10px]">
+<span class="text-on-surface-variant">MOLLE INTEGRITY</span>
+<span class="text-on-surface">100%</span>
+</div>
+<div class="w-full bg-black h-1.5 overflow-hidden">
+<div class="bg-tertiary h-full" style="width: 100%"></div>
+</div>
+</div>
+</div>
+<!-- Item 3: Hydration -->
+<div class="bg-surface-container border border-secondary-container p-md hover:border-primary transition-colors group">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-caps text-[10px] text-on-surface-variant">[ GEAR: SUSTENANCE ]</span>
+<span class="material-symbols-outlined text-primary opacity-50 group-hover:opacity-100">water_drop</span>
+</div>
+<div class="flex gap-md mb-md">
+<div class="w-16 h-16 bg-black flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-secondary text-3xl">opacity</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-bold text-on-surface">Hydration Bladder 3L</h4>
+<p class="font-data-mono text-xs text-on-surface-variant">Status: <span class="text-primary">REFILL REQ</span></p>
+</div>
+</div>
+<div class="space-y-xs">
+<div class="flex justify-between font-data-mono text-[10px]">
+<span class="text-on-surface-variant">CAPACITY UTILIZATION</span>
+<span class="text-on-surface">15%</span>
+</div>
+<div class="w-full bg-black h-1.5 overflow-hidden">
+<div class="bg-primary h-full" style="width: 15%"></div>
+</div>
+</div>
+</div>
+<!-- Add Gear CTA -->
+<button class="bg-surface-container border-2 border-dashed border-secondary-container p-md flex flex-col items-center justify-center gap-sm hover:border-primary transition-colors group">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">add_circle</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-primary">ADD NEW EQUIPMENT</span>
+</button>
+</div>
+<!-- Inventory List (Detailed View) -->
+<section class="space-y-md">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant">SUBSYSTEM COMPONENTS</h3>
+<div class="bg-black border border-secondary-container divide-y divide-secondary-container/30">
+<div class="p-md flex justify-between items-center">
+<div class="flex items-center gap-md">
+<div class="w-2 h-2 bg-tertiary"></div>
+<span class="font-data-mono text-sm text-on-surface">WEIGHT PLATE (20LB)</span>
+</div>
+<span class="font-data-mono text-sm text-primary">QTY: 01</span>
+</div>
+<div class="p-md flex justify-between items-center">
+<div class="flex items-center gap-md">
+<div class="w-2 h-2 bg-tertiary"></div>
+<span class="font-data-mono text-sm text-on-surface">WEIGHT PLATE (10LB)</span>
+</div>
+<span class="font-data-mono text-sm text-primary">QTY: 01</span>
+</div>
+<div class="p-md flex justify-between items-center">
+<div class="flex items-center gap-md">
+<div class="w-2 h-2 bg-tertiary"></div>
+<span class="font-data-mono text-sm text-on-surface">IFAK - TRAUMA KIT</span>
+</div>
+<span class="font-data-mono text-sm text-primary">QTY: 01</span>
+</div>
+<div class="p-md flex justify-between items-center bg-surface-container-high/20">
+<div class="flex items-center gap-md">
+<div class="w-2 h-2 bg-primary animate-pulse"></div>
+<span class="font-data-mono text-sm text-on-surface">GARMIN FORETREX 601</span>
+</div>
+<span class="font-data-mono text-sm text-primary">SYNCING...</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Navigation Drawer (Side Nav for Desktop/Context) -->
+<aside class="hidden md:flex fixed left-0 top-[65px] h-[calc(100vh-65px)] w-[200px] flex-col p-md gap-sm border-r border-secondary-container bg-surface-container z-40">
+<h4 class="font-label-caps text-[10px] text-on-surface-variant mb-md">[ OPERATIONS ]</h4>
+<nav class="flex flex-col gap-xs">
+<a class="bg-secondary-container text-on-secondary-container border-l-4 border-primary px-md py-sm font-label-caps text-label-caps flex items-center gap-sm" href="#">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: &#39;FILL&#39; 1;">inventory_2</span>
+                GEAR
+            </a>
+<a class="text-on-surface-variant hover:bg-surface-variant px-md py-sm font-label-caps text-label-caps flex items-center gap-sm transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">groups</span>
+                TEAM
+            </a>
+</nav>
+</aside>
+<!-- Bottom Navigation Bar (Mobile Primary) -->
+<nav class="fixed bottom-0 w-full z-50 bg-background border-t border-primary md:hidden h-[64px] pb-safe flex justify-around items-center">
+<a class="flex flex-col items-center justify-center text-secondary opacity-70 pt-2 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-caps text-[10px]">DASHBOARD</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary opacity-70 pt-2 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-label-caps text-[10px]">MISSIONS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-2 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">construction</span>
+<span class="font-label-caps text-[10px]">BUILDER</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary opacity-70 pt-2 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-caps text-[10px]">INTEL</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction for hover glow effects
+        document.querySelectorAll('.bg-surface-container').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.boxShadow = '0 0 15px rgba(244, 189, 95, 0.1)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.boxShadow = 'none';
+            });
+        });
+
+        // Simple animation for the "Refill" required alert
+        const primaryAlert = document.querySelector('.text-primary.animate-pulse');
+        if(primaryAlert) {
+            setInterval(() => {
+                primaryAlert.classList.toggle('opacity-50');
+            }, 800);
+        }
+    </script>
+</body></html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script type='text/javascript' nonce='0meXBE9fr3JhYR2G03rD+Q==' src='https://contribution.usercontent.google.com/DGg5Sw1DVO8RgMGcoWYrpkiAEonGv8IVUlx3j902WKwtljJMzp3scOFFtoevcFULzj63TZu4N15E9rrNCzm_ctvyoEY3GhyLwtxlIS8fVEu4IehdPoqRj4DQwl91t5Qak0kzY1Rbf4hgB0nXPvGl7AFblLoQWoaX_KIJEt18y-278a7k1qYZQiKS-FDNTRFos6CBWjBnJjX5FBoY2aT_KP0QDOMSzSNZ-fcm3Jmo_JbtBWuVSgp3V0dU0oTpuqXqzQME3BUe5rbov6j3yma17WY1h-BTXUP3_mbn0YDyITMGJ9_gUMiHAnMNVYYCeBB2FHHhJSCLQQeycHuRdZvx2yLLB_bKj7GvvOdHUrywfo1Lrek_ZJDp8vwW-4F1feVwBE18fA4hK8SUjPSyu5CFI4PByqkXO0qAfHy6KB_Mw7Q7Q6NMRDetEmiDce3JNdrEeF5KwQ7fIE1ExkXjwfhxmzQMXZh53v_NycVrvxFLVpqh40jjgNy5_w98EPOW58LL4B9buMRXxYuoveihJuTEjuPexL2ja9PKPqIhlmhT1d80AHj4tlV85zl1wgbkqb0KjRDMxorSwlNJ5mGd40o8k1z_-WagiN05S6qcj2nh0CM8c97wojarFLmH-a9_W7oFju21ZZzZX710ZCFlAGhkEHOJ2loMoa_VIAE1xhT4jpfRGEeFH33QDQ_uJfUvME__sF_UHHNS1FCHQPrBf6zG7HTuqJsHem1lmdOnx1jzO-o0KTcDHJ46bHDKr9qeu2_RyjG8lyJeXu5Mt59OhpOk5XcLLdO2aN4tw_t-58eT'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root {
+      --tactical-black: #050e09;
+      --solid-black: #000000;
+      --dark-foliage: #111d15;
+      --army-green: #3F4727;
+      --tactical-gold: #B5852C;
+    }
+    body {
+      background-color: var(--tactical-black);
+      color: #dae5dc;
+      font-family: 'Inter', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .indicator-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 0;
+    }
+    .scan-line {
+      width: 100%;
+      height: 2px;
+      background: var(--tactical-gold);
+      position: absolute;
+      opacity: 0.3;
+      animation: scan 4s linear infinite;
+      z-index: 5;
+    }
+    @keyframes scan {
+      0% { top: 0; }
+      100% { top: 100%; }
+    }
+    .glass-card {
+      background: rgba(17, 29, 21, 0.8);
+      backdrop-filter: blur(4px);
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-secondary-fixed": "#171e04",
+                  "surface-container-highest": "#2d3731",
+                  "primary": "#f4bd5f",
+                  "secondary-container": "#444c2c",
+                  "on-primary-fixed": "#281900",
+                  "on-secondary": "#2c3315",
+                  "surface-tint": "#f4bd5f",
+                  "surface-container": "#18221c",
+                  "error": "#ffb4ab",
+                  "on-primary-fixed-variant": "#604100",
+                  "outline": "#9c8f7d",
+                  "on-tertiary-container": "#003112",
+                  "inverse-surface": "#dae5dc",
+                  "tertiary-fixed": "#65ff91",
+                  "on-tertiary": "#003916",
+                  "on-surface-variant": "#d3c4b1",
+                  "surface-container-lowest": "#07100b",
+                  "on-surface": "#dae5dc",
+                  "on-secondary-fixed-variant": "#424a2a",
+                  "inverse-primary": "#7e5700",
+                  "on-secondary-container": "#b4bd93",
+                  "on-error": "#690005",
+                  "tertiary": "#21e371",
+                  "primary-fixed-dim": "#f4bd5f",
+                  "on-error-container": "#ffdad6",
+                  "surface-dim": "#0b1510",
+                  "inverse-on-surface": "#28332d",
+                  "error-container": "#93000a",
+                  "secondary-fixed-dim": "#c2cba1",
+                  "on-primary": "#432c00",
+                  "tertiary-fixed-dim": "#21e371",
+                  "on-tertiary-fixed": "#00210a",
+                  "primary-fixed": "#ffdeac",
+                  "primary-container": "#b9882f",
+                  "on-primary-container": "#3a2600",
+                  "secondary-fixed": "#dee7bb",
+                  "background": "#0b1510",
+                  "on-background": "#dae5dc",
+                  "outline-variant": "#4f4537",
+                  "surface-container-high": "#222c26",
+                  "surface-bright": "#313c35",
+                  "surface": "#0b1510",
+                  "secondary": "#c2cba1",
+                  "on-tertiary-fixed-variant": "#005323",
+                  "tertiary-container": "#00a74e",
+                  "surface-variant": "#2d3731",
+                  "surface-container-low": "#141e18"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.125rem",
+                  "lg": "0.25rem",
+                  "xl": "0.5rem",
+                  "full": "0.75rem"
+          },
+          "spacing": {
+                  "md": "12px",
+                  "xs": "4px",
+                  "sm": "8px",
+                  "base": "4px",
+                  "xl": "24px",
+                  "gutter": "12px",
+                  "lg": "16px",
+                  "margin-desktop": "18px",
+                  "margin-mobile": "10px"
+          },
+          "fontFamily": {
+                  "data-mono": ["JetBrains Mono"],
+                  "display-lg": ["Space Grotesk"],
+                  "body-base": ["Inter"],
+                  "display-lg-mobile": ["Space Grotesk"],
+                  "body-bold": ["Inter"],
+                  "label-caps": ["JetBrains Mono"],
+                  "headline-md": ["Space Grotesk"]
+          },
+          "fontSize": {
+                  "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                  "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                  "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                  "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                  "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                  "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}],
+                  "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- Top App Bar -->
+<header class="bg-surface fixed top-0 w-full z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-14 w-full max-w-[820px] mx-auto">
+<div class="flex items-center gap-sm"><span class="material-symbols-outlined text-primary" data-icon="security">security</span>
+<h1 class="font-headline-md text-headline-md-mobile md:text-headline-md text-primary tracking-tighter uppercase">SENTINEL READY</h1><span class="ml-4 px-2 py-0.5 bg-primary/20 border border-primary text-[10px] font-label-caps text-primary animate-pulse">NEURAL LOAD OPTIMIZATION: ACTIVE</span></div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined p-base hover:bg-surface-container-high transition-colors text-on-surface-variant" data-icon="settings">settings</button>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-20 pb-24 px-margin-mobile md:px-margin-desktop w-full max-w-[820px] mx-auto min-h-screen">
+<!-- Title Section -->
+<div class="flex justify-between items-end mb-xl">
+<div>
+<span class="font-label-caps text-label-caps text-primary">[ OPERATIONAL READINESS ]</span>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg uppercase text-on-surface">Recovery Center</h2>
+</div>
+<div class="text-right">
+<div class="flex items-center gap-xs justify-end">
+<div class="indicator-dot bg-tertiary"></div>
+<span class="font-label-caps text-label-caps text-tertiary">OPTIMAL REPAIR</span>
+</div>
+<p class="font-data-mono text-data-mono text-on-surface-variant">NODE: RX-991</p>
+</div>
+</div>
+<!-- Consolidated Restoration Hub Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Sleep Hygiene Card -->
+<section class="md:col-span-3 bg-surface-container border border-secondary/30 p-md flex flex-col gap-md relative overflow-hidden">
+<div class="scan-line"></div>
+<div class="flex justify-between items-start z-10">
+<h3 class="font-label-caps text-label-caps text-on-surface">[ SLEEP HYGIENE ]</h3>
+<span class="font-data-mono text-data-mono text-secondary">0.92 QUALITY INDEX</span>
+</div>
+<div class="flex flex-col md:flex-row gap-lg items-center z-10">
+<div class="relative w-32 h-32 flex items-center justify-center border-2 border-dashed border-secondary/20 shrink-0">
+<div class="text-center">
+<p class="font-headline-md text-headline-md text-primary">07:42</p>
+<p class="font-label-caps text-label-caps opacity-60">AVG DURATION</p>
+</div>
+</div>
+<div class="flex-1 w-full space-y-sm">
+<div class="bg-black p-sm border-l-2 border-primary">
+<div class="flex justify-between mb-xs">
+<span class="font-label-caps text-[9px] text-on-surface-variant">WINDOW START</span>
+<span class="font-data-mono text-data-mono">22:30</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1">
+<div class="bg-primary w-full h-full"></div>
+</div>
+</div>
+<div class="bg-black p-sm border-l-2 border-secondary">
+<div class="flex justify-between mb-xs">
+<span class="font-label-caps text-[9px] text-on-surface-variant">DEEP PHASE TARGET</span>
+<span class="font-data-mono text-data-mono">01:45</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1">
+<div class="bg-secondary w-3/4 h-full"></div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm pt-sm">
+<div class="text-center py-xs bg-surface-container-low border border-outline-variant">
+<p class="font-data-mono text-data-mono text-primary">18.2°C</p>
+<p class="font-label-caps text-[8px] opacity-60 uppercase">Env Temp</p>
+</div>
+<div class="text-center py-xs bg-surface-container-low border border-outline-variant">
+<p class="font-data-mono text-data-mono text-primary">32dB</p>
+<p class="font-label-caps text-[8px] opacity-60 uppercase">Ambient Noise</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Hydration Tracking -->
+<section class="bg-surface-container border border-error/40 p-md flex flex-col justify-between min-h-[220px]">
+<div>
+<h3 class="font-label-caps text-label-caps text-on-surface mb-md">[ HYDRATION: DEFICIT ]</h3>
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-error" data-icon="opacity">opacity</span>
+<span class="font-headline-md text-headline-md text-error">-450ml</span>
+</div>
+<p class="font-body-base text-[12px] leading-tight text-on-surface-variant">Replenishment in progress to mitigate rising osmolality. System prioritizing neural processing stability.</p>
+</div>
+</div>
+<button class="w-full py-md text-on-primary font-label-caps text-label-caps hover:brightness-110 active:scale-95 transition-all mt-md bg-tertiary-container" style="opacity: 0;">REPLENISHMENT IN PROGRESS</button>
+</section>
+<!-- Neural Scan Trends -->
+<section class="md:col-span-2 bg-surface-container border border-secondary/30 p-md">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-label-caps text-label-caps text-on-surface">[ NEURAL SCAN TRENDS ]</h3>
+<div class="flex gap-md">
+<span class="font-label-caps text-[10px] text-on-surface-variant flex items-center gap-xs">
+<span class="indicator-dot bg-primary"></span> ALPHA WAVES
+            </span>
+<span class="font-label-caps text-[10px] text-on-surface-variant flex items-center gap-xs">
+<span class="indicator-dot bg-secondary"></span> BETA WAVES
+            </span>
+</div>
+</div>
+<div class="h-32 w-full border border-outline-variant bg-black relative flex items-end px-sm gap-[2px]">
+<div class="flex-1 bg-primary/40 h-[60%] border-t-2 border-primary" style="height: 20.013%;"></div>
+<div class="flex-1 bg-secondary/40 h-[45%] border-t-2 border-secondary" style="height: 30.0622%;"></div>
+<div class="flex-1 bg-primary/40 h-[75%] border-t-2 border-primary" style="height: 20.1066%;"></div>
+<div class="flex-1 bg-secondary/40 h-[30%] border-t-2 border-secondary" style="height: 46.6996%;"></div>
+<div class="flex-1 bg-primary/40 h-[85%] border-t-2 border-primary" style="height: 30.632%;"></div>
+<div class="flex-1 bg-secondary/40 h-[40%] border-t-2 border-secondary" style="height: 24.3364%;"></div>
+<div class="flex-1 bg-primary/40 h-[65%] border-t-2 border-primary" style="height: 47.1901%;"></div>
+<div class="flex-1 bg-secondary/40 h-[55%] border-t-2 border-secondary" style="height: 23.4107%;"></div>
+<div class="flex-1 bg-primary/40 h-[90%] border-t-2 border-primary" style="height: 39.1989%;"></div>
+<div class="flex-1 bg-secondary/40 h-[25%] border-t-2 border-secondary" style="height: 38.0556%;"></div>
+<div class="flex-1 bg-primary/40 h-[70%] border-t-2 border-primary" style="height: 40.0139%;"></div>
+<div class="flex-1 bg-secondary/40 h-[50%] border-t-2 border-secondary" style="height: 41.7255%;"></div>
+<div class="flex-1 bg-primary/40 h-[80%] border-t-2 border-primary" style="height: 40.1423%;"></div>
+<div class="flex-1 bg-secondary/40 h-[45%] border-t-2 border-secondary" style="height: 46.5489%;"></div>
+<div class="absolute inset-0 grid grid-rows-4 pointer-events-none">
+<div class="border-b border-outline-variant/30"></div>
+<div class="border-b border-outline-variant/30"></div>
+<div class="border-b border-outline-variant/30"></div>
+</div>
+</div>
+<div class="mt-sm flex justify-between font-label-caps text-[9px] text-on-surface-variant">
+<span class="">T-24H</span>
+<span class="text-tertiary">CURRENT STATUS: SYNCHRONIZED</span>
+<span class="">PRESENT</span>
+</div>
+</section>
+<!-- Recovery Protocols -->
+<section class="md:col-span-1 bg-surface-container border border-outline p-md flex flex-col gap-sm"><h3 class="font-label-caps text-label-caps text-on-surface mb-xs">[ ACTIVE PROTOCOLS ]</h3>
+<div class="flex flex-col gap-1 p-sm border border-primary bg-primary/10">
+<div class="flex items-center justify-between">
+<span class="font-body-bold text-body-bold text-[13px] text-primary">NSDR SESSION</span>
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="play_circle">play_circle</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[9px] font-label-caps bg-primary text-on-primary px-1">[ AI RECOMMENDED ]</span>
+<span class="text-[9px] font-label-caps opacity-70">MITIGATE NEURAL LOAD</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 p-sm border border-primary bg-primary/10">
+<div class="flex items-center justify-between">
+<span class="font-body-bold text-body-bold text-[13px] text-primary">RED LIGHT EXPOSURE</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[9px] font-label-caps bg-primary text-on-primary px-1">[ AI RECOMMENDED ]</span>
+<span class="text-[9px] font-label-caps opacity-70">RECOVERY ACCELERATION</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-sm border border-outline-variant bg-surface-container-low">
+<span class="font-body-bold text-body-bold text-[13px] opacity-50">COLD PLUNGE</span>
+<span class="material-symbols-outlined text-on-surface-variant opacity-30 text-[20px]" data-icon="lock">lock</span>
+</div></section>
+<!-- Atmospheric/Environmental Sync -->
+<div class="md:col-span-2 relative h-full min-h-[160px] border border-outline-variant group overflow-hidden">
+<img alt="Tactical recovery environment" class="absolute inset-0 w-full h-full object-cover grayscale opacity-40 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB--5YMBr6QbHVHbzgv77RGLwD9f94P2tnDlqekfZfxMLXborq4Eg5PqvMzPRviuWv59oWqv7P5-ZjD5ovZoJX0aa2HYrSpPVJcvaLHRm9Csux2Dy0t-KqMUh1iieEjtUuEwonkYIWKfs2cqOiUOTZ5upg84MJq2-d79ymOCfsirY-TTMVmsbHkG283UKwEQFRxzDxJMksGc1uPjej-HcL0PTEw5_IiRQXvjOl8h-foVEJAUV-yKXKeGt1FFE1Xa2R30okM7gZSCDA4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<p class="font-label-caps text-label-caps text-primary">FACILITY RX-ALPHA</p>
+<p class="font-data-mono text-data-mono text-on-surface">ENVIRONMENT STABILIZED</p>
+</div>
+<div class="absolute top-md right-md bg-black/60 border border-primary/30 p-xs px-sm">
+<span class="font-label-caps text-[8px] text-primary">SYNC STATUS: ACTIVE</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="bg-surface-container-lowest fixed bottom-0 w-full z-50 border-t border-primary/50">
+<div class="flex justify-around items-center h-16 w-full max-w-[820px] mx-auto px-base">
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-caps text-[10px]">DASHBOARD</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="target">target</span>
+<span class="font-label-caps text-[10px]">MISSIONS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="font-label-caps text-[10px]">BUILDER</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-1 bg-primary-container/10 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="bedtime" style="font-variation-settings: &#39;FILL&#39; 1;">bedtime</span>
+<span class="font-label-caps text-[10px]">RECOVERY</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="hub">hub</span>
+<span class="font-label-caps text-[10px]">INTEL</span>
+</a>
+</div>
+</nav>
+<script>
+    // Micro-interaction: Update replenishment count
+    const replenishmentBtn = document.querySelector('button');
+    if(replenishmentBtn) {
+      replenishmentBtn.addEventListener('click', () => {
+        const h3 = replenishmentBtn.parentElement.querySelector('h3');
+        const h4 = replenishmentBtn.parentElement.querySelector('span.text-error');
+        if(h4) {
+          h4.innerText = "OPTIMIZED";
+          h4.classList.remove('text-error');
+          h4.classList.add('text-tertiary');
+          h3.innerText = "[ HYDRATION: STABLE ]";
+          replenishmentBtn.innerText = "FLUID LEVELS NOMINAL";
+          replenishmentBtn.classList.remove('bg-primary');
+          replenishmentBtn.classList.add('bg-tertiary-container');
+          replenishmentBtn.disabled = true;
+        }
+      });
+    }
+
+    // Dynamic Chart Height flicker for "Real-time" effect
+    setInterval(() => {
+      const bars = document.querySelectorAll('.flex-1.bg-primary\\/40, .flex-1.bg-secondary\\/40');
+      if (bars.length > 0) {
+        const randomBar = bars[Math.floor(Math.random() * bars.length)];
+        const currentHeightStr = randomBar.style.height || '50%';
+        const currentHeight = parseInt(currentHeightStr);
+        const jitter = (Math.random() - 0.5) * 5;
+        randomBar.style.height = `${Math.max(10, Math.min(95, currentHeight + jitter))}%`;
+      }
+    }, 200);
+  </script>
+</body></html>

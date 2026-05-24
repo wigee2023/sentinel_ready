@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Team Coordination Center</title>
+<script type='text/javascript' nonce='YE8lplhyW6anUyJOCya9Sg==' src='https://contribution.usercontent.google.com/B2g1jmOHyGCXEDg9hflgY4L10Woy6UP56X_B42N7UKAVdnBLrMvkpN2c1zGHG8cb5xTKW7nJmFifqfTdWmUGTymdQzCICymItQKS552hai5PJQGaXaAX2ZHSUMd6iaXFhVBUJTx_8HW628iU3YqHtGftVprXXDHIeBTTWsGUc3f9scbwQ-29x2o1TwuN_HN5YQF3mxHAjyZVa2HynBgn_ezULAzzJqcgm2aVpMcBLVn6uSukuNHAeAYx1uXP2Nv2a_eK7kiXrZxxwOcTXl8Ka7dNkBTv5O5casa3bV3iXWZMmdLtoa14txZNCfLLpjP8tlsKAdFCrUgmT_1HmbFWF0Jw5msJ6H5EA46PitfGG5ofG9pQgcI137uAHs2k2QX6CHReDjK6U_yie8yclsUpp1teodwiiwJRtv8gPpMuOUMVSiExRRRenxdfa9A9SHAsibRLfhQHc5MaVOpWo0uLFVJKCdfD7qn8jnHtNkQ9hFf9U1Xc-sj1aBRIKmdrVZRpAZ-imTBXK6oJ7dWD9_r6iIBRS-Gaigx3N5V2upfhjd-X8ZyIg7tIMR_2F3fJGGbm7UHaS712KrXLZ54p8Gwg0AFiZSDWLczfGnyAzCryyrRQ1Wa3zJTSo_7w_M-T6UicN1wdMkw83V8S-gz6CrKD40emOnO8WwVZTRrrtgQHbtpedhWCdn9oL_LhnF1KnDSWo-r73bQYjzs58V8axaCxT68C3NYw261wtCQE76Ksel7g-rzsCZtjoYZAGFbtL5rFVrndopep6Afgf1WBb7dF1d5W3KJfnsxxVW0GVz5u'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@800;900&amp;family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-container": "#00a74e",
+                        "on-tertiary-fixed": "#00210a",
+                        "secondary": "#c2cba1",
+                        "on-secondary-fixed-variant": "#424a2a",
+                        "error-container": "#93000a",
+                        "tertiary": "#21e371",
+                        "surface": "#0b1510",
+                        "on-secondary-container": "#b4bd93",
+                        "on-primary-fixed": "#281900",
+                        "on-surface": "#dae5dc",
+                        "secondary-fixed-dim": "#c2cba1",
+                        "outline-variant": "#4f4537",
+                        "background": "#0b1510",
+                        "inverse-surface": "#dae5dc",
+                        "primary-fixed": "#ffdeac",
+                        "surface-bright": "#313c35",
+                        "on-background": "#dae5dc",
+                        "secondary-container": "#444c2c",
+                        "on-tertiary-container": "#003112",
+                        "on-tertiary": "#003916",
+                        "on-secondary": "#2c3315",
+                        "surface-container-lowest": "#07100b",
+                        "tertiary-fixed-dim": "#21e371",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#d3c4b1",
+                        "tertiary-fixed": "#65ff91",
+                        "primary-fixed-dim": "#f4bd5f",
+                        "error": "#ffb4ab",
+                        "surface-container": "#18221c",
+                        "on-primary-container": "#3a2600",
+                        "on-tertiary-fixed-variant": "#005323",
+                        "on-primary-fixed-variant": "#604100",
+                        "secondary-fixed": "#dee7bb",
+                        "surface-container-low": "#141e18",
+                        "outline": "#9c8f7d",
+                        "on-error": "#690005",
+                        "inverse-on-surface": "#28332d",
+                        "surface-container-highest": "#2d3731",
+                        "on-primary": "#432c00",
+                        "surface-variant": "#2d3731",
+                        "inverse-primary": "#7e5700",
+                        "primary": "#f4bd5f",
+                        "primary-container": "#b9882f",
+                        "surface-tint": "#f4bd5f",
+                        "surface-dim": "#0b1510",
+                        "surface-container-high": "#222c26",
+                        "on-secondary-fixed": "#171e04"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "lg": "16px",
+                        "margin-mobile": "10px",
+                        "xs": "4px",
+                        "base": "4px",
+                        "xl": "24px",
+                        "md": "12px",
+                        "gutter": "12px",
+                        "sm": "8px",
+                        "margin-desktop": "18px"
+                    },
+                    fontFamily: {
+                        "data-mono": ["JetBrains Mono"],
+                        "headline-md": ["Space Grotesk"],
+                        "display-lg": ["Space Grotesk"],
+                        "body-bold": ["Inter"],
+                        "body-base": ["Inter"],
+                        "display-lg-mobile": ["Space Grotesk"],
+                        "label-caps": ["JetBrains Mono"]
+                    },
+                    fontSize: {
+                        "data-mono": ["13px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }],
+                        "headline-md": ["24px", { lineHeight: "28px", letterSpacing: "-0.03em", fontWeight: "800" }],
+                        "display-lg": ["34px", { lineHeight: "38px", letterSpacing: "-0.04em", fontWeight: "900" }],
+                        "body-bold": ["14px", { lineHeight: "20px", fontWeight: "600" }],
+                        "body-base": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+                        "display-lg-mobile": ["28px", { lineHeight: "32px", letterSpacing: "-0.04em", fontWeight: "900" }],
+                        "label-caps": ["11px", { lineHeight: "14px", letterSpacing: "0.15em", fontWeight: "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+        
+        /* Tactical Wireframe Grid Background Overlay */
+        .bg-tactical-grid {
+            background-image: 
+                linear-gradient(to right, rgba(63, 71, 39, 0.1) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(63, 71, 39, 0.1) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface min-h-screen relative pb-24 pt-20 overflow-x-hidden bg-tactical-grid">
+<!-- Shared Component: TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface border-b border-secondary-container dark:border-secondary-container">
+<div class="flex justify-between items-center h-16 px-margin-mobile md:px-margin-desktop max-w-[820px] mx-auto">
+<span class="material-symbols-outlined text-primary dark:text-primary">security</span>
+<h1 class="font-headline-md text-headline-md uppercase tracking-tight font-black text-primary dark:text-primary">SENTINEL COMMAND</h1>
+<span class="material-symbols-outlined text-primary dark:text-primary">signal_cellular_alt</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-[820px] mx-auto px-margin-mobile md:px-margin-desktop flex flex-col gap-gutter">
+<!-- Page Context Header -->
+<div class="flex items-center justify-between mb-sm border-b border-secondary-container pb-base">
+<h2 class="font-label-caps text-label-caps text-secondary">TEAM COORDINATION CENTER</h2>
+<div class="flex items-center gap-base">
+<span class="w-2 h-2 rounded-none bg-tertiary animate-pulse"></span>
+<span class="font-data-mono text-data-mono text-tertiary">LIVE</span>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- 1. Unit Status Summary (Spans full width on mobile, 4 cols on desktop) -->
+<div class="md:col-span-4 bg-surface-container border border-secondary-container p-md rounded-DEFAULT flex flex-col gap-sm relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300"></div>
+<div class="font-label-caps text-label-caps text-primary">[ UNIT READINESS ]</div>
+<div class="flex-1 flex flex-col justify-center items-center py-lg">
+<div class="relative">
+<!-- SVG Circular Progress Placeholder -->
+<svg class="w-32 h-32 transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="45" stroke="#444c2c" stroke-width="2"></circle>
+<circle class="transition-all duration-1000 ease-out" cx="50" cy="50" fill="none" r="45" stroke="#21e371" stroke-dasharray="282.7" stroke-dashoffset="22.6" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-lg-mobile md:font-display-lg text-tertiary">92%</span>
+</div>
+</div>
+</div>
+<div class="flex justify-between items-center border-t border-secondary-container pt-sm">
+<span class="font-data-mono text-data-mono text-on-surface-variant">STATUS:</span>
+<span class="font-data-mono text-data-mono text-tertiary">OPTIMAL</span>
+</div>
+</div>
+<!-- 2. Operator Roster (Spans 8 cols) -->
+<div class="md:col-span-8 bg-surface-container border border-secondary-container p-md rounded-DEFAULT flex flex-col gap-sm">
+<div class="font-label-caps text-label-caps text-primary">[ OPERATOR ROSTER ]</div>
+<div class="flex flex-col gap-xs flex-1">
+<!-- Roster Item: Miller -->
+<div class="flex items-center justify-between p-sm bg-[#000000] border border-secondary-container hover:border-primary hover:shadow-[inset_0_0_8px_rgba(181,133,44,0.2)] transition-all duration-150 cursor-pointer">
+<div class="flex items-center gap-md">
+<div class="w-8 h-8 bg-surface-variant flex items-center justify-center border border-secondary-container">
+<span class="font-data-mono text-data-mono">ML</span>
+</div>
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono text-on-surface">MILLER, A.</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant" style="font-size: 9px;">ASSAULT SPEC.</span>
+</div>
+</div>
+<div class="flex items-center gap-sm">
+<span class="font-data-mono text-data-mono text-tertiary hidden sm:inline">READY</span>
+<span class="w-2 h-2 rounded-none bg-tertiary"></span>
+</div>
+</div>
+<!-- Roster Item: Davis -->
+<div class="flex items-center justify-between p-sm bg-[#000000] border border-secondary-container hover:border-primary hover:shadow-[inset_0_0_8px_rgba(181,133,44,0.2)] transition-all duration-150 cursor-pointer">
+<div class="flex items-center gap-md">
+<div class="w-8 h-8 bg-surface-variant flex items-center justify-center border border-secondary-container">
+<span class="font-data-mono text-data-mono">DV</span>
+</div>
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono text-on-surface">DAVIS, J.</span>
+<span class="font-label-caps text-label-caps text-primary" style="font-size: 9px;">HIGH NEURAL LOAD</span>
+</div>
+</div>
+<div class="flex items-center gap-sm">
+<span class="font-data-mono text-data-mono text-primary hidden sm:inline">MONITORING</span>
+<span class="w-2 h-2 rounded-none bg-primary"></span>
+</div>
+</div>
+<!-- Roster Item: Thompson -->
+<div class="flex items-center justify-between p-sm bg-[#000000] border border-secondary-container hover:border-primary hover:shadow-[inset_0_0_8px_rgba(181,133,44,0.2)] transition-all duration-150 cursor-pointer">
+<div class="flex items-center gap-md">
+<div class="w-8 h-8 bg-surface-variant flex items-center justify-center border border-secondary-container">
+<span class="font-data-mono text-data-mono">TH</span>
+</div>
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono text-on-surface">THOMPSON, R.</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant" style="font-size: 9px;">RECON SPEC.</span>
+</div>
+</div>
+<div class="flex items-center gap-sm">
+<span class="font-data-mono text-data-mono text-tertiary hidden sm:inline">READY</span>
+<span class="w-2 h-2 rounded-none bg-tertiary"></span>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. Deployment Queue (6 cols) -->
+<div class="md:col-span-6 bg-surface-container border border-secondary-container p-md rounded-DEFAULT flex flex-col gap-sm">
+<div class="font-label-caps text-label-caps text-primary">[ DEPLOYMENT QUEUE ]</div>
+<div class="bg-[#000000] border border-secondary-container p-sm flex flex-col gap-xs">
+<div class="flex justify-between items-center border-b border-secondary-container pb-xs mb-xs">
+<span class="font-data-mono text-data-mono text-secondary">OP-ECHO-44</span>
+<span class="font-data-mono text-data-mono text-on-surface">T-MINUS 04:22:10</span>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant text-sm">
+                        Asset extraction at coordinates alpha. Weather clear. Comms check mandatory prior to departure.
+                    </p>
+<button class="mt-sm w-full h-12 bg-primary text-[#000000] font-data-mono text-data-mono uppercase tracking-wide rounded-DEFAULT hover:opacity-90 active:scale-95 transition-all">
+                        AUTHORIZE DEPLOYMENT
+                    </button>
+</div>
+</div>
+<!-- 4. Tactical Comms (6 cols) -->
+<div class="md:col-span-6 bg-surface-container border border-secondary-container p-md rounded-DEFAULT flex flex-col gap-sm">
+<div class="font-label-caps text-label-caps text-primary">[ TACTICAL COMMS ]</div>
+<div class="flex flex-col gap-base h-full justify-between">
+<div class="bg-[#000000] border border-secondary-container border-l-2 border-l-tertiary p-xs pl-sm">
+<span class="block font-label-caps text-label-caps text-on-surface-variant mb-xs">0800 HRS - HQ</span>
+<span class="font-data-mono text-data-mono text-on-surface text-sm">Sector 4 clearance granted. Maintain visual.</span>
+</div>
+<div class="bg-[#000000] border border-secondary-container border-l-2 border-l-primary p-xs pl-sm">
+<span class="block font-label-caps text-label-caps text-on-surface-variant mb-xs">0745 HRS - SYS</span>
+<span class="font-data-mono text-data-mono text-on-surface text-sm">Davis neural telemetry fluctuation detected. Logged.</span>
+</div>
+<div class="bg-[#000000] border border-secondary-container border-l-2 border-l-secondary p-xs pl-sm opacity-50">
+<span class="block font-label-caps text-label-caps text-on-surface-variant mb-xs">0630 HRS - RECON</span>
+<span class="font-data-mono text-data-mono text-on-surface text-sm">Drone sweep complete. Negative contacts.</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Shared Component: BottomNavBar -->
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[820px] flex justify-around items-center h-16 pb-safe bg-surface dark:bg-surface border-t border-primary dark:border-primary z-50">
+<!-- Active Tab: COMMAND -->
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary border-t-2 border-primary pt-1 w-full h-full hover:bg-secondary-container dark:hover:bg-secondary-container active:scale-95 transition-transform duration-100 group">
+<span class="material-symbols-outlined icon-fill group-hover:opacity-80">dashboard</span>
+<span class="font-label-caps text-label-caps group-hover:opacity-80">COMMAND</span>
+</button>
+<!-- Inactive Tab: MISSIONS -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant pt-1 w-full h-full hover:bg-secondary-container dark:hover:bg-secondary-container active:scale-95 transition-transform duration-100 group border-t-2 border-transparent">
+<span class="material-symbols-outlined group-hover:opacity-80">target</span>
+<span class="font-label-caps text-label-caps group-hover:opacity-80">MISSIONS</span>
+</button>
+<!-- Inactive Tab: STRENGTH -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant pt-1 w-full h-full hover:bg-secondary-container dark:hover:bg-secondary-container active:scale-95 transition-transform duration-100 group border-t-2 border-transparent">
+<span class="material-symbols-outlined group-hover:opacity-80">fitness_center</span>
+<span class="font-label-caps text-label-caps group-hover:opacity-80">STRENGTH</span>
+</button>
+<!-- Inactive Tab: RECOVERY -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant pt-1 w-full h-full hover:bg-secondary-container dark:hover:bg-secondary-container active:scale-95 transition-transform duration-100 group border-t-2 border-transparent">
+<span class="material-symbols-outlined group-hover:opacity-80">medical_services</span>
+<span class="font-label-caps text-label-caps group-hover:opacity-80">RECOVERY</span>
+</button>
+<!-- Inactive Tab: INTEL -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant pt-1 w-full h-full hover:bg-secondary-container dark:hover:bg-secondary-container active:scale-95 transition-transform duration-100 group border-t-2 border-transparent">
+<span class="material-symbols-outlined group-hover:opacity-80">analytics</span>
+<span class="font-label-caps text-label-caps group-hover:opacity-80">INTEL</span>
+</button>
+</nav>
+</body></html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SENTINEL HUD - NIGHT SENTRY</title>
+<script type='text/javascript' nonce='ahJ7vHO+yXyqBZ0d10sV7w==' src='https://contribution.usercontent.google.com/V2mfvDZGi5pmGle1oEEZbqJj4mrm2rCciCGdbqBTNqpdBnpRmhUtYx17r81NYktF-QdJCL0oLdSi6xf2sPqOaBf9-jLNXisJ3pBijeFyd89XYwfCpvcbIgB0--AvoocMJK3-0dHI0lKKva4UzX702YlCPhNCWwSerkQLZdrI1u_LYDcRAC-Oj0IUC5ixXFxS51W_l5Y9dolzk__W2OXPYejrLKtwZicYA6ij9cLmT0cPb2fcSsuY8cpMISCp-pOkHDtD8BN27ADWfXiOJSlsJMVVZtnE0kMQjCW3bu2emhsDG6RwAWwsTmdvXzU_LbLsYSgK0WUi9KP8DJkMDO-6EOVehq7Xwk_x3un3KtSgzb_12ArR5KWwOQBDnu2lkAP-dcm75Ykeohcw0kIngqNZFJWjDtAPQT2GrA4gTYSqXtYTH3YXwZMMj0hYzzvYfHZbS8KWrJVzrFnB9tOR04S5VTg1G5x9_-5bO-Pewxhuq4-I8-iBvMjrw56Q8dTUmWtHzMLLhTd270S7q_Ex_flMiAS9PKfpBBPZ5ag2pKHbXRMglCCuAU3KneqpEEvPJWswTaDTz9R_gcKsWbugaY1Lr5qOYAuTsSycULGdbQAhilUxqm9KIeaDYa5JJREZ95PuDpmy4zrJz3JnuGKfNu7ZEGnMJ0HWov19ySKYMS0J6apHabwU4jhImRvgkdxxeP7-Mlc3oY9YyAlS7iy4p_GWdYt-ij7w_3qMJjLdwthmNd1r86B3knUJ2L0jwJQRNGZOnWaPCjGfPp8QMKkQ5Vy3ia5ZuTfGjnaS0n9Su9pZ'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;800&amp;family=Space+Grotesk:wght@800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #050e09; /* Level 0: Deep Tactical Black */
+            color: #dae5dc;
+            -webkit-font-smoothing: antialiased;
+        }
+        .tactical-grid {
+            background-image: radial-gradient(#3F4727 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .scanline {
+            width: 100%;
+            height: 2px;
+            background: rgba(181, 133, 44, 0.1);
+            position: absolute;
+            animation: scan 4s linear infinite;
+        }
+        @keyframes scan {
+            0% { top: 0; }
+            100% { top: 100%; }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-gold {
+            text-shadow: 0 0 8px rgba(181, 133, 44, 0.6);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#7e5700",
+                        "on-secondary-container": "#b4bd93",
+                        "inverse-on-surface": "#28332d",
+                        "surface-tint": "#f4bd5f",
+                        "on-tertiary": "#003916",
+                        "error": "#ffb4ab",
+                        "background": "#0b1510",
+                        "primary-fixed-dim": "#f4bd5f",
+                        "on-tertiary-fixed-variant": "#005323",
+                        "surface-container-highest": "#2d3731",
+                        "on-tertiary-fixed": "#00210a",
+                        "on-primary": "#432c00",
+                        "on-background": "#dae5dc",
+                        "on-secondary-fixed-variant": "#424a2a",
+                        "on-secondary": "#2c3315",
+                        "error-container": "#93000a",
+                        "surface-container-high": "#222c26",
+                        "secondary": "#c2cba1",
+                        "on-surface-variant": "#d3c4b1",
+                        "on-primary-fixed-variant": "#604100",
+                        "tertiary-fixed-dim": "#21e371",
+                        "surface": "#0b1510",
+                        "secondary-container": "#444c2c",
+                        "surface-container-low": "#141e18",
+                        "secondary-fixed": "#dee7bb",
+                        "inverse-surface": "#dae5dc",
+                        "tertiary-fixed": "#65ff91",
+                        "tertiary-container": "#00a74e",
+                        "on-surface": "#dae5dc",
+                        "primary-container": "#b9882f",
+                        "primary-fixed": "#ffdeac",
+                        "on-secondary-fixed": "#171e04",
+                        "on-primary-container": "#3a2600",
+                        "tertiary": "#21e371",
+                        "secondary-fixed-dim": "#c2cba1",
+                        "outline-variant": "#4f4537",
+                        "surface-variant": "#2d3731",
+                        "surface-container-lowest": "#07100b",
+                        "surface-bright": "#313c35",
+                        "primary": "#f4bd5f",
+                        "on-error": "#690005",
+                        "surface-container": "#18221c",
+                        "on-primary-fixed": "#281900",
+                        "surface-dim": "#0b1510",
+                        "outline": "#9c8f7d",
+                        "on-tertiary-container": "#003112",
+                        "on-error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "xl": "24px",
+                        "margin-desktop": "18px",
+                        "base": "4px",
+                        "gutter": "12px",
+                        "md": "12px",
+                        "lg": "16px",
+                        "xs": "4px",
+                        "margin-mobile": "10px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "display-lg": ["Space Grotesk"],
+                        "data-mono": ["JetBrains Mono"],
+                        "body-base": ["Inter"],
+                        "headline-md": ["Space Grotesk"],
+                        "display-lg-mobile": ["Space Grotesk"],
+                        "body-bold": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}],
+                        "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                        "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen font-body-base text-on-surface overflow-x-hidden">
+<!-- HUD BACKGROUND OVERLAY -->
+<div class="fixed inset-0 pointer-events-none tactical-grid opacity-10"></div>
+<div class="scanline"></div>
+<!-- TOP APP BAR -->
+<header class="fixed top-0 left-0 w-full z-50 bg-background border-b border-outline">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-[820px] mx-auto h-14">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="security">security</span>
+<span class="text-headline-md font-headline-md font-black text-primary uppercase tracking-tighter">SENTINEL READY [09:42:00]</span>
+</div>
+<div class="hidden md:flex items-center">
+<span class="text-label-caps font-label-caps text-primary">[STATUS: GREEN]</span>
+</div>
+</div>
+</header>
+<main class="pt-16 pb-24 px-margin-mobile md:px-margin-desktop max-w-[820px] mx-auto space-y-4">
+<!-- MISSION IDENTITY -->
+<div class="flex flex-col border-l-4 border-primary pl-4 py-2 bg-surface-container-low">
+<h1 class="text-label-caps font-label-caps text-primary">MISSION: NIGHT SENTRY</h1>
+<div class="flex justify-between items-baseline">
+<p class="text-headline-md font-headline-md uppercase">12KM WEIGHTED RUCK</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-label-caps font-label-caps text-primary">ACTIVE</span>
+</div>
+</div>
+</div>
+<!-- BENTO GRID HUD -->
+<div class="grid grid-cols-2 md:grid-cols-3 gap-2">
+<!-- HEART RATE / PRIMARY METRIC -->
+<div class="col-span-2 row-span-2 bg-[#111d15] border border-outline p-md flex flex-col justify-between relative overflow-hidden">
+<div class="flex justify-between items-start">
+<span class="text-label-caps font-label-caps text-on-secondary-container">[ HEART RATE ]</span>
+<span class="material-symbols-outlined text-primary" data-icon="monitor_heart">monitor_heart</span>
+</div>
+<div class="flex items-baseline gap-2 py-4">
+<span class="text-display-lg font-display-lg text-primary glow-gold" id="hr-value">164</span>
+<span class="text-label-caps font-label-caps opacity-60">BPM</span>
+</div>
+<!-- HR Zone Indicator -->
+<div class="w-full h-2 bg-black border border-secondary-container flex">
+<div class="h-full bg-secondary-container" style="width: 20%"></div>
+<div class="h-full bg-secondary-container border-x border-background" style="width: 20%"></div>
+<div class="h-full bg-secondary-container" style="width: 20%"></div>
+<div class="h-full bg-primary" style="width: 20%"></div>
+<div class="h-full bg-secondary-container" style="width: 20%"></div>
+</div>
+<div class="flex justify-between mt-2">
+<span class="text-label-caps font-label-caps text-on-surface-variant">ZONE 4</span>
+<span class="text-label-caps font-label-caps text-primary">ANAEROBIC THRESHOLD</span>
+</div>
+<div class="absolute -right-4 bottom-0 opacity-5">
+<span class="material-symbols-outlined text-[120px]" data-icon="rebase_edit">rebase_edit</span>
+</div>
+</div>
+<!-- VO2 EFFICIENCY -->
+<div class="bg-[#111d15] border border-outline p-md flex flex-col justify-between">
+<span class="text-label-caps font-label-caps text-on-secondary-container">[ VO2 MAX ]</span>
+<div class="flex flex-col items-center py-2">
+<span class="text-headline-md font-headline-md text-primary">54.2</span>
+<span class="text-label-caps font-label-caps opacity-60">ml/kg/min</span>
+</div>
+<div class="text-center bg-black/40 border border-secondary-container py-1 text-label-caps font-label-caps text-tertiary">
+                    +2.1% OPTIMAL
+                </div>
+</div>
+<!-- MISSION CLOCK -->
+<div class="bg-[#111d15] border border-outline p-md flex flex-col justify-between">
+<span class="text-label-caps font-label-caps text-on-secondary-container">[ ZULU TIME ]</span>
+<div class="text-headline-md font-headline-md text-on-surface text-center py-2 tabular-nums" id="zulu-clock">
+                    21:44:02
+                </div>
+<span class="text-label-caps font-label-caps text-center opacity-40">UTC +0</span>
+</div>
+<!-- LOADOUT -->
+<div class="col-span-1 bg-[#111d15] border border-outline p-md flex flex-col justify-between">
+<span class="text-label-caps font-label-caps text-on-secondary-container">[ LOADOUT ]</span>
+<div class="flex items-center gap-2 py-2">
+<span class="material-symbols-outlined text-primary" data-icon="weight">weight</span>
+<span class="text-headline-md font-headline-md text-primary">45.0</span>
+<span class="text-label-caps font-label-caps">LB</span>
+</div>
+<div class="h-1 bg-primary w-full opacity-30"></div>
+</div>
+<!-- DISTANCE -->
+<div class="col-span-1 bg-[#111d15] border border-outline p-md flex flex-col justify-between">
+<span class="text-label-caps font-label-caps text-on-secondary-container">[ DISTANCE ]</span>
+<div class="flex items-baseline gap-1 py-2">
+<span class="text-headline-md font-headline-md text-on-surface">8.42</span>
+<span class="text-label-caps font-label-caps opacity-60">/ 12 KM</span>
+</div>
+<div class="w-full bg-black h-1 overflow-hidden">
+<div class="h-full bg-primary" style="width: 70%"></div>
+</div>
+</div>
+<!-- RUCK PACE -->
+<div class="col-span-1 bg-[#111d15] border border-outline p-md flex flex-col justify-between">
+<span class="text-label-caps font-label-caps text-on-secondary-container">[ RUCK PACE ]</span>
+<div class="flex flex-col py-1">
+<span class="text-headline-md font-headline-md text-on-surface">08:45</span>
+<span class="text-label-caps font-label-caps opacity-60">min / km</span>
+</div>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+<span class="text-label-caps font-label-caps">ON TARGET</span>
+</div>
+</div>
+</div>
+<!-- TACTICAL MAP AREA -->
+<div class="relative w-full aspect-video md:aspect-[21/9] border border-outline bg-black overflow-hidden group">
+<div class="absolute inset-0 z-0 grayscale contrast-125 opacity-40 group-hover:scale-105 transition-transform duration-1000">
+<img alt="Topographic night vision map of a rugged forest terrain" class="w-full h-full object-cover" data-alt="A detailed topographic night vision map showing elevation contours and rugged forest terrain in deep emerald greens and blacks. The image is rendered with a grainy, tactical CRT overlay effect, featuring sharp lines and distance markers. Tactical gold waypoints and a mission path are superimposed over the landscape, creating a mission-critical military navigation interface atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7K0xj9L-hgf2GKlHVB7nZr1-y1ekTaQFuyq6AGiNOpKj_OVUBKII6h155GZU6gyJqz7UkXCIjJX3zII4ouEE6XyB1UkBVVx_yQXcz8bMLQMBKitrTjnCvURwVYHqEPFvAbfhUR8L-I1bhAv_qp2vEOHfoOnyL-IDeQmXK-RlTyiGavkF1qPAEOQK7XRPv6b7heA-pCggEQxvpidug2UFmpKOlLeDosKf1sxevR6PUjbSU7gNehgfmoAcNhf5vlfirKgKOnZLTyY2M"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent z-10"></div>
+<div class="absolute top-2 left-2 z-20 flex flex-col gap-1">
+<div class="bg-black/80 border border-primary px-2 py-1 flex items-center gap-2">
+<span class="w-2 h-2 bg-primary rounded-full animate-ping"></span>
+<span class="text-label-caps font-label-caps text-primary">GPS: ACQUIRED</span>
+</div>
+<div class="bg-black/80 border border-outline px-2 py-1">
+<span class="text-label-caps font-label-caps">COORD: 47.6062° N, 122.3321° W</span>
+</div>
+</div>
+<div class="absolute bottom-4 right-4 z-20">
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-4 py-2 hover:bg-surface-tint transition-colors active:scale-95 duration-75 uppercase">
+                    EXPAND TACTICAL MAP
+                </button>
+</div>
+</div>
+<!-- OPERATIONAL LOG -->
+<div class="border border-outline bg-[#111d15] p-md space-y-2">
+<div class="flex justify-between border-b border-secondary-container pb-1 mb-2">
+<span class="text-label-caps font-label-caps text-on-secondary-container">[ OPERATIONAL LOG ]</span>
+<span class="text-label-caps font-label-caps opacity-40">AUTO-SCROLL ON</span>
+</div>
+<div class="space-y-1 font-data-mono text-data-mono opacity-80 h-24 overflow-y-auto custom-scrollbar">
+<div class="flex gap-4">
+<span class="text-primary">[09:38:12]</span>
+<span>MISSION: START SIGNAL RECEIVED.</span>
+</div>
+<div class="flex gap-4">
+<span class="text-primary">[09:40:05]</span>
+<span>HR STABILIZED IN ZONE 3.</span>
+</div>
+<div class="flex gap-4">
+<span class="text-primary">[09:41:44]</span>
+<span>MILESTONE: 8KM MARK CLEARED.</span>
+</div>
+<div class="flex gap-4">
+<span class="text-primary text-tertiary">[09:42:00]</span>
+<span>SYSTEM CHECK: ALL SENSORS NOMINAL.</span>
+</div>
+</div>
+</div>
+</main>
+<!-- BOTTOM NAV BAR -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 h-16 bg-background border-t border-primary">
+<a class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-2 transition-all duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-label-caps font-label-caps">HUD</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container opacity-60 pt-2 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="event_note">event_note</span>
+<span class="text-label-caps font-label-caps">LOG</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container opacity-60 pt-2 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="text-label-caps font-label-caps">GEAR</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container opacity-60 pt-2 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="directions_run">directions_run</span>
+<span class="text-label-caps font-label-caps">RUCK</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container opacity-60 pt-2 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="text-label-caps font-label-caps">INTEL</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions and Clock update
+        function updateZuluTime() {
+            const now = new Date();
+            const zulu = now.toISOString().split('T')[1].split('.')[0];
+            document.getElementById('zulu-clock').innerText = zulu;
+        }
+        setInterval(updateZuluTime, 1000);
+        updateZuluTime();
+
+        // Heart rate fluctuation sim
+        setInterval(() => {
+            const hrValue = document.getElementById('hr-value');
+            const current = parseInt(hrValue.innerText);
+            const change = Math.floor(Math.random() * 3) - 1; // -1, 0, or 1
+            hrValue.innerText = current + change;
+        }, 3000);
+
+        // Simple operative log auto-scroll simulation
+        const log = document.querySelector('.custom-scrollbar');
+        if (log) {
+            log.scrollTop = log.scrollHeight;
+        }
+    </script>
+</body></html>

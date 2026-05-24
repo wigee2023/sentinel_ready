@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sentinel Ready: Team Readiness Hub</title>
+<script type='text/javascript' nonce='z2v/4X/8PlVwOUvc4n5PmQ==' src='https://contribution.usercontent.google.com/WIUwEfp8xUpDg7jgJCdJPxPR019dSKc1P5T8ImtR35VtiVlhbUgtnvF7JjVdWmftrFyltkg8I55CbAv3gtU4PGRPQSGvOIyX60mm-P1e6d11nLSKo6wz4ozeFmsZAqi-96Rb6FnE3MGDqXNWDyJJQPVH-aBjWcxECj7vRqexD-0QkgEPRA4D6kCIRAP-0PVZWKWTVE7u0umMMjoHb33xve35I1KyBpzXZHT8D7RPTi5XF5psJL28q8Imq4j2cw9BOiebwbzj3azdsteu8HHbJJdlRLaB9KN3cRrLVjXVQ9Dme-7_1CdzLNQ97DEThVAhHViEoOxKpE9TkzvBgxIkVtLS6idQ1p09xtmOtRTYFCIqHACjurDTrppIKqRTj7cAjA0mPMvVxyWAOVyy0D1wZiE5xJ_Gx13yOklnaxME5H4oFF9h4459wwFpCNjipQ4lGQ0HXgRPJDpe8LuSw3j-okEMnehaWhfnB4izHYXrqsOyHjOyRFZZRRoZZvfSF3ExBqTSS7C6sfHdrYe_BwIJApJobhA5BUzk3l989jkfHZ4r3QZKAgqS3zoLMpi35fkKEnKZw6pLsYww9ey7t4TnEYcxyV75lNYtiL3zNiq1hriqmCe82dwN7mjrxxz6oe_X5E_x_7kQ8aGCxLV22tTRGshHX0KO1-spcJwF8b4PjVs1BwGDQNyvrrzWNJsmLUULnAvnNE_Jerh4RdEd9-dj8mMr5r8N5p6iCjHNXREThwos2fwwSU27mc7WcpMCofmePzSnqeaS0di3EKv6meE0s8BuJtM9F-4OsLbTIOHS'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@800;900&amp;family=JetBrains+Mono:wght@500;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#f4bd5f",
+                    "surface-tint": "#f4bd5f",
+                    "secondary-fixed-dim": "#c2cba1",
+                    "surface-variant": "#2d3731",
+                    "tertiary-fixed": "#65ff91",
+                    "background": "#0b1510",
+                    "surface-container-high": "#222c26",
+                    "on-error": "#690005",
+                    "on-tertiary-container": "#003112",
+                    "error-container": "#93000a",
+                    "on-surface": "#dae5dc",
+                    "surface-container-highest": "#2d3731",
+                    "on-error-container": "#ffdad6",
+                    "surface": "#0b1510",
+                    "primary-container": "#b9882f",
+                    "on-tertiary-fixed-variant": "#005323",
+                    "on-primary-fixed-variant": "#604100",
+                    "inverse-surface": "#dae5dc",
+                    "outline": "#9c8f7d",
+                    "on-background": "#dae5dc",
+                    "secondary-container": "#444c2c",
+                    "on-secondary-fixed-variant": "#424a2a",
+                    "tertiary-container": "#00a74e",
+                    "surface-dim": "#0b1510",
+                    "on-tertiary-fixed": "#00210a",
+                    "surface-bright": "#313c35",
+                    "on-secondary": "#2c3315",
+                    "tertiary": "#21e371",
+                    "on-primary-container": "#3a2600",
+                    "inverse-primary": "#7e5700",
+                    "surface-container-low": "#141e18",
+                    "secondary": "#c2cba1",
+                    "primary-fixed-dim": "#f4bd5f",
+                    "surface-container": "#18221c",
+                    "on-primary": "#432c00",
+                    "secondary-fixed": "#dee7bb",
+                    "surface-container-lowest": "#07100b",
+                    "tertiary-fixed-dim": "#21e371",
+                    "on-tertiary": "#003916",
+                    "on-surface-variant": "#d3c4b1",
+                    "outline-variant": "#4f4537",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#ffdeac",
+                    "inverse-on-surface": "#28332d",
+                    "on-primary-fixed": "#281900",
+                    "on-secondary-fixed": "#171e04",
+                    "on-secondary-container": "#b4bd93"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "10px",
+                    "md": "12px",
+                    "xl": "24px",
+                    "xs": "4px",
+                    "lg": "16px",
+                    "sm": "8px",
+                    "margin-desktop": "18px",
+                    "base": "4px",
+                    "gutter": "12px"
+            },
+            "fontFamily": {
+                    "body-base": ["Inter"],
+                    "display-lg-mobile": ["Space Grotesk"],
+                    "display-lg": ["Space Grotesk"],
+                    "headline-md": ["Space Grotesk"],
+                    "data-mono": ["JetBrains Mono"],
+                    "body-bold": ["Inter"],
+                    "label-caps": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                    "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0b1510;
+            color: #dae5dc;
+        }
+        .scanline {
+            width: 100%;
+            height: 2px;
+            background: rgba(244, 189, 95, 0.1);
+            position: absolute;
+            top: 0;
+            z-index: 100;
+            animation: scan 8s linear infinite;
+        }
+        @keyframes scan {
+            0% { top: 0; }
+            100% { top: 100%; }
+        }
+        .data-grid-overlay {
+            background-size: 20px 20px;
+            background-image: linear-gradient(to right, rgba(63, 71, 39, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(63, 71, 39, 0.05) 1px, transparent 1px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-base text-body-base overflow-x-hidden min-h-screen">
+<div class="scanline pointer-events-none"></div>
+<!-- Top Navigation Header -->
+<header class="w-full top-0 sticky bg-background border-b border-primary z-50">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-md max-w-[820px] mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+<h1 class="font-headline-md text-headline-md-mobile md:text-headline-md text-primary tracking-tighter uppercase">SENTINEL READY</h1>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="sensors">sensors</span>
+</div>
+</div>
+</header>
+<main class="max-w-[820px] mx-auto px-margin-mobile md:px-margin-desktop py-xl data-grid-overlay">
+<!-- Dashboard Header -->
+<section class="mb-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between border-l-4 border-primary pl-lg py-sm mb-lg">
+<div>
+<p class="font-label-caps text-label-caps text-primary mb-xs">[ CLASSIFIED : HUB ]</p>
+<h2 class="font-display-lg-mobile md:text-display-lg text-on-surface uppercase">TEAM READINESS: UNIT 01</h2>
+</div>
+<div class="mt-md md:mt-0 flex flex-col items-end">
+<p class="font-data-mono text-data-mono text-primary">SYNC STATUS: <span class="text-tertiary">NEURAL SYNC ACTIVE</span></p>
+<p class="font-data-mono text-data-mono text-on-surface-variant">L-TIME: 08:42:15 UTC</p>
+</div>
+</div>
+<!-- Global Team Stats Grid -->
+<div class="grid grid-cols-2 md:grid-cols-3 gap-sm">
+<div class="bg-surface-container border border-secondary-container p-md flex flex-col justify-between">
+<p class="font-label-caps text-label-caps text-secondary">[ AVG READINESS ]</p>
+<div class="mt-md">
+<span class="font-display-lg-mobile text-primary">94.2<span class="text-headline-md-mobile">%</span></span>
+</div>
+</div>
+<div class="bg-surface-container border border-secondary-container p-md flex flex-col justify-between">
+<p class="font-label-caps text-label-caps text-secondary">[ FIELD STRENGTH ]</p>
+<div class="mt-md">
+<span class="font-display-lg-mobile text-primary">08<span class="text-headline-md-mobile">/10</span></span>
+</div>
+</div>
+<div class="col-span-2 md:col-span-1 bg-surface-container border border-secondary-container p-md flex flex-col justify-between">
+<p class="font-label-caps text-label-caps text-secondary">[ UNIT STATUS ]</p>
+<div class="mt-md flex items-center gap-sm">
+<div class="w-3 h-3 bg-tertiary rounded-full animate-pulse"></div>
+<span class="font-data-mono text-on-surface">COMBAT EFFECTIVE</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Operator Cards (Bento Style) -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-xl">
+<!-- Operator 01 -->
+<div class="bg-surface-container border border-secondary-container hover:border-primary transition-colors group cursor-pointer">
+<div class="p-md flex justify-between items-start border-b border-secondary-container bg-surface-container-high">
+<div>
+<p class="font-label-caps text-label-caps text-primary">[ OPERATOR 01 ]</p>
+<h3 class="font-body-bold text-on-surface">SGT MILLER</h3>
+</div>
+<div class="bg-primary text-on-primary px-sm py-xs font-label-caps text-[10px]">ACTIVE</div>
+</div>
+<div class="p-md grid grid-cols-2 gap-md">
+<div>
+<p class="font-label-caps text-[10px] text-on-surface-variant">READINESS SCORE</p>
+<p class="font-data-mono text-headline-md text-primary">98%</p>
+</div>
+<div>
+<p class="font-label-caps text-[10px] text-on-surface-variant">LOCATION</p>
+<p class="font-data-mono text-body-base text-on-surface">GRD: 42.1 / 18.9</p>
+</div>
+<div class="col-span-2">
+<p class="font-label-caps text-[10px] text-on-surface-variant mb-xs">MISSION OBJECTIVE</p>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="search">search</span>
+<p class="font-data-mono text-xs text-on-surface truncate">INTEL EXTRACTION: SECTOR 7</p>
+</div>
+</div>
+</div>
+<div class="px-md pb-md">
+<div class="w-full h-1 bg-surface-variant overflow-hidden">
+<div class="h-full bg-primary w-[98%]"></div>
+</div>
+<p class="font-data-mono text-[10px] text-on-surface-variant mt-xs">SYNC: 0.04ms LATER</p>
+</div>
+</div>
+<!-- Operator 02 -->
+<div class="bg-surface-container border border-secondary-container hover:border-primary transition-colors group cursor-pointer">
+<div class="p-md flex justify-between items-start border-b border-secondary-container bg-surface-container-high">
+<div>
+<p class="font-label-caps text-label-caps text-primary">[ OPERATOR 02 ]</p>
+<h3 class="font-body-bold text-on-surface">CPL CHEN</h3>
+</div>
+<div class="bg-tertiary text-on-tertiary px-sm py-xs font-label-caps text-[10px]">SECURE</div>
+</div>
+<div class="p-md grid grid-cols-2 gap-md">
+<div>
+<p class="font-label-caps text-[10px] text-on-surface-variant">READINESS SCORE</p>
+<p class="font-data-mono text-headline-md text-primary">92%</p>
+</div>
+<div>
+<p class="font-label-caps text-[10px] text-on-surface-variant">LOCATION</p>
+<p class="font-data-mono text-body-base text-on-surface">GRD: 42.0 / 19.1</p>
+</div>
+<div class="col-span-2">
+<p class="font-label-caps text-[10px] text-on-surface-variant mb-xs">MISSION OBJECTIVE</p>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="shield">shield</span>
+<p class="font-data-mono text-xs text-on-surface truncate">PERIMETER DEFENSE</p>
+</div>
+</div>
+</div>
+<div class="px-md pb-md">
+<div class="w-full h-1 bg-surface-variant overflow-hidden">
+<div class="h-full bg-primary w-[92%]"></div>
+</div>
+<p class="font-data-mono text-[10px] text-on-surface-variant mt-xs">SYNC: 0.12ms LATER</p>
+</div>
+</div>
+<!-- Operator 03 -->
+<div class="bg-surface-container border border-secondary-container opacity-70">
+<div class="p-md flex justify-between items-start border-b border-secondary-container bg-surface-container-high">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">[ OPERATOR 03 ]</p>
+<h3 class="font-body-bold text-on-surface">SGT RODRIGUEZ</h3>
+</div>
+<div class="bg-surface-variant text-on-surface-variant px-sm py-xs font-label-caps text-[10px]">STANDBY</div>
+</div>
+<div class="p-md text-center py-xl">
+<span class="material-symbols-outlined text-primary text-4xl mb-sm" data-icon="cloud_sync">cloud_sync</span>
+<p class="font-data-mono text-xs text-on-surface-variant">RE-ESTABLISHING NEURAL LINK...</p>
+</div>
+</div>
+<!-- Deployment Visual -->
+<div class="bg-black border border-primary relative overflow-hidden flex items-center justify-center min-h-[200px]">
+<div class="absolute inset-0 opacity-40 bg-[url(&#39;https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80&#39;)] bg-cover bg-center grayscale" data-alt="A tactical top-down satellite map overlay showing a dark urban environment with neon green and gold wireframe data points and grid lines. The aesthetic is high-tech, military command dashboard with sharp geometric interface elements overlaid on the gritty terrain."></div>
+<div class="relative z-10 p-md text-center">
+<p class="font-label-caps text-primary mb-xs">TACTICAL OVERLAY</p>
+<button class="bg-primary text-on-primary font-label-caps py-sm px-lg uppercase tracking-widest hover:bg-primary-container active:scale-95 transition-all">
+                        EXPAND MAP
+                    </button>
+</div>
+<!-- Tactical Frame Corner Decor -->
+<div class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-primary"></div>
+<div class="absolute top-0 right-0 w-4 h-4 border-t-2 border-right-2 border-primary"></div>
+<div class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-primary"></div>
+<div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-right-2 border-primary"></div>
+</div>
+</section>
+<!-- Command Actions -->
+<section class="flex flex-col gap-sm">
+<h4 class="font-label-caps text-secondary">[ COMMAND PROTOCOLS ]</h4>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-sm">
+<button class="flex items-center justify-between p-md border border-secondary-container hover:bg-surface-variant transition-colors group">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary" data-icon="sync_alt">sync_alt</span>
+<span class="font-body-bold text-on-surface">FORCE UNIT SYNC</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="flex items-center justify-between p-md border border-secondary-container hover:bg-surface-variant transition-colors group">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary" data-icon="assignment_late">assignment_late</span>
+<span class="font-body-bold text-on-surface">REQUEST STATUS REPT</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 bg-background border-t border-primary">
+<div class="flex justify-around items-center w-full max-w-[820px] mx-auto h-[64px] pb-safe">
+<div class="flex flex-col items-center justify-center text-secondary opacity-70 pt-2 hover:text-primary-container transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-caps text-[10px]">DASHBOARD</span>
+</div>
+<div class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-2 hover:text-primary-container transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-label-caps text-[10px]">TEAM</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary opacity-70 pt-2 hover:text-primary-container transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="construction">construction</span>
+<span class="font-label-caps text-[10px]">BUILDER</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary opacity-70 pt-2 hover:text-primary-container transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-label-caps text-[10px]">INTEL</span>
+</div>
+</div>
+</nav>
+<div class="h-[80px]"></div> <!-- Spacer for fixed bottom nav -->
+<script>
+        // Mock micro-interactions
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const originalText = btn.innerHTML;
+                btn.classList.add('opacity-50');
+                setTimeout(() => {
+                    btn.classList.remove('opacity-50');
+                }, 150);
+            });
+        });
+
+        // Update timestamps periodically
+        function updateTime() {
+            const now = new Date();
+            const timeString = now.toISOString().split('T')[1].split('.')[0] + " UTC";
+            const timeElements = document.querySelectorAll('.font-data-mono');
+            timeElements.forEach(el => {
+                if(el.textContent.includes('UTC')) el.textContent = 'L-TIME: ' + timeString;
+            });
+        }
+        setInterval(updateTime, 1000);
+    </script>
+</body></html>

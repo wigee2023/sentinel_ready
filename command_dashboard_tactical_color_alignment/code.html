@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sentinel Ready - Command Dashboard</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;800&amp;family=Space+Grotesk:wght@800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script type='text/javascript' nonce='/j1hL36xH8vyUSPf4tseLg==' src='https://contribution.usercontent.google.com/CXOWUSA2cT7ED0KYrLJk0UOsmvfXlw2z0Mnf-wGwGVdDKpPKdetimJQ-Q_f_U32fTWGXg7FazZ3S0Krd4jUKbTPqC2uDYuRu8ymtYJGi1wtNr9WwX4MXSjT-8wFPH05OjRbDf6aYyAcKjxiCCmPpL5m8eNqe0rPgxdUO6JPsMt7rK9g9_ABgZLXtvB6m8JC2fWnuEaRmdi5gNH_4pvNh2bCuFjz9n5OIDJkd40N9gsqPKS2iMUuTzoIbVm_0YBKF7cAnpeJu43yzO22ngN89iEcFGW-74UEFryAcx_r0NTSViHbGwnJ3myDBqDOE2OH0G3-O2kekvcNCpGTVVFiwe-atsFxhblOEWIxaVFMxeyH0tAHrTsdDXENMpCSsSJUZt6kF0QqkmAyJyxPyrQGfC_n_AJ9wur_MxwAAaVxo-c4ehBdBlUl1FIGtmUMDRqDbzXlyMZZSE8Tqt2NxH9otYyugCur5PzBRnfHXOtBb6k2Kyfn-t-jF94wN6A-uWnind_rXuVQY3Zjcb-qQHsXlKxNpTJLurpqtiHQRU46wW-RWRsoTl0CAx-jp4Mx4FDPFuIV_FuAwS9v7E5K4Od_HlAcju62wrlMaK-vlvrNypGDz851TgLr6Pl_vUcpKOY0yFsx2SVi64Hwdd-SnH6h9e7nhXJlxSfdr8iMFxRhwBMJs2rDVC1cLaQ4QPNdJbNf5QXsIvUQVflBlle04JHWCnpmR8-o9Q7kolcvfECRs0gJHy5oWVNQatH7qjrR56NvxqITSXspbT07ZZKbMpOd2lOFuVyOGlpmYz0JjNV0U'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#b5852c",
+                        "on-tertiary": "#003916",
+                        "on-secondary-fixed-variant": "#424a2a",
+                        "primary-fixed-dim": "#b5852c",
+                        "secondary-fixed": "#dee7bb",
+                        "on-tertiary-container": "#003112",
+                        "secondary-container": "#444c2c",
+                        "secondary-fixed-dim": "#c2cba1",
+                        "outline-variant": "#4f4537",
+                        "primary-fixed": "#b5852c",
+                        "on-primary-container": "#3a2600",
+                        "tertiary": "#21e371",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#dae5dc",
+                        "on-secondary": "#2c3315",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed-dim": "#21e371",
+                        "surface-container-low": "#141e18",
+                        "on-surface": "#dae5dc",
+                        "on-primary-fixed-variant": "#604100",
+                        "tertiary-fixed": "#65ff91",
+                        "surface-container": "#18221c",
+                        "surface-container-high": "#222c26",
+                        "outline": "#9c8f7d",
+                        "on-tertiary-fixed-variant": "#005323",
+                        "on-surface-variant": "#d3c4b1",
+                        "on-primary": "#432c00",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#28332d",
+                        "primary": "#b5852c",
+                        "inverse-surface": "#dae5dc",
+                        "background": "#050e09",
+                        "secondary": "#c2cba1",
+                        "on-primary-fixed": "#281900",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#07100b",
+                        "surface-dim": "#050e09",
+                        "on-tertiary-fixed": "#00210a",
+                        "surface-container-highest": "#2d3731",
+                        "primary-container": "#b9882f",
+                        "on-secondary-fixed": "#171e04",
+                        "inverse-primary": "#7e5700",
+                        "surface": "#050e09",
+                        "surface-variant": "#2d3731",
+                        "tertiary-container": "#00a74e",
+                        "surface-bright": "#313c35",
+                        "on-secondary-container": "#b4bd93"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "24px",
+                        "sm": "8px",
+                        "margin-mobile": "10px",
+                        "base": "4px",
+                        "gutter": "12px",
+                        "xs": "4px",
+                        "margin-desktop": "18px",
+                        "md": "12px",
+                        "lg": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Space Grotesk"],
+                        "data-mono": ["JetBrains Mono"],
+                        "body-bold": ["Inter"],
+                        "headline-md": ["Space Grotesk"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-base": ["Inter"],
+                        "display-lg": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "data-mono": ["13px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "body-bold": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+                        "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800" }],
+                        "body-base": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["34px", { "lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .crt-overlay {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+            background-size: 100% 4px;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.4;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: linear-gradient(rgba(66, 74, 42, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(66, 74, 42, 0.05) 1px, transparent 1px);
+            background-size: 20px 20px;
+            pointer-events: none;
+            z-index: -1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col pb-20 relative">
+<div class="crt-overlay"></div>
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-background dark:bg-background border-b border-on-secondary-fixed-variant dark:border-on-secondary-fixed-variant">
+<div class="flex justify-between items-center h-16 px-margin-mobile w-full max-w-[820px] mx-auto">
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 flex items-center justify-center w-12 h-12">
+<span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 0;">security</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold tracking-tighter uppercase text-primary dark:text-primary">SENTINEL READY</h1>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer active:opacity-70 flex items-center justify-center w-12 h-12">
+<span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 0;">signal_cellular_4_bar</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-[820px] mx-auto p-margin-mobile md:p-margin-desktop space-y-md">
+<!-- System Readiness Header -->
+<section class="bg-surface-container-high border border-on-secondary-fixed-variant p-md flex flex-col md:flex-row justify-between items-start md:items-center gap-sm">
+<div>
+<h2 class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-xs">[ SYSTEM: STATUS ]</h2>
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-none bg-tertiary"></span>
+<span class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary tracking-widest uppercase">100% NOMINAL</span>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary-fixed border border-primary text-[#050e09] font-label-caps text-label-caps uppercase h-12 px-lg transition-colors duration-150 flex items-center gap-sm w-full md:w-auto justify-center">
+<span class="material-symbols-outlined text-[18px]">rocket_launch</span>
+                INITIATE DEPLOYMENT
+            </button>
+</section>
+<!-- Bento Grid: Main Metrics -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Team Status -->
+<div class="bg-surface-container-high border border-on-secondary-fixed-variant p-md">
+<h3 class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-sm">[ TEAM: ALPHA ]</h3>
+<div class="flex items-end justify-between border-b border-on-secondary-fixed-variant pb-sm mb-sm">
+<span class="font-data-mono text-data-mono text-on-surface">ASSETS READY</span>
+<span class="font-headline-md text-headline-md text-tertiary">4/4</span>
+</div>
+<div class="space-y-xs">
+<div class="flex justify-between items-center bg-[#050e09] p-xs border border-on-secondary-fixed-variant">
+<span class="font-data-mono text-data-mono text-on-surface-variant">OPR-01 [GHOST]</span>
+<span class="w-2 h-2 bg-tertiary"></span>
+</div>
+<div class="flex justify-between items-center bg-[#050e09] p-xs border border-on-secondary-fixed-variant">
+<span class="font-data-mono text-data-mono text-on-surface-variant">OPR-02 [VIPER]</span>
+<span class="w-2 h-2 bg-tertiary"></span>
+</div>
+</div>
+</div>
+<!-- Logistics -->
+<div class="bg-surface-container-high border border-on-secondary-fixed-variant p-md">
+<h3 class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-sm">[ LOGISTICS: CORE ]</h3>
+<div class="grid grid-cols-2 gap-sm">
+<div class="bg-[#050e09] border border-on-secondary-fixed-variant p-sm flex flex-col justify-center items-center h-24">
+<span class="material-symbols-outlined text-primary mb-xs">water_drop</span>
+<span class="font-label-caps text-label-caps text-on-surface">HYDRATION</span>
+<span class="font-data-mono text-data-mono text-tertiary mt-xs">OPTIMAL</span>
+</div>
+<div class="bg-[#050e09] border border-on-secondary-fixed-variant p-sm flex flex-col justify-center items-center h-24">
+<span class="material-symbols-outlined text-primary mb-xs">fitness_center</span>
+<span class="font-label-caps text-label-caps text-on-surface">LOAD BAL</span>
+<span class="font-data-mono text-data-mono text-tertiary mt-xs">BALANCED</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Environment Intel -->
+<section class="bg-surface-container-high border border-on-secondary-fixed-variant p-md">
+<h2 class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-sm">[ INTEL: ENVIRONMENT ]</h2>
+<div class="h-32 bg-[#050e09] border border-on-secondary-fixed-variant relative overflow-hidden flex items-center justify-center group cursor-pointer">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+<div class="relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-[32px] mb-xs">satellite_alt</span>
+<span class="font-data-mono text-data-mono text-primary">SCANNING PERIMETER...</span>
+</div>
+<!-- Decorative grid overlay -->
+<div class="absolute inset-0 border-[0.5px] border-on-secondary-fixed-variant opacity-20" style="background-image: linear-gradient(to right, #424a2a 1px, transparent 1px), linear-gradient(to bottom, #424a2a 1px, transparent 1px); background-size: 20px 20px;"></div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface-container-low dark:bg-surface-container-low border-t border-primary dark:border-primary">
+<div class="flex justify-around items-center w-full max-w-[820px] mx-auto bg-surface-container-low h-16">
+<a aria-current="page" class="flex flex-col items-center justify-center border-t-2 border-primary text-primary pt-2 pb-1 active:scale-95 transition-transform w-full h-full" href="#">
+<span class="material-symbols-outlined mb-xs text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">dashboard</span>
+<span class="font-label-caps text-label-caps uppercase">DASHBOARD</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 w-full h-full" href="#">
+<span class="material-symbols-outlined mb-xs text-[20px]" style="font-variation-settings: &#39;FILL&#39; 0;">target</span>
+<span class="font-label-caps text-label-caps uppercase">MISSIONS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 w-full h-full" href="#">
+<span class="material-symbols-outlined mb-xs text-[20px]" style="font-variation-settings: &#39;FILL&#39; 0;">construction</span>
+<span class="font-label-caps text-label-caps uppercase">BUILDER</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 w-full h-full" href="#">
+<span class="material-symbols-outlined mb-xs text-[20px]" style="font-variation-settings: &#39;FILL&#39; 0;">inventory_2</span>
+<span class="font-label-caps text-label-caps uppercase">GEAR</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-1 hover:bg-secondary-container transition-all duration-150 active:scale-95 w-full h-full" href="#">
+<span class="material-symbols-outlined mb-xs text-[20px]" style="font-variation-settings: &#39;FILL&#39; 0;">hub</span>
+<span class="font-label-caps text-label-caps uppercase">INTEL</span>
+</a>
+</div>
+</nav>
+</body></html>

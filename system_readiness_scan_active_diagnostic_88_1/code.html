@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Operational Readiness Hub</title>
+<script type='text/javascript' nonce='xrMfAugqIMVxZOTgKEg1UQ==' src='https://contribution.usercontent.google.com/TYqvEIEGQj9Q7Qpo2hMaSZ26gZkPPl-T_TDcwRTHqpdUxZy6_C3z_U_UmsN-bzkjpiX7fPhEkUBFnz9cn0qc0W6wk96QkZ0cvfCpB2ZNz74f3RpABMw3EeLqkEO-k0ZeQVXf_0liEEoW-sST-uOjYey3_iRvvvJmRZvbyQ0r7IL5vQcjeE3Msgb3XumZpIdzF1xM1jn2rdSJjkTWBOb94-2vP9RsvOh6z0_5h4Ocb9bwVK-HZM1dXoF1IyAt6tcn6MXhtf00cF3mUMGxWK48s2H_gOIgV1-Qx_wWErINF153eOCqF-zH2WX6_ZYINAj9pHYcM5z_k48zkHrloo6mx1IWHa31xHQoQ8gFrkc-Nf4deG6CN7yegpduf2_zLy3HrUjOnU8Yu139dxoho55GgrPv9_J7ywAZrS2vDpRTJY0hgLMHOrDq3TZ974dXy8ehkKddqHPNphfohX0Cpbd7KhGGvk20Itnrl0N3ZgjRukdr0D6HVetoXr_xXw8fiT1a_pXgwjbByjTgcrJv3MfWEqMpOE9rLINckyjHnkpmVmu3zLCgBoEjJoLQb5y5ZKikuNQtOsJWXHxE2Cn9rLHXW4f14w9LJgu7a1GXBQ_ai80K6HojiTJAaVpRRhPyesxs1RFkB7aLgkdX3KA_cRmYrJDXARmOWfUYZcLMzdwv8RPYhWIL6-KulM4vtKOug2cOaM0OA2WreaKI_MF-OhDNXi-TS8SVxyaba7lIIKCOsfa_O4wvSXcoNiLjX16oVHQ62n2I3oivNKEKNIabtJZIe_M1SMLGrzLYRRcuQW02'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500;800&amp;family=Space+Grotesk:wght@800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#00210a",
+                        "on-secondary": "#2c3315",
+                        "tertiary-container": "#00a74e",
+                        "surface-container": "#18221c",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#d3c4b1",
+                        "primary-fixed-dim": "#f4bd5f",
+                        "on-tertiary": "#003916",
+                        "primary-fixed": "#ffdeac",
+                        "tertiary": "#21e371",
+                        "surface-container-lowest": "#07100b",
+                        "on-tertiary-container": "#003112",
+                        "on-primary-fixed": "#281900",
+                        "surface-bright": "#313c35",
+                        "outline-variant": "#4f4537",
+                        "tertiary-fixed-dim": "#21e371",
+                        "inverse-on-surface": "#28332d",
+                        "tertiary-fixed": "#65ff91",
+                        "on-error": "#690005",
+                        "surface-tint": "#f4bd5f",
+                        "surface-container-low": "#141e18",
+                        "surface-variant": "#2d3731",
+                        "on-surface": "#dae5dc",
+                        "on-primary-container": "#3a2600",
+                        "inverse-primary": "#7e5700",
+                        "secondary-container": "#444c2c",
+                        "on-secondary-fixed": "#171e04",
+                        "on-primary": "#432c00",
+                        "secondary-fixed": "#dee7bb",
+                        "background": "#0b1510",
+                        "on-tertiary-fixed-variant": "#005323",
+                        "surface-container-highest": "#2d3731",
+                        "surface": "#0b1510",
+                        "secondary-fixed-dim": "#c2cba1",
+                        "primary-container": "#b9882f",
+                        "on-error-container": "#ffdad6",
+                        "outline": "#9c8f7d",
+                        "secondary": "#c2cba1",
+                        "primary": "#f4bd5f",
+                        "surface-container-high": "#222c26",
+                        "on-background": "#dae5dc",
+                        "on-secondary-fixed-variant": "#424a2a",
+                        "inverse-surface": "#dae5dc",
+                        "on-secondary-container": "#b4bd93",
+                        "error-container": "#93000a",
+                        "on-primary-fixed-variant": "#604100",
+                        "surface-dim": "#0b1510",
+                        "tactical-black": "#050e09",
+                        "solid-black": "#000000",
+                        "dark-foliage": "#111d15",
+                        "army-green": "#3F4727",
+                        "tactical-gold": "#B5852C",
+                        "tactical-red": "#ff4a4a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "md": "12px",
+                        "base": "4px",
+                        "gutter": "12px",
+                        "xl": "24px",
+                        "sm": "8px",
+                        "margin-mobile": "10px",
+                        "margin-desktop": "18px",
+                        "lg": "16px"
+                    },
+                    "fontFamily": {
+                        "body-bold": ["Inter"],
+                        "body-base": ["Inter"],
+                        "display-lg": ["Space Grotesk"],
+                        "label-caps": ["JetBrains Mono"],
+                        "display-lg-mobile": ["Space Grotesk"],
+                        "data-mono": ["JetBrains Mono"],
+                        "headline-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-bold": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-base": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["34px", { "lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800" }],
+                        "display-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "data-mono": ["13px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .tactical-glow {
+            box-shadow: 0 0 15px rgba(181, 133, 44, 0.4);
+        }
+        .tactical-glow-red {
+            box-shadow: 0 0 15px rgba(255, 74, 74, 0.4);
+        }
+        .tactical-glow-inner {
+            box-shadow: inset 0 0 8px rgba(181, 133, 44, 0.5);
+        }
+        .wireframe-bg {
+            background-image: linear-gradient(to right, #3F4727 1px, transparent 1px), linear-gradient(to bottom, #3F4727 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-position: center center;
+            opacity: 0.2;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-tactical-black text-on-surface font-body-base antialiased selection:bg-tactical-gold selection:text-black">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface border-b border-outline-variant transition-colors duration-200">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-14 max-w-[820px] mx-auto">
+<button aria-label="Menu" class="text-primary dark:text-primary hover:bg-surface-variant/50 p-sm rounded-DEFAULT flex items-center justify-center transition-colors duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">security</span>
+</button>
+<div class="font-headline-md text-headline-md uppercase font-black text-primary dark:text-primary tracking-tighter">
+                SENTINEL READY
+            </div>
+<button aria-label="Sensors" class="text-primary dark:text-primary hover:bg-surface-variant/50 p-sm rounded-DEFAULT flex items-center justify-center transition-colors duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">sensors</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-[72px] pb-[80px] px-margin-mobile md:px-margin-desktop max-w-[820px] mx-auto flex flex-col gap-md">
+<!-- Grid Container -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Hero Diagnostic Card -->
+<div class="col-span-1 md:col-span-2 bg-dark-foliage border border-army-green rounded-DEFAULT p-md relative overflow-hidden">
+<div class="absolute inset-0 wireframe-bg pointer-events-none"></div>
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-xl">
+<!-- Integrity Gauge -->
+<div class="flex-shrink-0 flex flex-col items-center">
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-sm uppercase">[ SYSTEM INTEGRITY ]</div>
+<div class="relative w-48 h-48 flex items-center justify-center">
+<!-- SVG Gauge -->
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="45" stroke="#3F4727" stroke-dasharray="2 4" stroke-width="4"></circle>
+<circle class="transition-all duration-1000 ease-out" cx="50" cy="50" fill="none" r="45" stroke="#B5852C" stroke-dasharray="260" stroke-dashoffset="15" stroke-width="4"></circle>
+<!-- Inner rings -->
+<circle cx="50" cy="50" fill="none" r="35" stroke="#3F4727" stroke-width="1"></circle>
+<circle cx="50" cy="50" fill="none" r="25" stroke="#000000" stroke-width="10"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="font-display-lg text-display-lg text-primary">94<span class="text-body-bold">%</span></span>
+<span class="font-data-mono text-data-mono text-tertiary mt-xs flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> OPTIMAL
+                                </span>
+</div>
+</div>
+</div>
+<!-- Deployment Recommendation -->
+<div class="flex-grow flex flex-col justify-center h-full border-t md:border-t-0 md:border-l border-army-green pt-md md:pt-0 md:pl-xl w-full">
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-sm uppercase">[ RECOMMENDATION ]</div>
+<div class="bg-solid-black border border-tactical-gold p-md rounded-DEFAULT tactical-glow-inner mb-md">
+<h2 class="font-headline-md text-headline-md text-primary uppercase mb-xs tracking-wider">READY FOR FIELD OPS</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">All critical systems nominal. Minor metabolic stress detected. Cleared for immediate deployment.</p>
+</div>
+<button class="w-full bg-tactical-gold text-solid-black font-label-caps text-label-caps uppercase py-md px-lg rounded-DEFAULT hover:bg-primary-fixed transition-colors flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-[18px]">rocket_launch</span>
+                            INITIATE DEPLOYMENT
+                        </button>
+</div>
+</div>
+</div>
+<!-- Subsystem Status -->
+<div class="bg-dark-foliage border border-army-green rounded-DEFAULT p-md flex flex-col gap-md">
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase">[ SUBSYSTEM STATUS ]</div>
+<div class="flex flex-col gap-sm">
+<!-- Item 1 -->
+<div class="bg-solid-black border border-army-green p-sm rounded-DEFAULT flex flex-col gap-xs">
+<div class="flex justify-between items-center">
+<span class="font-data-mono text-data-mono text-on-surface uppercase">NEURAL NET</span>
+<span class="font-data-mono text-data-mono text-tertiary">98%</span>
+</div>
+<div class="w-full h-1 bg-dark-foliage rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[98%]"></div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-solid-black border border-army-green p-sm rounded-DEFAULT flex flex-col gap-xs">
+<div class="flex justify-between items-center">
+<span class="font-data-mono text-data-mono text-on-surface uppercase">METABOLIC</span>
+<span class="font-data-mono text-data-mono text-primary">76%</span>
+</div>
+<div class="w-full h-1 bg-dark-foliage rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[76%]"></div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-solid-black border border-tactical-red p-sm rounded-DEFAULT flex flex-col gap-xs tactical-glow-red relative overflow-hidden">
+<div class="absolute inset-0 bg-tactical-red/5 pointer-events-none"></div>
+<div class="flex justify-between items-center relative z-10">
+<span class="font-data-mono text-data-mono text-error uppercase flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">warning</span> STRUCTURAL
+                            </span>
+<span class="font-data-mono text-data-mono text-error">42%</span>
+</div>
+<div class="w-full h-1 bg-dark-foliage rounded-full overflow-hidden relative z-10">
+<div class="h-full bg-tactical-red w-[42%]"></div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="bg-solid-black border border-army-green p-sm rounded-DEFAULT flex flex-col gap-xs">
+<div class="flex justify-between items-center">
+<span class="font-data-mono text-data-mono text-on-surface uppercase">LOGISTICS</span>
+<span class="font-data-mono text-data-mono text-tertiary">100%</span>
+</div>
+<div class="w-full h-1 bg-dark-foliage rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Tactical Diagnostics Visual -->
+<div class="bg-dark-foliage border border-army-green rounded-DEFAULT p-md flex flex-col items-center justify-center relative min-h-[300px]">
+<div class="absolute top-md left-md font-label-caps text-label-caps text-on-surface-variant uppercase">[ STRUCTURAL DIAGNOSTIC ]</div>
+<!-- Abstract Wireframe Body -->
+<div class="relative w-full h-full flex items-center justify-center mt-xl">
+<svg class="w-32 h-auto" fill="none" viewbox="0 0 100 250" xmlns="http://www.w3.org/2000/svg">
+<!-- Head -->
+<rect height="25" rx="4" stroke="#3F4727" stroke-width="2" width="20" x="40" y="10"></rect>
+<!-- Neck -->
+<line stroke="#3F4727" stroke-width="2" x1="50" x2="50" y1="35" y2="45"></line>
+<!-- Torso -->
+<polygon points="30,45 70,45 60,110 40,110" stroke="#3F4727" stroke-width="2"></polygon>
+<!-- Arms -->
+<polyline points="30,50 15,90 10,130" stroke="#3F4727" stroke-width="2"></polyline>
+<polyline points="70,50 85,90 90,130" stroke="#3F4727" stroke-width="2"></polyline>
+<!-- Legs -->
+<polyline points="40,110 35,170 30,230" stroke="#3F4727" stroke-width="2"></polyline>
+<!-- Affected Leg (Red) -->
+<polyline filter="drop-shadow(0 0 4px rgba(255,74,74,0.8))" points="60,110 65,170 70,230" stroke="#ff4a4a" stroke-width="3"></polyline>
+<!-- Joint Nodes -->
+<circle cx="30" cy="50" fill="#B5852C" r="3"></circle>
+<circle cx="70" cy="50" fill="#B5852C" r="3"></circle>
+<circle cx="15" cy="90" fill="#3F4727" r="3"></circle>
+<circle cx="85" cy="90" fill="#3F4727" r="3"></circle>
+<circle cx="40" cy="110" fill="#3F4727" r="3"></circle>
+<circle cx="60" cy="110" fill="#ff4a4a" r="3"></circle>
+<circle cx="35" cy="170" fill="#3F4727" r="3"></circle>
+<circle cx="65" cy="170" fill="#ff4a4a" r="3"></circle>
+<!-- Core Node -->
+<circle cx="50" cy="75" fill="transparent" r="8" stroke="#B5852C" stroke-width="1.5"></circle>
+<circle cx="50" cy="75" fill="#B5852C" r="3"></circle>
+</svg>
+<!-- Callout Label -->
+<div class="absolute bottom-md right-md bg-solid-black border border-tactical-red px-sm py-xs rounded-DEFAULT">
+<span class="font-data-mono text-data-mono text-error uppercase flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-tactical-red animate-pulse"></span> RIGHT KNEE JOINT
+                        </span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface dark:bg-surface border-t border-primary md:hidden">
+<div class="flex justify-around items-center w-full h-16 px-2 max-w-[820px] mx-auto">
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary border-t-2 border-primary pt-1 hover:bg-surface-variant/30 active:scale-95 transition-transform flex-1 h-full">
+<span class="material-symbols-outlined mb-xs" style="font-variation-settings: &#39;FILL&#39; 1;">dashboard</span>
+<span class="font-label-caps text-label-caps">DASHBOARD</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant pt-1 hover:bg-surface-variant/30 active:scale-95 transition-transform flex-1 h-full">
+<span class="material-symbols-outlined mb-xs">assignment</span>
+<span class="font-label-caps text-label-caps">MISSIONS</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant pt-1 hover:bg-surface-variant/30 active:scale-95 transition-transform flex-1 h-full">
+<span class="material-symbols-outlined mb-xs">construction</span>
+<span class="font-label-caps text-label-caps">BUILDER</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant pt-1 hover:bg-surface-variant/30 active:scale-95 transition-transform flex-1 h-full">
+<span class="material-symbols-outlined mb-xs">fitness_center</span>
+<span class="font-label-caps text-label-caps">RECOVERY</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant pt-1 hover:bg-surface-variant/30 active:scale-95 transition-transform flex-1 h-full">
+<span class="material-symbols-outlined mb-xs">psychology</span>
+<span class="font-label-caps text-label-caps">INTEL</span>
+</button>
+</div>
+</nav>
+<!-- Desktop Nav Cluster (Hidden on mobile) -->
+<nav class="hidden md:flex fixed top-0 w-full z-[40] pointer-events-none">
+<div class="flex justify-center items-end px-margin-desktop h-14 max-w-[820px] mx-auto w-full pointer-events-auto pb-1 gap-xl">
+<button class="text-primary font-label-caps text-label-caps border-b-2 border-primary pb-1 uppercase hover:text-primary transition-colors">DASHBOARD</button>
+<button class="text-on-surface-variant font-label-caps text-label-caps pb-1 uppercase hover:text-primary transition-colors">MISSIONS</button>
+<button class="text-on-surface-variant font-label-caps text-label-caps pb-1 uppercase hover:text-primary transition-colors">BUILDER</button>
+<button class="text-on-surface-variant font-label-caps text-label-caps pb-1 uppercase hover:text-primary transition-colors">RECOVERY</button>
+<button class="text-on-surface-variant font-label-caps text-label-caps pb-1 uppercase hover:text-primary transition-colors">INTEL</button>
+</div>
+</nav>
+<script>
+        // Simple ambient animation for gauge ring
+        document.addEventListener("DOMContentLoaded", () => {
+            const gauge = document.querySelector('circle[stroke-dashoffset]');
+            if(gauge) {
+                // Animate gauge fill on load
+                setTimeout(() => {
+                    gauge.style.strokeDashoffset = '15'; // 94% full (approx based on 260 dasharray)
+                }, 100);
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SENTINEL SYSTEM SETTINGS</title>
+<script type='text/javascript' nonce='2xTV1q0IHwG0xaVm+5DtzQ==' src='https://contribution.usercontent.google.com/Ya0EswicEZ9xGcyFC5YMHeKeCPZ2Ca_0auCkqf0a19GoNzSNEvbEYT69pztA9DRqlhAkfQsOUZCMxvQ2WXISHssPvt7KuoRxA3rBFB8yJEL0czlngPuZdalhwdIVdLfvmE2PVEKNlS2JLGwMobxmounbrwLFL2VJ0Bsp4THZyBok1iJF0Yqfe_HBq0gZ-yT4k0zjjLSsXfzVAyot_1HUBusVdJES-Woelt8V7ERSHQkAHhGrVhe-Bl0wx7KhkGh-Q6707guCiLvD_zI8auIb9oLZ_RXhWrCc4r1CIkNAKnkNRqfxw4ros8-9krrqzMCKOOQw4MoZe7YpzwFO8QXzc0smbDM7MM-kFybx9VxKBRcccDT7sV824ci9eLBYETjbOsgY9445o_aKCmREP67g7kFdOOmdUqXiVqerVJyIOxpXYdLl066Ez0wmnh02odwa5vHkLsCTVqjK0ivVabKJ2T3PZUhOKkJu8p9y6o6N6GNK_AG53JvGL9DyqDmTOmdKoiM398wocg3eGVxRGjnkciBZkY4s-QgKpIOHTbUZaQMfi3ohONadQ0FhgQtp2P1U8V3wBwH33io5EJgpsimACEBNMFv_JjVUe85wtnozr4Tmq7N8VV9fQ_YLR7riWinva8IXPC9DomXuBETe2lF1wNgluwhh8iHYQ0BEWCdKDSLLlMODaYaNWxdRxbHXC1-rBrZhrA8HSEFX9RBDvxkKTXsyMQOiOoYDGQ_CwDULcpdD9DaJN0-KRYa7DVnGizbpGNgXqqsisftrwMK3Jvy7n3-uLsCBweGdCjA2Evdv'></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;800&amp;family=Space+Grotesk:wght@300;800;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #050e09; /* Level 0 Background */
+            color: #dae5dc;
+        }
+        .scanline {
+            width: 100%;
+            height: 2px;
+            background: rgba(181, 133, 44, 0.1);
+            position: absolute;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            animation: scan 4s linear infinite;
+        }
+        @keyframes scan {
+            0% { top: 0; }
+            100% { top: 100%; }
+        }
+        input[type="range"] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type="range"]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            background: #3F4727;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 16px;
+            width: 8px;
+            background: #f4bd5f;
+            cursor: pointer;
+            margin-top: -6px;
+            border-radius: 0;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#07100b",
+                      "on-error": "#690005",
+                      "secondary": "#c2cba1",
+                      "on-primary-fixed": "#281900",
+                      "inverse-surface": "#dae5dc",
+                      "background": "#0b1510",
+                      "primary": "#f4bd5f",
+                      "inverse-on-surface": "#28332d",
+                      "on-secondary-container": "#b4bd93",
+                      "tertiary-container": "#00a74e",
+                      "surface-bright": "#313c35",
+                      "surface-variant": "#2d3731",
+                      "surface": "#0b1510",
+                      "primary-container": "#b9882f",
+                      "on-secondary-fixed": "#171e04",
+                      "inverse-primary": "#7e5700",
+                      "surface-container-highest": "#2d3731",
+                      "on-tertiary-fixed": "#00210a",
+                      "surface-dim": "#0b1510",
+                      "surface-container-low": "#141e18",
+                      "tertiary-fixed-dim": "#21e371",
+                      "on-secondary": "#2c3315",
+                      "error": "#ffb4ab",
+                      "on-error-container": "#ffdad6",
+                      "on-background": "#dae5dc",
+                      "tertiary": "#21e371",
+                      "primary-fixed": "#ffdeac",
+                      "on-primary-container": "#3a2600",
+                      "secondary-fixed-dim": "#c2cba1",
+                      "outline-variant": "#4f4537",
+                      "secondary-container": "#444c2c",
+                      "on-tertiary-container": "#003112",
+                      "secondary-fixed": "#dee7bb",
+                      "primary-fixed-dim": "#f4bd5f",
+                      "on-secondary-fixed-variant": "#424a2a",
+                      "surface-tint": "#f4bd5f",
+                      "on-tertiary": "#003916",
+                      "on-primary": "#432c00",
+                      "error-container": "#93000a",
+                      "on-surface-variant": "#d3c4b1",
+                      "on-tertiary-fixed-variant": "#005323",
+                      "outline": "#9c8f7d",
+                      "surface-container-high": "#222c26",
+                      "tertiary-fixed": "#65ff91",
+                      "surface-container": "#18221c",
+                      "on-primary-fixed-variant": "#604100",
+                      "on-surface": "#dae5dc"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "12px",
+                      "xs": "4px",
+                      "margin-desktop": "18px",
+                      "md": "12px",
+                      "lg": "16px",
+                      "xl": "24px",
+                      "sm": "8px",
+                      "margin-mobile": "10px",
+                      "base": "4px"
+              },
+              "fontFamily": {
+                      "data-mono": ["JetBrains Mono"],
+                      "body-bold": ["Inter"],
+                      "display-lg-mobile": ["Space Grotesk"],
+                      "display-lg": ["Space Grotesk"],
+                      "body-base": ["Inter"],
+                      "label-caps": ["JetBrains Mono"],
+                      "headline-md": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "data-mono": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                      "body-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "display-lg-mobile": ["28px", {"lineHeight": "32px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                      "display-lg": ["34px", {"lineHeight": "38px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                      "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "label-caps": ["11px", {"lineHeight": "14px", "letterSpacing": "0.15em", "fontWeight": "800"}],
+                      "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "800"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-base text-on-surface selection:bg-primary selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface border-b border-primary h-16">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop h-16 max-w-[820px] mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+<h1 class="font-headline-md text-headline-md-mobile md:text-headline-md uppercase text-primary tracking-tighter">
+                    [ SENTINEL READY ]
+                </h1>
+</div>
+<div class="w-10 h-10 overflow-hidden border border-primary">
+<img alt="Operator" class="w-full h-full object-cover" data-alt="A detailed digital portrait of a professional special operations operator wearing a high-tech tactical helmet and communication headset. The lighting is low-key with sharp amber highlights from HUD displays reflecting on the visor. The aesthetic is gritty and realistic, following the military-industrial design language of the dashboard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOi-Sk2T9pYb0cBxUGfi8hTPjR0eG83GcPffI_juB0HoKA0PF1Su3yYvJHiAIm8U8lCWyyjUe-fB_ci4o8Wjofw7P1xd3R65sYyzOp9F8lzEfxSZnQJDTF9Y4qkWB03Z1r-SuERs9j-gePjYDYU2jKqJsU-btJ2NuAOa43CeoRkjAjlJmjqLQlDWoPxsKDiT20qUPs4axwGmyOAWVmosHpF8VXTaw3K93N_yJVfb9lSW6xwbJL3SnB73GX9G_a4NjuQfIp8BmeZuXM"/>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-28 max-w-[820px] mx-auto px-margin-mobile md:px-margin-desktop min-h-screen relative overflow-hidden">
+<div class="scanline"></div>
+<!-- Section 1: Sensor Array Status -->
+<section class="mb-xl">
+<div class="flex items-center justify-between mb-sm border-b border-secondary-container pb-1">
+<h2 class="font-label-caps text-label-caps text-primary">[ SENSOR: ARRAY_STATUS ]</h2>
+<span class="font-data-mono text-data-mono text-tertiary">SYSTEMS_NOMINAL</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-sm">
+<!-- Sensor Card -->
+<div class="bg-[#111d15] border border-[#3F4727] p-sm flex flex-col gap-xs group hover:border-primary transition-colors">
+<span class="font-label-caps text-[9px] text-on-surface-variant">HEART RATE</span>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<span class="font-data-mono text-primary">74 BPM</span>
+</div>
+<div class="font-label-caps text-[9px] bg-tertiary/10 text-tertiary px-1 w-fit">ACTIVE</div>
+</div>
+<!-- Sensor Card -->
+<div class="bg-[#111d15] border border-[#3F4727] p-sm flex flex-col gap-xs group hover:border-primary transition-colors">
+<span class="font-label-caps text-[9px] text-on-surface-variant">GPS/MGRS</span>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="font-data-mono text-primary text-[11px]">18S TK 12 34</span>
+</div>
+<div class="font-label-caps text-[9px] bg-tertiary/10 text-tertiary px-1 w-fit">ACTIVE</div>
+</div>
+<!-- Sensor Card -->
+<div class="bg-[#111d15] border border-[#3F4727] p-sm flex flex-col gap-xs group hover:border-primary transition-colors">
+<span class="font-label-caps text-[9px] text-on-surface-variant">LOAD CELLS</span>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="font-data-mono text-primary">42.2 KG</span>
+</div>
+<div class="font-label-caps text-[9px] bg-tertiary/10 text-tertiary px-1 w-fit">ACTIVE</div>
+</div>
+<!-- Sensor Card -->
+<div class="bg-[#111d15] border border-[#3F4727] p-sm flex flex-col gap-xs group hover:border-primary transition-colors">
+<span class="font-label-caps text-[9px] text-on-surface-variant">NEURAL LINK</span>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<span class="font-data-mono text-primary">SYNC OK</span>
+</div>
+<div class="font-label-caps text-[9px] bg-tertiary/10 text-tertiary px-1 w-fit">ACTIVE</div>
+</div>
+</div>
+</section>
+<!-- Section 2: ATAK Map Layers & Biometrics -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-xl">
+<!-- Map Layers -->
+<div class="bg-surface-container border border-secondary-container p-md">
+<h2 class="font-label-caps text-label-caps text-primary mb-md">[ ATAK: MAP_LAYERS ]</h2>
+<div class="flex flex-col gap-sm">
+<!-- Toggle Switch -->
+<div class="flex items-center justify-between p-sm border border-[#3F4727] bg-black">
+<label class="font-data-mono text-on-surface">SATELLITE_FEED</label>
+<button class="w-10 h-5 bg-secondary-container relative transition-colors" onclick="this.classList.toggle(&#39;bg-primary&#39;)">
+<div class="absolute top-0 left-0 w-5 h-5 bg-surface border border-primary"></div>
+</button>
+</div>
+<!-- Toggle Switch -->
+<div class="flex items-center justify-between p-sm border border-primary bg-black">
+<label class="font-data-mono text-primary">TOPO_GRID</label>
+<button class="w-10 h-5 bg-primary relative transition-colors">
+<div class="absolute top-0 right-0 w-5 h-5 bg-surface border border-primary"></div>
+</button>
+</div>
+<!-- Toggle Switch -->
+<div class="flex items-center justify-between p-sm border border-[#3F4727] bg-black">
+<label class="font-data-mono text-on-surface">THERMAL_OVERLAY</label>
+<button class="w-10 h-5 bg-secondary-container relative transition-colors" onclick="this.classList.toggle(&#39;bg-primary&#39;)">
+<div class="absolute top-0 left-0 w-5 h-5 bg-surface border border-primary"></div>
+</button>
+</div>
+<!-- Toggle Switch -->
+<div class="flex items-center justify-between p-sm border border-primary bg-black">
+<label class="font-data-mono text-primary">OBJECTIVE_HUD</label>
+<button class="w-10 h-5 bg-primary relative transition-colors">
+<div class="absolute top-0 right-0 w-5 h-5 bg-surface border border-primary"></div>
+</button>
+</div>
+</div>
+</div>
+<!-- Biometric Thresholds -->
+<div class="bg-surface-container border border-secondary-container p-md">
+<h2 class="font-label-caps text-label-caps text-primary mb-md">[ BIOMETRIC: THRESHOLDS ]</h2>
+<div class="flex flex-col gap-lg">
+<div class="space-y-sm">
+<div class="flex justify-between font-data-mono text-xs">
+<span class="text-on-surface-variant">NEURAL SENSITIVITY</span>
+<span class="text-primary" id="neural-val">85%</span>
+</div>
+<input class="w-full" max="100" min="0" oninput="document.getElementById(&#39;neural-val&#39;).innerText = this.value + &#39;%&#39;" type="range" value="85"/>
+<div class="flex justify-between font-label-caps text-[8px] text-secondary">
+<span>LOW_RESP</span>
+<span>CRIT_ALERT</span>
+</div>
+</div>
+<div class="space-y-sm">
+<div class="flex justify-between font-data-mono text-xs">
+<span class="text-on-surface-variant">METABOLIC ZONE 4</span>
+<span class="text-primary" id="meta-val">164 BPM</span>
+</div>
+<input class="w-full" max="200" min="120" oninput="document.getElementById(&#39;meta-val&#39;).innerText = this.value + &#39; BPM&#39;" type="range" value="164"/>
+<div class="flex justify-between font-label-caps text-[8px] text-secondary">
+<span>RECOVERY</span>
+<span>PEAK_OUTPUT</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Connectivity Matrix -->
+<section class="bg-black border border-primary p-md relative overflow-hidden">
+<div class="absolute top-0 right-0 p-1 bg-primary text-black font-label-caps text-[9px]">UPLINK_STABLE</div>
+<h2 class="font-label-caps text-label-caps text-primary mb-md">[ NETWORK: CONNECTIVITY ]</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex items-center gap-md border border-[#3F4727] p-sm">
+<div class="material-symbols-outlined text-primary text-3xl" data-icon="satellite_alt">satellite_alt</div>
+<div>
+<p class="font-label-caps text-[10px] text-on-surface-variant">SATELLITE UPLINK</p>
+<p class="font-data-mono text-tertiary">STABLE // 1.2s LATENCY</p>
+</div>
+</div>
+<div class="flex items-center gap-md border border-[#3F4727] p-sm">
+<div class="material-symbols-outlined text-primary text-3xl" data-icon="hub">hub</div>
+<div>
+<p class="font-label-caps text-[10px] text-on-surface-variant">ATAK NET SYNC</p>
+<p class="font-data-mono text-tertiary">ENCRYPTED // ACTIVE</p>
+</div>
+</div>
+</div>
+<!-- Technical Data Readout -->
+<div class="mt-md font-data-mono text-[10px] text-[#3F4727] h-20 overflow-hidden leading-tight">
+<p>&gt; INIT SYSTEM_SCAN...</p>
+<p>&gt; PARSING PROTOCOL_7A-OMEGA</p>
+<p>&gt; HANDSHAKE WITH ORBITAL_RELAY_4 [SECURE]</p>
+<p>&gt; BIOMETRIC_TOLERANCE_CHECK: PASSED</p>
+<p>&gt; ATAK_LAYER_COMPRESSION: 0.14ms</p>
+<p>&gt; NEURAL_LINK_IMPEDANCE: 42.1 OHMS</p>
+<p>&gt; REFRESHING_MGRS_COORDINATES...</p>
+</div>
+</section>
+<!-- Danger Zone -->
+<div class="mt-xl flex flex-col gap-sm">
+<p class="font-label-caps text-[9px] text-error px-1 border-l-2 border-error">SYSTEM CRITICAL ACTIONS</p>
+<div class="grid grid-cols-2 gap-sm">
+<button class="h-12 bg-transparent border border-error text-error font-label-caps hover:bg-error/10 transition-all uppercase">Factory Reset</button>
+<button class="h-12 bg-error text-on-error font-label-caps hover:brightness-110 transition-all uppercase">Purge Mission Data</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 right-0 flex justify-around items-center h-20 bg-surface border-t border-primary max-w-[820px] mx-auto z-50">
+<div class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-2 hover:bg-secondary-container/10 transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-caps text-label-caps">DASHBOARD</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-2 hover:bg-secondary-container/10 transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-label-caps text-label-caps">MISSIONS</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant pt-2 pb-2 hover:bg-secondary-container/10 transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="construction">construction</span>
+<span class="font-label-caps text-label-caps">BUILDER</span>
+</div>
+<!-- ACTIVE ITEM: INTEL/SETTINGS -->
+<div class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-2 pb-2 bg-secondary-container/10 cursor-default">
+<span class="material-symbols-outlined" data-icon="visibility" style="font-variation-settings: &#39;FILL&#39; 1;">visibility</span>
+<span class="font-label-caps text-label-caps">INTEL</span>
+</div>
+</nav>
+<script>
+        // Micro-interaction for technical data readout
+        const readout = document.querySelector('.mt-md');
+        const logs = [
+            "> REFRESHING_MGRS_COORDINATES...",
+            "> DATA_PACKET_SENT: 1044kb",
+            "> ATMOSPHERIC_PRESSURE_CALIBRATED",
+            "> NEURAL_GAIN_ADJUSTED",
+            "> HEART_RATE_VARIABILITY_MONITORED",
+            "> ATAK_SYNC_SUCCESSFUL"
+        ];
+        
+        setInterval(() => {
+            const p = document.createElement('p');
+            p.textContent = logs[Math.floor(Math.random() * logs.length)];
+            readout.appendChild(p);
+            if (readout.children.length > 8) {
+                readout.removeChild(readout.firstChild);
+            }
+        }, 3000);
+    </script>
+</body></html>
